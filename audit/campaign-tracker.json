@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "campaign": "MPSC Smart Study Hub — original practice question ramp-up",
-  "updatedDate": "2026-11-28",
+  "updatedDate": "2026-11-29",
   "repository": "pynshaishangoi/MPSC",
   "repositoryVisibility": "public",
-  "mainShaAtAudit": "ee8b784bce8674da54fa2e08a05f8e28732d2987",
+  "mainShaAtAudit": "3a6c494e8e7d5e73684946f53cf75378d307a7f7",
   "rampPolicy": "Start at 50; normally add 10 to next day's target; add 20 only after >=90% of target and all quality, deduplication, source, repository and merge gates pass; hold target after any failed gate; cap 250.",
   "rampStartTarget": 50,
   "currentDailyTarget": 150,
@@ -2413,5 +2413,23 @@
       "validationConclusion": "success"
     },
     "previousCompletedRunDate": "2026-11-24"
+  },
+  "lastPreflight": {
+    "date": "2026-11-29",
+    "status": "blocked-no-production",
+    "target": 150,
+    "drafted": 0,
+    "validated": 0,
+    "merged": 0,
+    "activeUniqueAdditions": 0,
+    "dedupGatePassed": false,
+    "qualityGatePassed": false,
+    "sourceGatePassed": false,
+    "repositoryGatePassed": true,
+    "mergeGatePassed": false,
+    "targetGatePassed": false,
+    "nextDailyTarget": 150,
+    "auditPath": "audit/dedup-audit-2026-11-29.json",
+    "blocker": "Cannot satisfy zero-repeat requirement without complete canonical index.html content and a regenerated active fingerprint set that also includes the 150-question Secretariat LDA paper."
   }
 }
