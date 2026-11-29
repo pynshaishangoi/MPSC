@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Source transcription corrected against the original uploaded 20-page PDF and cross-checked against the official MPSC-hosted question booklet. Q117 (wound watch spring) was missing from the first pass; it has been restored, later questions renumbered to the printed sequence, and the duplicate final entry removed. Q25 stem/options, Q61–62 bold headwords, Q96 wording, Q117 and Q143 formula/options have been restored from the source. Independent answers and explanations are present for 141 questions. Q7, Q9, Q10, Q16, Q26, Q46, Q60, Q108 and Q141 remain explicitly unscored with reasons. The official MPSC Series I answer-key PDF is verified and separately referenced; its answer table is not reproduced. A 150-question comparison identifies 14 differences among the 141 independently scored questions; these are flagged for manual review, while the nine unresolved items remain unscored. Official MPSC Series I answer-key PDF has now been located and its document number/date/source recorded separately (19 December 2024, No.MPSC-ExC/100/AKP/2024/51). The copyrighted answer table is not copied into the repository; independently reasoned answers remain separate, and the nine flagged items remain unscored pending reconciliation. Source reinspection on 28 November 2026 confirmed Q133 states 50 km/h (not 60 km/h). Recalculation gives 300/13 ≈ 23.08 km/h, which is absent from the printed options; Q133 is now explicitly unscored pending official-key/erratum reconciliation. Q137 explanation was corrected on 28 November 2026: the earlier explanation mistakenly described a number-series question. The circular-seating constraints were independently enumerated; A is immediately right of F in all valid arrangements. Official-key reconciliation on 28 November 2026: Q1 was revised from zero article to option B (“the mud”) after contextual review; Q98 was revised from ANUSAT to STUDSAT (option D), which is the first pico-satellite. Other key disagreements are not automatically adopted: several are grammatically/semantically debatable or conflict with independently verifiable facts/calculation. Q14 remains ambiguous between “loudly” and “wildly”; Q37, Q40, Q41 and Q49 require item-specific grammar judgement; Q68 has overlapping antonym candidates; Q94, Q111, Q115, Q127 and Q145 require factual/logical review against the original stem. The official key remains a separate reference and is not copied.",
+  "transcriptionNote": "Source transcription corrected against the original uploaded 20-page PDF and cross-checked against the official MPSC-hosted question booklet. Q117 (wound watch spring) was missing from the first pass; it has been restored, later questions renumbered to the printed sequence, and the duplicate final entry removed. Q25 stem/options, Q61–62 bold headwords, Q96 wording, Q117 and Q143 formula/options have been restored from the source. Independent answers and explanations are present for 141 questions. Q7, Q9, Q10, Q16, Q26, Q46, Q60, Q108 and Q141 remain explicitly unscored with reasons. The official MPSC Series I answer-key PDF is verified and separately referenced; its answer table is not reproduced. A 150-question comparison identifies 14 differences among the 141 independently scored questions; these are flagged for manual review, while the nine unresolved items remain unscored. Official MPSC Series I answer-key PDF has now been located and its document number/date/source recorded separately (19 December 2024, No.MPSC-ExC/100/AKP/2024/51). The copyrighted answer table is not copied into the repository; independently reasoned answers remain separate, and the nine flagged items remain unscored pending reconciliation. Source reinspection on 28 November 2026 confirmed Q133 states 50 km/h (not 60 km/h). Recalculation gives 300/13 ≈ 23.08 km/h, which is absent from the printed options; Q133 is now explicitly unscored pending official-key/erratum reconciliation. Q137 explanation was corrected on 28 November 2026: the earlier explanation mistakenly described a number-series question. The circular-seating constraints were independently enumerated; A is immediately right of F in all valid arrangements. Official-key reconciliation on 28 November 2026: Q1 was revised from zero article to option B (“the mud”) after contextual review; Q98 was revised from ANUSAT to STUDSAT (option D), which is the first pico-satellite. Other key disagreements are not automatically adopted: several are grammatically/semantically debatable or conflict with independently verifiable facts/calculation. Q14 remains ambiguous between “loudly” and “wildly”; Q37, Q40, Q41 and Q49 require item-specific grammar judgement; Q68 has overlapping antonym candidates; Q94, Q111, Q115, Q127 and Q145 require factual/logical review against the original stem. The official key remains a separate reference and is not copied. Q14 was visually checked against source page 4; both “loudly” and “wildly” fit the sentence, so it has been moved from a forced answer to explicit unscored status.",
   "questions": [
     {
       "number": 1,
@@ -202,10 +202,10 @@
         "wildly",
         "softly"
       ],
-      "answerIndex": 2,
+      "answerIndex": null,
       "transcriptionStatus": "source_checked",
-      "explanation": "“Wildly” naturally describes enthusiastic cheering after a goal.",
-      "answerStatus": "independently_solved"
+      "explanation": "The source gives no context that distinguishes “loudly” from “wildly”. Both are grammatical adverbs that naturally describe cheering after a goal: people may cheer loudly (at high volume) or wildly (with excitement). The printed sentence does not establish one uniquely correct choice, so the item is preserved verbatim and left unscored.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 15,
@@ -2125,11 +2125,12 @@
   "officialKeyComparison": {
     "status": "official_key_compared_individual_review_in_progress",
     "comparedQuestionCount": 150,
-    "independentlyScoredCompared": 141,
+    "independentlyScoredCompared": 139,
     "unresolvedQuestionNumbers": [
       7,
       9,
       10,
+      14,
       16,
       26,
       46,
@@ -2139,7 +2140,6 @@
       141
     ],
     "independentVersusOfficialDisagreementQuestionNumbers": [
-      14,
       37,
       40,
       41,
@@ -2151,7 +2151,7 @@
       127,
       145
     ],
-    "handlingNote": "The official Series I key was checked directly at the MPSC-hosted PDF. Q1 and Q98 were reconciled after contextual/factual review. Remaining disagreements are not mechanically overwritten: Q14 is semantically ambiguous; Q37/Q40/Q41/Q49 concern grammatical acceptability; Q68 has overlapping antonym choices; Q94/Q111/Q115 are factual claims requiring source-specific verification; Q127 is retained against the exact clock-angle calculation; Q145 is retained because neither conclusion follows logically. No copyrighted answer letters/table are reproduced.",
+    "handlingNote": "The official Series I key was checked directly at the MPSC-hosted PDF. Q1 and Q98 were reconciled after contextual/factual review. Q14 is now explicitly unscored because both “loudly” and “wildly” are valid in the source sentence. Remaining disagreements are not mechanically overwritten: Q37/Q40/Q41/Q49 concern grammatical acceptability; Q68 has overlapping antonym choices; Q94/Q111/Q115 are factual claims requiring source-specific verification; Q127 is retained against the exact clock-angle calculation; Q145 is retained because neither conclusion follows logically. No copyrighted answer letters/table are reproduced.",
     "reconciledToOfficialQuestionNumbers": [
       1,
       98
