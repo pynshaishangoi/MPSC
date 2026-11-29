@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "campaign": "MPSC Smart Study Hub original-practice ramp-up",
+  "repository": "pynshaishangoi/MPSC",
+  "repositoryVisibility": "public",
+  "mainShaAtPreflight": "3a6c494e8e7d5e73684946f53cf75378d307a7f7",
+  "target": 150,
+  "previousCompletedRun": {
+    "date": "2026-11-24",
+    "target": 130,
+    "drafted": 135,
+    "validated": 118,
+    "merged": 118,
+    "targetAchievementRate": 0.9076923077,
+    "allRecordedGatesPassed": true,
+    "nextTarget": 150
+  },
+  "previousDailyPreflight": {
+    "date": "2026-11-28",
+    "target": 150,
+    "drafted": 0,
+    "validated": 0,
+    "merged": 0,
+    "reason": "Full active-bank dedup refresh blocked; no candidates drafted."
+  },
+  "startingActiveQuestionCount": 1406,
+  "activeCountStatus": "Last verified 2026-11-24; subsequent verified commits through 2026-11-29 changed README, validator, tracker and audit only, not index.html or question archives.",
+  "production": {
+    "drafted": 0,
+    "validated": 0,
+    "merged": 0,
+    "activeUniqueAdditions": 0,
+    "rejected": 0
+  },
+  "deduplication": {
+    "complete": false,
+    "exactChecksCompleted": false,
+    "optionInsensitiveChecksCompleted": false,
+    "semanticChecksCompleted": false,
+    "scope": {
+      "canonicalBank": "index.html exists on main but GitHub file retrieval returned no content, so canonical records could not be re-indexed",
+      "priorDedupIndex": "audit/dedup-index-2026-11-24.json; 1,406 active fingerprints",
+      "pyqFiles": "19 official/partial PYQ JSON files in the last recorded inventory",
+      "newSecretariatPaper": "pyq-papers/lda-secretariat-2025-series-i.json; 150 transcribed records; included in repository, but its fingerprints have not been integrated into a refreshed complete corpus",
+      "archiveBatches": "22 archive batches in the last recorded inventory"
+    },
+    "collisions": "Not assessed because no candidates were drafted.",
+    "historicalClusters": "Not recalculated; prior audit clusters remain historical only.",
+    "blocker": "Cannot satisfy zero-repeat requirement without complete canonical index.html content and a regenerated active fingerprint set that also includes the 150-question Secretariat LDA paper."
+  },
+  "subjectsCovered": [],
+  "examTracksCovered": [],
+  "sourceVerification": "No new question sources reviewed; no candidates drafted.",
+  "tests": "No question-batch validation run. Existing repository validation from PR #127 is not a substitute for a fresh full-bank deduplication scan.",
+  "pullRequest": null,
+  "mergeStatus": "No question PR; this audit records a blocked production preflight only.",
+  "liveDeployment": {
+    "verified": false,
+    "status": "Not independently checked against the live Pages URL."
+  },
+  "cumulativeUniqueAdditionsSinceRampStart": 525,
+  "remainingTo10000": 8594,
+  "decision": "Hold daily target at 150. Do not draft or publish until the complete active-bank and PYQ semantic deduplication corpus can be rebuilt."
+}
