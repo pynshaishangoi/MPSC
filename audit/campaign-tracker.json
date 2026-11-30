@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "campaign": "MPSC Smart Study Hub — original practice question ramp-up",
-  "updatedDate": "2026-11-29",
+  "updatedDate": "2026-11-30",
   "repository": "pynshaishangoi/MPSC",
   "repositoryVisibility": "public",
   "mainShaAtAudit": "3a6c494e8e7d5e73684946f53cf75378d307a7f7",
@@ -2431,5 +2431,61 @@
     "nextDailyTarget": 150,
     "auditPath": "audit/dedup-audit-2026-11-29.json",
     "blocker": "Cannot satisfy zero-repeat requirement without complete canonical index.html content and a regenerated active fingerprint set that also includes the 150-question Secretariat LDA paper."
+  },
+  "latestPreflight": {
+    "date": "2026-11-30",
+    "status": "blocked_before_drafting",
+    "target": 150,
+    "previousCompletedRun": {
+      "date": "2026-11-24",
+      "target": 130,
+      "drafted": 135,
+      "validated": 118,
+      "merged": 118,
+      "targetAchievementRate": 0.9076923076923077,
+      "allRecordedGatesPassed": true,
+      "nextTarget": 150
+    },
+    "previousPreflight": {
+      "date": "2026-11-29",
+      "target": 150,
+      "drafted": 0,
+      "validated": 0,
+      "merged": 0,
+      "reason": "Canonical index.html content was not retrievable through the repository file connector."
+    },
+    "startingActiveQuestionCount": 1406,
+    "activeCountStatus": "Last fully audited 2026-11-24; no subsequent question-bank changes were identified in merged PR metadata, but no fresh parse of index.html was possible.",
+    "draftedCandidates": 0,
+    "validatedQuestions": 0,
+    "mergedQuestions": 0,
+    "activeUniqueAdditions": 0,
+    "rejectedCandidates": 0,
+    "deduplication": {
+      "complete": false,
+      "exactChecksCompleted": false,
+      "optionInsensitiveChecksCompleted": false,
+      "semanticChecksCompleted": false,
+      "canonicalBank": "index.html SHA d517ce709fcd1bb7d5b4778376abe1592bb8232e; repository connector returned an empty body even with line-range and base64 requests.",
+      "priorActiveFingerprintIndex": "audit/dedup-index-2026-11-24.json; 1,406 active fingerprints; useful as a prior index but not a substitute for a fresh canonical parse.",
+      "pyqCorpus": "Prior fingerprint inventory lists 19 files and 2,572 records, including the Secretariat LDA path; however, its fingerprint file predates completion of the 150-question transcription. Full 150-record parity against the PYQ fingerprints was not independently verified.",
+      "newSecretariatPaper": "Fetched current file and parsed 150 question records; the prior index's PYQ fingerprint parity for all 150 remains unverified.",
+      "collisions": "Not assessed; no candidates drafted.",
+      "historicalClusters": "Not recalculated; retain 24 November historical figures only.",
+      "blocker": "Cannot complete fresh canonical-bank parse and validate complete 150-question Secretariat LDA fingerprint parity; semantic zero-repeat gate remains closed."
+    },
+    "subjectsCovered": [],
+    "examTracksCovered": [],
+    "sourceVerification": "No new question sources required because no candidates were drafted.",
+    "tests": "No question batch tests run; prior CI success is not a substitute for today's full-bank dedup scan.",
+    "pullRequest": null,
+    "mergeStatus": "Audit-only update; no question batch or canonical bank changes.",
+    "liveDeploymentVerified": false,
+    "liveDeploymentStatus": "Not checked against live Pages URL.",
+    "currentDailyTarget": 150,
+    "nextDailyTarget": 150,
+    "cumulativeUniqueAdditionsSinceRampStart": 525,
+    "remainingTo10000": 8594,
+    "decision": "Hold at 150. Do not draft or publish until complete canonical-bank content and current PYQ fingerprints can be rebuilt and compared."
   }
 }
