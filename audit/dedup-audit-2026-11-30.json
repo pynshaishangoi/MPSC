@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "repository": {
+    "visibility": "public",
+    "branch": "audit/2026-11-30-preflight",
+    "questionFilesChanged": false,
+    "embeddedBankChanged": false,
+    "serviceWorkerChanged": false,
+    "tests": "No fresh question validation run."
+  },
+  "repositoryVisibility": "public",
+  "target": 150,
+  "targetRationale": "Previous completed 24 November run achieved 118/130 (90.77%) and passed its recorded gates; next target is 150. Subsequent blocked preflights do not qualify for an increase.",
+  "startingActiveQuestions": 1406,
+  "startingActiveCountStatus": "Last full audit 2026-11-24; no later question-bank changes identified in merged PR descriptions; fresh parse unavailable.",
+  "production": {
+    "drafted": 0,
+    "validated": 0,
+    "merged": 0,
+    "activeUniqueAdditions": 0,
+    "rejected": 0
+  },
+  "dedup": {
+    "complete": false,
+    "exactChecksCompleted": false,
+    "optionInsensitiveChecksCompleted": false,
+    "semanticChecksCompleted": false,
+    "scope": {
+      "canonicalBank": "index.html blob SHA d517ce709fcd1bb7d5b4778376abe1592bb8232e; connector returned empty content on normal, line-range and base64 retrieval.",
+      "priorActiveIndex": "audit/dedup-index-2026-11-24.json; 1,406 prior active fingerprints.",
+      "pyqInventory": "audit/dedup-pyq-fingerprints-2026-11-23.json lists 19 files / 2,572 records and includes Secretariat LDA file path.",
+      "secretariatPaper": "pyq-papers/lda-secretariat-2025-series-i.json fetched and parsed; 150 records. The older PYQ fingerprint inventory's parity with the completed 150-record version was not verified.",
+      "archives": "22 archived batches recorded in prior audit; no new archive records."
+    },
+    "collisions": "Not assessed because no candidates were drafted.",
+    "historicalClusters": "Not recalculated; prior 24 November clusters remain historical only.",
+    "unresolved": "Full corpus integrity unresolved."
+  },
+  "subjectsCovered": [],
+  "examTracksCovered": [],
+  "sourceVerification": "No new question sources reviewed; no candidates drafted.",
+  "pullRequest": null,
+  "mergeStatus": "Audit-only changes proposed; no original-practice questions are included.",
+  "liveDeployment": {
+    "verified": false,
+    "status": "Not independently checked against the live Pages URL."
+  },
+  "previousCompletedRun": {
+    "date": "2026-11-24",
+    "target": 130,
+    "drafted": 135,
+    "validated": 118,
+    "merged": 118,
+    "targetAchievementRate": 0.9076923076923077,
+    "gatePassed": true
+  },
+  "nextDailyTarget": 150,
+  "cumulativeUniqueAdditionsSinceRampStart": 525,
+  "remainingTo10000": 8594,
+  "decision": "Hold daily target at 150; block drafting until the canonical active bank can be parsed and the complete current PYQ corpus can be fingerprint-verified."
+}
