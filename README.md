@@ -8,7 +8,7 @@ A mobile-friendly GitHub Pages study hub for Meghalaya competitive examinations.
 - **111 records tagged PYQ**. A PYQ tag is not the same as a complete paper.
 - **219 structured detailed explanations** across eight libraries: 52 History, 83 Polity, 20 English, 11 Arithmetic, 20 Meghalaya GK, 12 General Studies, 15 GST / Inspector of Taxes and 6 Current Affairs. This is **15.6% of the active bank**; 1,187 active IDs still need structured library explanations. The Meghalaya GK library explains 20 of 102 active regional questions (19.6%); 82 remain. The Arithmetic library adds worked solutions for 11 of 197 active questions (5.6%); 186 remain. Coverage is audited by ID in `audit/explanation-coverage-2026-11-06.json`.
 - **Study Notes:** 14 subject collections and 37 revision chapters (including 4 newly integrated collections from the 6 November uploaded-note analysis).
-- **MPSC Secretariat LDA May 2025 recruitment-cycle Series I:** 91 of 150 questions transcribed and checked against the official final answer key dated 17 December 2025; 59 remain.
+- **MPSC Secretariat LDA May 2025 recruitment-cycle Series I:** all 150 questions transcribed and independently explained. 147 are scoreable; Q27, Q141 and Q148 are explicitly unscored because the printed options do not support a defensible unique answer. The official final answer key dated 17 December 2025 is preserved separately; Q133 retains the documented independent-answer (D) versus official-key (C) discrepancy.
 
 ## Evidence-led exam preparation
 
