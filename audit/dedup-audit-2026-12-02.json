@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "repository": "pynshaishangoi/MPSC",
+  "visibility": "public",
+  "mainSha": "c41fde9dc1ff7b951faed79508b2c74b5f24788a",
+  "result": "preflight-blocked-no-new-questions",
+  "target": 150,
+  "nextTarget": 150,
+  "priorSuccessfulRun": {
+    "date": "2026-11-24",
+    "target": 130,
+    "validated": 118,
+    "merged": 118,
+    "targetAchievementRate": 0.9076923076923077,
+    "mergeGatePassed": true
+  },
+  "canonical": {
+    "path": "index.html",
+    "blobSha": "d517ce709fcd1bb7d5b4778376abe1592bb8232e",
+    "buildMarker": "2026-11-24-original-practice-118",
+    "activeQuestionCount": 1406,
+    "uniqueIdCount": 1406,
+    "embeddedImmediately": true,
+    "subjectDistribution": {
+      "Polity": 131,
+      "Meghalaya GK": 102,
+      "English": 108,
+      "History": 86,
+      "Science": 88,
+      "Economy": 87,
+      "Geography": 86,
+      "Aptitude": 30,
+      "Environment": 67,
+      "Officer Technical": 17,
+      "English • PYQ": 81,
+      "Environment • PYQ": 2,
+      "Geography • PYQ": 7,
+      "Economy • PYQ": 3,
+      "History • PYQ": 7,
+      "Polity • PYQ": 2,
+      "Science • PYQ": 7,
+      "Aptitude • PYQ": 2,
+      "Arithmetic": 197,
+      "GST / Inspector of Taxes": 100,
+      "General Science": 11,
+      "Reasoning": 60,
+      "Computer": 63,
+      "Static GK": 3,
+      "Current Affairs": 56,
+      "Art & Culture": 1,
+      "International Organisations": 1,
+      "Books & Authors": 1
+    }
+  },
+  "dedupScope": {
+    "activeBankFetched": true,
+    "archiveFilesInventoried": 22,
+    "archiveFilesFullyFetchedAndCompared": false,
+    "pyqFilesInventoried": 19,
+    "latestPyqFingerprintDate": "2026-11-23",
+    "completedSecretariatLdaPaperQuestions": 150,
+    "secretariatLdaReconciledToFreshFingerprints": false,
+    "exactChecks": false,
+    "optionInsensitiveChecks": false,
+    "semanticChecks": false
+  },
+  "accounting": {
+    "drafted": 0,
+    "validated": 0,
+    "rejected": 0,
+    "merged": 0,
+    "newActiveUnique": 0
+  },
+  "historicalDuplicateClusters": {
+    "activeNormalizedStem": 35,
+    "pyqNormalizedStem": 158,
+    "activeToPyqExactStem": 68,
+    "asOf": "previous audit; not recalculated"
+  },
+  "sourceReview": {
+    "newSourcesVerified": 0,
+    "changingFactsPublished": 0
+  },
+  "repositoryTests": {
+    "questionBatchTestsRun": false,
+    "auditTrackerSchemaTestsRun": false,
+    "reason": "No question batch or source changes proposed; no production PR."
+  },
+  "examTracksCovered": [],
+  "subjectsCovered": [],
+  "deployment": {
+    "verified": false,
+    "liveBuildMarkerVerified": false
+  },
+  "cumulativeUniqueAdditions": 525,
+  "remainingTo10000": 8594,
+  "notes": "The active embedded bank was successfully fetched and parsed in this run. The earlier empty-response limitation is no longer present. The full archive and PYQ comparison refresh remains incomplete, so no new practice questions were drafted or published."
+}
