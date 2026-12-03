@@ -4,10 +4,10 @@ A mobile-friendly GitHub Pages study hub for Meghalaya competitive examinations.
 
 ## Verified repository snapshot — 24 November 2026
 
-- **1,406 active unique question records**: 592 legacy embedded questions plus 814 records mirrored in 22 archived batches. All 1,406 are embedded directly in `index.html` for immediate offline availability; the archives are preserved for audit and are not a runtime dependency.
+- **1,414 active unique question records**: 592 legacy embedded questions plus 814 records mirrored in 22 archived batches. All 1,406 are embedded directly in `index.html` for immediate offline availability; the archives are preserved for audit and are not a runtime dependency.
 - **111 records tagged PYQ**. A PYQ tag is not the same as a complete paper.
-- **219 structured detailed explanations** across eight libraries: 52 History, 83 Polity, 20 English, 11 Arithmetic, 20 Meghalaya GK, 12 General Studies, 15 GST / Inspector of Taxes and 6 Current Affairs. This is **15.6% of the active bank**; 1,187 active IDs still need structured library explanations. The Meghalaya GK library explains 20 of 102 active regional questions (19.6%); 82 remain. The Arithmetic library adds worked solutions for 11 of 197 active questions (5.6%); 186 remain. Coverage is audited by ID in `audit/explanation-coverage-2026-11-06.json`.
-- **Study Notes:** 14 subject collections and 37 revision chapters (including 4 newly integrated collections from the 6 November uploaded-note analysis).
+- **227 structured detailed explanations** across eight libraries: 52 History, 83 Polity, 20 English, 11 Arithmetic, 20 Meghalaya GK, 12 General Studies, 15 GST / Inspector of Taxes and 14 Current Affairs. This is **16.1% of the active bank**; 1,187 active IDs still need structured library explanations. The Meghalaya GK library explains 20 of 102 active regional questions (19.6%); 82 remain. The Arithmetic library adds worked solutions for 11 of 197 active questions (5.6%); 186 remain. Coverage is audited by ID in `audit/explanation-coverage-2026-11-06.json`.
+- **Study Notes:** 15 subject collections and 41 revision chapters (including 4 newly integrated collections from the 6 November uploaded-note analysis).
 - **MPSC Secretariat LDA May 2025 recruitment-cycle Series I:** all 150 questions transcribed and independently explained. 147 are scoreable; Q27, Q141 and Q148 are explicitly unscored because the printed options do not support a defensible unique answer. The official final answer key dated 17 December 2025 is preserved separately; Q133 retains the documented independent-answer (D) versus official-key (C) discrepancy.
 
 ## Evidence-led exam preparation
@@ -173,3 +173,19 @@ The accepted batch has **zero exact stem collisions, zero stem-plus-option colli
 GST questions were checked against CGST Act Sections 16(4), 17(5)(a), 17(5)(c), 17(5)(h), 18(1)(a) and 56, alongside the November 2026 commencement review. The Finance Act 2026 changes to Sections 15, 34 and 54 effective 1 November 2026 do not change the specific provisions tested. Meghalaya regional facts were rechecked against the current Government of Meghalaya district directory and the Eastern West Khasi Hills district portal. The older CEO profile's 11-district figure is stale; the current State directory lists 12 districts. NEFT and RTGS questions use current RBI FAQs. Repository validation passed in [GitHub Actions run #44985252764](https://github.com/pynshaishangoi/MPSC/actions/runs/44985252764).
 
 The 21 November run achieved 54/90 (60%), so the target stayed at 90. The 22 November batch achieved 90/90 and merged in [PR #115](https://github.com/pynshaishangoi/MPSC/pull/115). A post-merge review found three same-skill or same-learning-objective overlaps and one stale district-count source; all four question records were corrected in [PR #117](https://github.com/pynshaishangoi/MPSC/pull/117), merged at commit `745db9ff1200e788f4ef169e54e242f6b99af1c4`. Correction validation passed in [run #44986400869](https://github.com/pynshaishangoi/MPSC/actions/runs/44986400869), and main-branch validation passed in [run #44986428297](https://github.com/pynshaishangoi/MPSC/actions/runs/44986428297). The GitHub Pages build/deployment workflow succeeded in [run #44986428168](https://github.com/pynshaishangoi/MPSC/actions/runs/44986428168), but the live URL could not be fetched to confirm build marker `2026-11-22-original-practice-90`; live deployment remains **unverified**. All correction gates passed, so the next daily target is **110**. Cumulative additions since the ramp began remain 306; 8,813 more unique questions are needed to reach 10,000. No private uploaded PDFs, personal data, private correspondence or copyrighted PYQ question-bank text were published.
+
+
+## Meghalaya job advertisements and 3 December current affairs — 2026-12-03
+
+The site now has a dedicated **Jobs** tab and a dated current-affairs feed, based on primary official sources checked on 3 December 2026.
+
+- MPSC Advertisement No. 01/2026–2027: 20 vacancies across five post categories; applications close 12 December 2026 at 17:00.
+- MPSC Advertisement No. 02/2026–2027: 18 Stenographer Grade III vacancies; graduate in any discipline plus 80 WPM shorthand; applications close 26 December 2026 at 17:00.
+- MATI Grade IV: the 1 December corrigendum says the online portal will be made operational shortly and revised application dates will be notified separately. It is not labelled as currently open.
+- The 3 December current-affairs feed covers the MPSC notices, MATI corrigendum, MoSPI's Q2 FY 2026–27 GDP estimate and RBI's draft wilful-defaulter directions.
+- Eight new question records (IDs 9543–9550) are embedded in the canonical question bank and mirrored in `question-batches/2026-12-03-current-affairs.json`. They are Original Practice, not PYQs.
+- Eight detailed explanations are added to `explanations/current-affairs.json`; the Study Notes library gains a dated Meghalaya recruitment and national current-affairs collection.
+
+Primary references: [MPSC Advertisement No. 01/2026–2027](https://mpsc.meghalaya.gov.in/advt/Advt12Nov2026.pdf), [MPSC Advertisement No. 02/2026–2027](https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf), [MATI corrigendum](https://meghalaya.gov.in/announce/content/52444), [MoSPI Q2 GDP note](https://mospi.gov.in/uploads/latestreleasesfiles/1796035596614-Press%20Note%20on%20GDP%20Estimates%20for%20Q2%202026-27.pdf), and [RBI draft-directions release](https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107).
+
+The service-worker cache version is advanced to `mpsc-smart-study-v5-62-20261203` and includes the new dated JSON resources.
