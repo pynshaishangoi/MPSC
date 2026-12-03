@@ -4,7 +4,7 @@
   "updatedDate": "2026-12-03",
   "repository": "pynshaishangoi/MPSC",
   "repositoryVisibility": "public",
-  "mainShaAtAudit": "7de046b4e4254d9a6bda6a0d02d24da302d57be4",
+  "mainShaAtAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
   "rampPolicy": "Start at 50; normally add 10 to next day's target; add 20 only after >=90% of target and all quality, deduplication, source, repository and merge gates pass; hold target after any failed gate; cap 250.",
   "rampStartTarget": 50,
   "currentDailyTarget": 150,
@@ -808,7 +808,7 @@
       "questionStemsOrAnswersChanged": false
     }
   },
-  "latestMainShaAtAudit": "7de046b4e4254d9a6bda6a0d02d24da302d57be4",
+  "latestMainShaAtAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
   "previousRunTwoBack": {
     "date": "2026-11-19",
     "target": 50,
@@ -829,7 +829,7 @@
     "githubActionsConclusion": "success",
     "deploymentVerified": false
   },
-  "currentMainShaAtRunEnd": "7de046b4e4254d9a6bda6a0d02d24da302d57be4",
+  "currentMainShaAtRunEnd": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
   "repositoryVisibilityVerifiedDate": "2026-12-03",
   "repositoryDefaultBranch": "main",
   "pendingRun": null,
@@ -863,7 +863,7 @@
       "nextTarget": 150
     }
   ],
-  "currentMainShaAtAudit": "7de046b4e4254d9a6bda6a0d02d24da302d57be4",
+  "currentMainShaAtAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
   "latestCompletedRun": {
     "date": "2026-11-24",
     "status": "completed",
@@ -1547,7 +1547,7 @@
     "postMergeMainSha": "ff4813b0109348751255f6e16d1b69311c4cd106",
     "optionOnlyFingerprintMatchesReviewed": 4
   },
-  "latestMainShaAtCurrentAudit": "7de046b4e4254d9a6bda6a0d02d24da302d57be4",
+  "latestMainShaAtCurrentAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
   "completedRun22": {
     "date": "2026-11-22",
     "status": "merged",
@@ -2455,7 +2455,7 @@
   },
   "latestAuditRun": {
     "date": "2026-12-03",
-    "status": "pending_merge",
+    "status": "completed",
     "target": 150,
     "startingActiveQuestions": 1406,
     "preReviewSameDayActiveQuestions": 1414,
@@ -2474,7 +2474,7 @@
     "dedupGatePassed": true,
     "sourceGatePassed": true,
     "repositoryGatePassed": true,
-    "mergeGatePassed": false,
+    "mergeGatePassed": true,
     "targetGatePassed": false,
     "gatePassed": false,
     "nextDailyTarget": 150,
@@ -2491,6 +2491,16 @@
     "activeDedupIndex": "audit/dedup-index-2026-12-03.json",
     "auditFile": "audit/dedup-audit-2026-12-03.json",
     "liveDeploymentVerified": false,
-    "notes": "Eight same-day Original Practice records were found in main; post-merge semantic review retained seven and removed question 9547 as a same-skill duplicate of question 9544. No official PYQ was changed. The net daily addition is seven, 4.67% of the 150 target, so the next target remains 150."
+    "notes": "Eight same-day Original Practice records were found in main; post-merge semantic review retained seven and removed question 9547 as a same-skill duplicate of question 9544. No official PYQ was changed. The net daily addition is seven, 4.67% of the 150 target, so the next target remains 150.",
+    "mainSha": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
+    "mergedMainSha": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
+    "postMergeAudit": true,
+    "postMergeActiveQuestions": 1413,
+    "postMergeArchiveRecords": 821,
+    "postMergeParityVerified": true,
+    "validationWorkflowRunId": 47029530560,
+    "validationConclusion": "success",
+    "pagesWorkflowRunId": 47029529274,
+    "pagesWorkflowStatus": "in_progress"
   }
 }
