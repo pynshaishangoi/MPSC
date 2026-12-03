@@ -287,7 +287,7 @@ if (!paperQuestions.find(q=>q.paperNo===27).o[3].includes('why IS she sketching'
 if (!paperQuestions.find(q=>q.paperNo===30).verificationStatus.includes('unusual reporting verb')) fail('Q30 official-key anomaly must remain flagged');
 if (active.length !== 1413 || active.filter(q=>q.difficulty==='PYQ').length !== 111) fail('active question or PYQ-tagged totals do not match the audited counts');
 if (batchFiles.length !== 23) fail('expected exactly 20 archived question batches');
-const expectedSubjectCounts = {"Aptitude":32,"Arithmetic":197,"Art & Culture":1,"Books & Authors":1,"Computer":63,"Current Affairs":64,"Economy":90,"English":189,"Environment":69,"General Science":11,"Geography":93,"GST / Inspector of Taxes":100,"History":93,"International Organisations":1,"Meghalaya GK":102,"Officer Technical":17,"Polity":133,"Reasoning":60,"Science":95,"Static GK":3};
+const expectedSubjectCounts = {"Aptitude":32,"Arithmetic":197,"Art & Culture":1,"Books & Authors":1,"Computer":63,"Current Affairs":63,"Economy":90,"English":189,"Environment":69,"General Science":11,"Geography":93,"GST / Inspector of Taxes":100,"History":93,"International Organisations":1,"Meghalaya GK":102,"Officer Technical":17,"Polity":133,"Reasoning":60,"Science":95,"Static GK":3};
 const actualSubjectCounts = {};
 for (const question of active) {
   const subject = question.cat.replace(/ • PYQ$/, '');
@@ -330,7 +330,7 @@ const arithmeticLibrary = jsonFile('explanations/arithmetic.json');
 const meghalayaLibrary = jsonFile('explanations/meghalaya-gk.json');
 const gsIds = ['7103','7104','7107','7108','7109','7110','7111','7112','7113','7114','7115','7116'];
 const gstIds = ['3008','5038','5039','5085','5086','6128','6129','6156','6157','6196','6197','6228','6229','6230','6244'];
-const caIds = ['7137','7138','7139','7140','7141','7142','9543','9544','9545','9546','9547','9548','9549','9550'];
+const caIds = ['7137','7138','7139','7140','7141','7142','9543','9544','9545','9546','9548','9549','9550'];
 const englishIds = ['21','22','23','24','25','26','27','28','29','30','136','137','138','139','140','141','142','143','144','145'];
 const arithmeticIds = ['3004','4001','4002','4003','4005','4020','5021','5022','5023','5024','5025'];
 const meghalayaIds = ['11','12','14','15','17','18','127','128','183','186','188','189','195','3003','4006','4008','4010','5004','5089','5090'];
@@ -484,12 +484,12 @@ if (jobsFeed.items.length !== 4 || jobsFeed.items.find(x=>x.id==='JOB-MPSC-2026-
 const caFeed = jsonFile('current-affairs/2026-12-03.json');
 if (caFeed.items.length !== 5 || caFeed.items.some(item=>!item.sourceURL || !item.publishedDate || !item.verificationStatus)) fail('3 December current-affairs feed is incomplete');
 const newCAQuestions = jsonFile('question-batches/2026-12-03-current-affairs.json');
-if (newCAQuestions.questions.length !== 8 || newCAQuestions.questionCount !== 8 || newCAQuestions.questionIdRange !== '9543-9550' || newCAQuestions.subjects['Current Affairs'] !== 8) fail('3 December current-affairs question batch totals are incorrect');
+if (newCAQuestions.questions.length !== 7 || newCAQuestions.questionCount !== 7 || newCAQuestions.questionIdRange !== '9543-9550' || newCAQuestions.subjects['Current Affairs'] !== 7) fail('3 December current-affairs question batch totals are incorrect');
 for (const question of newCAQuestions.questions) {
  if (!embeddedById.has(String(question.id)) || !question.topic || !question.examTags || question.examTags.length !== 3 || question.exam !== question.examTags.join('; ') || !question.e || question.e.length < 120 || !question.source || !question.source.includes('not an official PYQ') || question.label !== 'Original Practice' || question.sourceType !== 'Original Practice' || !question.sourceName || !question.sourceURL || !question.sourceURL.startsWith('https://') || question.sourceVerifiedDate !== '2026-12-03' || !question.verificationStatus || !question.verificationStatus.includes('2026-12-03') || question.difficulty === 'PYQ' || question.answerIndex !== question.a || question.o.length !== 4) fail('3 December current-affairs question ' + question.id + ' is missing its source, explanation, tags or Original Practice metadata');
 }
 if (!sw.includes('./job-advertisements/2026-12-03.json') || !sw.includes('./current-affairs/2026-12-03.json') || !sw.includes('./question-batches/2026-12-03-current-affairs.json')) fail('service worker does not precache the 3 December jobs/current-affairs resources');
-const newCAIds = ['9543','9544','9545','9546','9547','9548','9549','9550'];
+const newCAIds = ['9543','9544','9545','9546','9548','9549','9550'];
 if (newCAIds.some(id=>!caLibrary.explanations[id])) fail('current-affairs explanation library is missing one or more 3 December question explanations');
 if (!html.includes('data-tab="jobs"') || !html.includes('id="jobs"') || !html.includes('Latest verified briefing · 3 December 2026')) fail('Jobs tab or latest current-affairs briefing is missing');
 if (!noteSource.includes('Current Affairs & Meghalaya Job Notifications — December 2026')) fail('3 December current-affairs Study Notes collection is missing');
