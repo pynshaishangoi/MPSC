@@ -3,10 +3,10 @@
   "date": "2026-12-03",
   "batchType": "Original Practice",
   "title": "Meghalaya Recruitment & National Current Affairs — 3 December 2026",
-  "questionCount": 8,
+  "questionCount": 7,
   "questionIdRange": "9543-9550",
   "subjects": {
-    "Current Affairs": 8
+    "Current Affairs": 7
   },
   "examTracks": [
     "MPSC Inspector of Taxes",
@@ -152,40 +152,6 @@
       "difficulty": "Moderate"
     },
     {
-      "id": 9547,
-      "cat": "Current Affairs",
-      "topic": "Meghalaya recruitment — MPSC Advertisement No. 01/2026–2027",
-      "q": "How many total posts are advertised across the five post categories in MPSC Advertisement No. 01/2026–2027?",
-      "o": [
-        "12",
-        "18",
-        "20",
-        "25"
-      ],
-      "a": 2,
-      "answerIndex": 2,
-      "e": "Correct answer: 20 posts: Assistant Engineer (Mechanical) 4, Assistant Research Officer 5, Junior Athletic Coach 2, Junior Archery Coach 1 and Journalist 8. The official advertisement provides the category-wise roster and eligibility for each post.",
-      "sourceName": "Meghalaya Public Service Commission — Advertisement No. 01/2026–2027",
-      "sourceURL": "https://mpsc.meghalaya.gov.in/advt/Advt12Nov2026.pdf",
-      "sourceVerifiedDate": "2026-12-03",
-      "verificationStatus": "Verified by summing the five post-wise vacancy totals in the official MPSC advertisement Verified 2026-12-03.",
-      "exam": "MPSC Inspector of Taxes; DSC East Khasi Hills LDA-cum-Typist; MPSC Secretariat LDA",
-      "examTags": [
-        "MPSC Inspector of Taxes",
-        "DSC East Khasi Hills LDA-cum-Typist",
-        "MPSC Secretariat LDA"
-      ],
-      "tags": [
-        "Current Affairs",
-        "Meghalaya recruitment — MPSC Advertisement No. 01/2026–2027",
-        "Original Practice"
-      ],
-      "label": "Original Practice",
-      "sourceType": "Original Practice",
-      "source": "Original Practice — independently authored from official MPSC, Meghalaya Government, RBI and MoSPI notices; not an official PYQ.",
-      "difficulty": "Moderate"
-    },
-    {
       "id": 9548,
       "cat": "Current Affairs",
       "topic": "RBI draft directions — Wilful defaulters",
@@ -287,5 +253,26 @@
       "source": "Original Practice — independently authored from official MPSC, Meghalaya Government, RBI and MoSPI notices; not an official PYQ.",
       "difficulty": "Moderate"
     }
-  ]
+  ],
+  "questionIds": [
+    9543,
+    9544,
+    9545,
+    9546,
+    9548,
+    9549,
+    9550
+  ],
+  "deduplication": {
+    "reviewDate": "2026-12-03",
+    "exactStemCollisions": 0,
+    "optionSetCollisions": 0,
+    "withinBatchNearPairsDetected": 4,
+    "withinBatchNearPairsRetainedAfterManualReview": 3,
+    "withinBatchNearPairsRejected": 1,
+    "postMergeRejectedQuestionIds": [
+      9547
+    ],
+    "rejectionReason": "Question 9547 also asked the total vacancy count in a different MPSC advertisement, duplicating question 9544's factual-recall skill and learning objective. The official/source facts differ, but the tested skill and objective do not materially differ. The item was removed from Original Practice; no official PYQ was changed."
+  }
 }
