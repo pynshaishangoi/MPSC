@@ -1616,8 +1616,11 @@
         "4",
         "5"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The codes 253 and 546 share digit 5, which represents 'old'. The codes 253 and 378 share digit 3, which represents 'books'. In 253, the remaining digit 2 therefore represents 'are'. Option B.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 134,
@@ -1730,8 +1733,11 @@
         "110",
         "125"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Let x be the number of ₹20 notes and y the number of ₹50 notes. x + y = 324 and 20x + 50y = 12,450. Subtracting 20(x+y)=6,480 gives 30y=5,970, so y=199 and x=125. Option D.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 142,
