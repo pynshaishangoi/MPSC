@@ -1,0 +1,92 @@
+{
+  "updatedAt": "2026-12-03",
+  "title": "Meghalaya Government Job Advertisements & Recruitment Notices",
+  "methodology": "Listings are transcribed from official Meghalaya Government and MPSC notices. Always read the complete advertisement and check the official portal for amendments before applying. No private agent or fee-collection link is provided.",
+  "items": [
+    {
+      "id": "JOB-MPSC-2026-01",
+      "title": "MPSC Advertisement No. 01/2026–2027",
+      "department": "Meghalaya Public Service Commission",
+      "publishedDate": "2026-11-12",
+      "status": "Applications open",
+      "deadline": "2026-12-12T17:00:00+05:30",
+      "deadlineDisplay": "12 December 2026, 5:00 PM",
+      "vacancies": 20,
+      "posts": [
+        {
+          "name": "Assistant Engineer (Mechanical), PWD (R&B)",
+          "vacancies": 4
+        },
+        {
+          "name": "Assistant Research Officer, Finance (Economic Affairs) Department",
+          "vacancies": 5
+        },
+        {
+          "name": "Junior Athletic Coach",
+          "vacancies": 2
+        },
+        {
+          "name": "Junior Archery Coach",
+          "vacancies": 1
+        },
+        {
+          "name": "Journalist, Directorate of Information & Public Relations",
+          "vacancies": 8
+        }
+      ],
+      "eligibilitySummary": "Post-specific qualifications apply. These include a Mechanical Engineering degree for Assistant Engineer; specified postgraduate or honours qualifications/experience for Assistant Research Officer; recognised coaching qualifications for the coach posts; and a journalism/mass-communication qualification for Journalist. See the full advertisement.",
+      "applicationMode": "Online through the MPSC website. Candidates should update their profile and read the advertisement, roster, age and fee conditions.",
+      "officialNoticeURL": "https://mpsc.meghalaya.gov.in/advt/Advt12Nov2026.pdf",
+      "applicationPortalURL": "https://mpsc.meghalaya.gov.in/advertisements.html",
+      "sourceName": "MPSC Advertisement No. 01/2026–2027, dated 12 November 2026",
+      "verificationStatus": "Vacancy totals and closing time checked against the official MPSC advertisement."
+    },
+    {
+      "id": "JOB-MPSC-2026-02",
+      "title": "MPSC Advertisement No. 02/2026–2027 — Stenographer Grade III",
+      "department": "Meghalaya Public Service Commission",
+      "publishedDate": "2026-11-26",
+      "status": "Applications open",
+      "deadline": "2026-12-26T17:00:00+05:30",
+      "deadlineDisplay": "26 December 2026, 5:00 PM",
+      "vacancies": 18,
+      "posts": [
+        {
+          "name": "Stenographer Grade III under Heads of Department and Meghalaya Secretariat",
+          "vacancies": 18
+        }
+      ],
+      "eligibilitySummary": "Graduate in any discipline from a recognised university with a minimum shorthand speed of 80 words per minute. Check the advertisement for category-wise roster, age, pay level and other conditions.",
+      "applicationMode": "Online through the MPSC website. First-time applicants must complete one-time registration; existing applicants should update their profile.",
+      "officialNoticeURL": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf",
+      "applicationPortalURL": "https://mpsc.meghalaya.gov.in/advertisements.html",
+      "sourceName": "MPSC Advertisement No. 02/2026–2027, dated 26 November 2026",
+      "verificationStatus": "18 total posts, graduate qualification, 80 WPM shorthand requirement and 26 December 2026, 5 PM deadline checked against the official advertisement."
+    },
+    {
+      "id": "JOB-MATI-2026-G4",
+      "title": "MATI Grade IV — Peon, Cleaner, Sweeper and Chowkidar",
+      "department": "Meghalaya Administrative Training Institute, Mawdiangdiang",
+      "publishedDate": "2026-11-24",
+      "status": "Revised application schedule awaited — do not assume applications are open",
+      "scheduleUpdateDate": "2026-12-01",
+      "eligibilitySummary": "Refer to the original official advertisement for post-wise eligibility and conditions. The 1 December corrigendum states that the online portal will be made operational shortly and revised commencement/closing dates will be notified separately.",
+      "applicationMode": "Wait for the revised schedule on mati.gov.in, the State Portal or leading local dailies.",
+      "officialNoticeURL": "https://meghalaya.gov.in/announce/content/52444",
+      "originalAdvertisementURL": "https://meghalaya.gov.in/recruitment/content/52393",
+      "departmentWebsiteURL": "https://mati.gov.in/",
+      "sourceName": "Meghalaya Government corrigendum dated 1 December 2026",
+      "verificationStatus": "The corrigendum confirms that the online application portal is not yet operational and that revised dates will be announced separately."
+    },
+    {
+      "id": "JOB-PRB-NAIK-2026-12-01",
+      "title": "Naik Physical Efficiency Test (PET) result sheet",
+      "department": "Prison Recruitment Board, Shillong",
+      "publishedDate": "2026-12-01",
+      "status": "Result / recruitment update",
+      "officialNoticeURL": "https://meghalaya.gov.in/meghalaya/index.php/whats-new/announcements",
+      "sourceName": "Meghalaya Government recruitment announcements, 1 December 2026",
+      "verificationStatus": "Official State Portal listing; candidates should open the result sheet and verify their roll number."
+    }
+  ]
+}

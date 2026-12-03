@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "title": "Daily Current Affairs & Meghalaya Recruitment — 3 December 2026",
+  "methodology": "Publication dates refer to the original official notice/release date. Official MPSC, Meghalaya Government, MoSPI and RBI sources are prioritised. A recruitment notice is not an endorsement; applicants must read the complete official advertisement. Draft policy proposals are labelled as proposals, not final rules. Current-affairs questions are original practice, not PYQs.",
+  "items": [
+    {
+      "id": "CA-2026-12-03-01",
+      "category": "Meghalaya recruitment",
+      "headline": "MPSC Advertisement No. 02/2026–2027: 18 Stenographer Grade III posts",
+      "publishedDate": "2026-11-26",
+      "summary": "MPSC advertised 18 Stenographer Grade III posts under Heads of Department and Meghalaya Secretariat. Essential qualification: graduation in any discipline from a recognised university and shorthand speed of at least 80 WPM. Online applications close at 17:00 on 26 December 2026.",
+      "examRelevance": [
+        "Meghalaya government recruitment",
+        "MPSC notices",
+        "Stenography eligibility"
+      ],
+      "sourceName": "Meghalaya Public Service Commission",
+      "sourceURL": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf",
+      "verificationStatus": "Official MPSC advertisement checked 3 December 2026."
+    },
+    {
+      "id": "CA-2026-12-03-02",
+      "category": "Meghalaya recruitment",
+      "headline": "MPSC Advertisement No. 01/2026–2027: five post categories, 20 vacancies",
+      "publishedDate": "2026-11-12",
+      "summary": "The advertisement covers Assistant Engineer (Mechanical), Assistant Research Officer, Junior Athletic Coach, Junior Archery Coach and Journalist posts, totalling 20 vacancies. Online applications close at 17:00 on 12 December 2026.",
+      "examRelevance": [
+        "Meghalaya public service recruitment",
+        "Government departments",
+        "Application deadlines"
+      ],
+      "sourceName": "Meghalaya Public Service Commission",
+      "sourceURL": "https://mpsc.meghalaya.gov.in/advt/Advt12Nov2026.pdf",
+      "verificationStatus": "Official MPSC advertisement checked 3 December 2026."
+    },
+    {
+      "id": "CA-2026-12-03-03",
+      "category": "Meghalaya recruitment / administration",
+      "headline": "MATI Grade IV recruitment: revised application schedule awaited",
+      "publishedDate": "2026-12-01",
+      "summary": "A State Government corrigendum says the MATI Grade IV online application portal will be made operational shortly. Revised commencement and closing dates will be notified separately on mati.gov.in, the State Portal and in leading local dailies. Other eligibility and recruitment conditions remain unchanged.",
+      "examRelevance": [
+        "Meghalaya administration",
+        "Recruitment corrigenda",
+        "Official notification monitoring"
+      ],
+      "sourceName": "Meghalaya Government — Personnel & A.R. Department",
+      "sourceURL": "https://meghalaya.gov.in/announce/content/52444",
+      "secondarySourceURL": "https://meghalaya.gov.in/recruitment/content/52393",
+      "verificationStatus": "Official State Portal corrigendum dated 1 December 2026; no revised dates announced in the notice."
+    },
+    {
+      "id": "CA-2026-12-03-04",
+      "category": "Indian economy / national accounts",
+      "headline": "Q2 FY 2026–27 real GDP growth estimated at 7.9%",
+      "publishedDate": "2026-11-30",
+      "summary": "MoSPI's National Statistics Office estimated real GDP growth at 7.9% for July–September 2026, with nominal GDP growth of 12.5% and real GVA growth of 7.8%. The secondary sector grew 9.6% at constant prices and the tertiary sector 8.8%.",
+      "examRelevance": [
+        "GDP and GVA",
+        "National income accounting",
+        "Indian economy"
+      ],
+      "sourceName": "MoSPI — National Statistics Office",
+      "sourceURL": "https://mospi.gov.in/uploads/latestreleasesfiles/1796035596614-Press%20Note%20on%20GDP%20Estimates%20for%20Q2%202026-27.pdf",
+      "verificationStatus": "Official GDP press note dated 30 November 2026."
+    },
+    {
+      "id": "CA-2026-12-03-05",
+      "category": "Banking regulation / RBI",
+      "headline": "RBI invites comments on draft Wilful Defaulters and Large Defaulters Directions, 2026",
+      "publishedDate": "2026-12-02",
+      "summary": "RBI proposes to raise the threshold for classification and reporting of wilful defaulters from ₹25 lakh to ₹50 lakh prospectively from 1 April 2027. The draft also proposes a streamlined one-stage identification process with safeguards and a board-level special committee for material cases. Comments are invited up to 28 December 2026.",
+      "examRelevance": [
+        "RBI regulation",
+        "Wilful defaulters",
+        "Public consultation versus final directions"
+      ],
+      "sourceName": "Reserve Bank of India",
+      "sourceURL": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
+      "verificationStatus": "Official RBI draft-directions press release dated 2 December 2026; proposal is not yet final."
+    }
+  ]
+}

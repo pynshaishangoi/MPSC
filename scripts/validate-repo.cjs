@@ -34,7 +34,7 @@ catch (error) { fail('embedded question array is not valid JSON: ' + error.messa
 
 const sw = fs.readFileSync('sw.js', 'utf8');
 const readme = fs.readFileSync('README.md', 'utf8');
-if (!readme.includes('1,406 active unique question records') || !readme.includes('814 records mirrored in 22 archived batches') || !readme.includes('15.6% of the active bank') || !readme.includes('102 active regional questions') || !readme.includes('197 active questions') || !readme.includes('14 subject collections and 37 revision chapters')) fail('README snapshot counts are stale');
+if (!readme.includes('1,414 active unique question records') || !readme.includes('822 records mirrored in 23 archived batches') || !readme.includes('16.1% of the active bank') || !readme.includes('102 active regional questions') || !readme.includes('197 active questions') || !readme.includes('15 subject collections and 40 revision chapters')) fail('README snapshot counts are stale');
 try { new vm.Script(sw, { filename: 'sw.js' }); }
 catch (error) { fail('service-worker JavaScript syntax: ' + error.message); }
 const cacheVersion = (sw.match(/const CACHE="([^"]+)"/) || [])[1];
@@ -78,7 +78,7 @@ for (const name of batchFiles) {
   archiveCount += batch.questions.length;
 }
 if (embedded.length !== 592 + archiveCount) fail('canonical embedded Q must equal the 592 legacy questions plus every archived question-batch record');
-if (batchFiles.length < 22 || archiveIdSet.size !== archiveCount || archiveCount !== 814) fail('question-batch archives must include the 20 audited batches and every archive ID must be unique');
+if (batchFiles.length < 23 || archiveIdSet.size !== archiveCount || archiveCount !== 822) fail('question-batch archives must include the 20 audited batches and every archive ID must be unique');
 for (const question of active) {
   if (!question.q || !Array.isArray(question.o) || question.o.length !== 4) fail('question ' + question.id + ' must have a prompt and exactly four options');
   if (!Number.isInteger(question.a) || question.a < 0 || question.a >= question.o.length) fail('question ' + question.id + ' has an invalid answer index');
@@ -174,7 +174,7 @@ for (const question of expansionBatch19.questions) {
   if (!question.topic || !question.exam || !Array.isArray(question.examTags) || question.examTags.length !== 2 || !question.e || question.e.length < 120 || !question.source || !question.source.includes('not an official PYQ') || question.label !== 'Original Practice' || question.sourceType !== 'Original Practice' || !question.sourceURL || !question.sourceURL.startsWith('https://') || question.sourceVerifiedDate !== '2026-11-19' || !question.verificationStatus || !question.verificationStatus.includes('2026-11-19') || question.difficulty === 'PYQ' || question.answerIndex !== question.a || question.o.length !== 4) fail('19 November question ' + question.id + ' needs topic/exam tags, four options, answer, teaching explanation, source and Original Practice label');
 }
 if (!sw.includes('./question-batches/2026-11-19-original-practice.json')) fail('service worker does not precache 19 November original-practice archive');
-if (!html.includes('mpsc-build') || !html.includes('2026-11-24-original-practice-118') || !html.includes('Q.length') || html.includes('question-batches/')) fail('24 November build marker, Q.length dashboard count or offline-first loader is incorrect');
+if (!html.includes('mpsc-build') || !html.includes('2026-12-03-jobs-current-affairs-8') || !html.includes('Q.length') || html.includes('question-batches/')) fail('24 November build marker, Q.length dashboard count or offline-first loader is incorrect');
 const expansionBatch20 = jsonFile('question-batches/2026-11-20-original-practice.json');
 if (expansionBatch20.questions.length !== 70 || expansionBatch20.questionIdRange !== '9101-9170' || expansionBatch20.candidateCount !== 81 || expansionBatch20.rejectedCandidates !== 11 || Object.values(expansionBatch20.subjects).reduce((sum,value)=>sum+value,0)!==70) fail('20 November original-practice batch count, ID range, candidate or subject totals are incorrect');
 for (const question of expansionBatch20.questions) {
@@ -196,7 +196,7 @@ for (const [id, expected] of Object.entries(sourceCorrections20)) {
 }
 if (expansionBatch20.questions[69].id !== 9170 || !expansionBatch20.questions[69].sourceURL.includes('final-notification-mawtneng')) fail('20 November Meghalaya current-affairs question must cite the official Mawtneng BHS notification page');
 if (!sw.includes('./question-batches/2026-11-20-original-practice.json')) fail('service worker does not precache 20 November original-practice archive');
-if (!html.includes('mpsc-build') || !html.includes('2026-11-24-original-practice-118')) fail('20 November canonical build marker is missing');
+if (!html.includes('mpsc-build') || !html.includes('2026-12-03-jobs-current-affairs-8')) fail('20 November canonical build marker is missing');
 
 const expansionBatch21 = jsonFile('question-batches/2026-11-21-original-practice.json');
 if (expansionBatch21.questions.length !== 54 || expansionBatch21.questionIdRange !== '9171-9224' || expansionBatch21.candidateCount !== 60 || expansionBatch21.rejectedCandidateCount !== 6 || Object.values(expansionBatch21.subjects).reduce((sum,value)=>sum+value,0)!==54) fail('21 November original-practice batch count, ID range, candidate or subject totals are incorrect');
@@ -223,8 +223,8 @@ for (const question of expansionBatch22.questions) {
 if (expansionBatch22.deduplication?.exactStemCollisions !== 0 || expansionBatch22.deduplication?.optionSetCollisions !== 0 || expansionBatch22.deduplication?.nearSemanticCandidatesRejected !== 15 || expansionBatch22.deduplication?.existingBankNearDuplicateCandidatesRejected !== 1 || expansionBatch22.deduplication?.withinBatchNearDuplicatePairs !== 2 || expansionBatch22.deduplication?.finalBatchNearPairs !== 0 || expansionBatch22.deduplication?.unresolvedSemanticCollisions !== 0 || expansionBatch22.deduplication?.optionOnlyFingerprintMatchesReviewed !== 6 || expansionBatch22.deduplication?.existingBankNearDuplicateDetails?.length !== 1) fail('22 November batch collision audit is incomplete');
 if (expansionBatch22.legalVerification?.asOf !== '2026-11-22' || expansionBatch22.legalVerification?.testedSections?.join(',') !== '16(4),17(5)(a),17(5)(c),17(5)(h),18(1)(a),56') fail('22 November GST legal verification is missing or incomplete');
 if (!sw.includes('./question-batches/2026-11-22-original-practice.json')) fail('service worker does not precache 22 November original-practice archive');
-if (!sw.includes('mpsc-smart-study-v5-61-20261124')) fail('service-worker cache version was not advanced for 22 November');
-if (!html.includes('mpsc-build') || !html.includes('2026-11-24-original-practice-118') || !html.includes('Q.length') || /fetch\([^)]*question-batches/.test(html)) fail('22 November build marker, Q.length dashboard count or offline-first loader is incorrect');
+if (!sw.includes('mpsc-smart-study-v5-62-20261203')) fail('service-worker cache version was not advanced for 22 November');
+if (!html.includes('mpsc-build') || !html.includes('2026-12-03-jobs-current-affairs-8') || !html.includes('Q.length') || /fetch\([^)]*question-batches/.test(html)) fail('22 November build marker, Q.length dashboard count or offline-first loader is incorrect');
 
 const dedupIndex21 = jsonFile('audit/dedup-index-2026-11-21.json');
 if (dedupIndex21.schemaVersion !== 6 || dedupIndex21.canonical.questionCount !== 1097 || dedupIndex21.canonical.activeFingerprints.length !== 1097 || dedupIndex21.officialPyq.fileCount !== 18 || dedupIndex21.officialPyq.questionCount !== 2433 || dedupIndex21.archive.fileCount !== 19 || dedupIndex21.archive.questionCount !== 505 || dedupIndex21.allPyqFiles.fileCount !== 19 || dedupIndex21.allPyqFiles.questionCount !== 2572) fail('21 November full-bank dedup index totals are incorrect');
@@ -285,9 +285,9 @@ for (let number = 1; number <= 91; number++) {
 }
 if (!paperQuestions.find(q=>q.paperNo===27).o[3].includes('why IS she sketching')) fail('Q27 source/key anomaly must remain visible');
 if (!paperQuestions.find(q=>q.paperNo===30).verificationStatus.includes('unusual reporting verb')) fail('Q30 official-key anomaly must remain flagged');
-if (active.length !== 1406 || active.filter(q=>q.difficulty==='PYQ').length !== 111) fail('active question or PYQ-tagged totals do not match the audited counts');
-if (batchFiles.length !== 22) fail('expected exactly 20 archived question batches');
-const expectedSubjectCounts = {"Aptitude":32,"Arithmetic":197,"Art & Culture":1,"Books & Authors":1,"Computer":63,"Current Affairs":56,"Economy":90,"English":189,"Environment":69,"General Science":11,"Geography":93,"GST / Inspector of Taxes":100,"History":93,"International Organisations":1,"Meghalaya GK":102,"Officer Technical":17,"Polity":133,"Reasoning":60,"Science":95,"Static GK":3};
+if (active.length !== 1414 || active.filter(q=>q.difficulty==='PYQ').length !== 111) fail('active question or PYQ-tagged totals do not match the audited counts');
+if (batchFiles.length !== 23) fail('expected exactly 20 archived question batches');
+const expectedSubjectCounts = {"Aptitude":32,"Arithmetic":197,"Art & Culture":1,"Books & Authors":1,"Computer":63,"Current Affairs":64,"Economy":90,"English":189,"Environment":69,"General Science":11,"Geography":93,"GST / Inspector of Taxes":100,"History":93,"International Organisations":1,"Meghalaya GK":102,"Officer Technical":17,"Polity":133,"Reasoning":60,"Science":95,"Static GK":3};
 const actualSubjectCounts = {};
 for (const question of active) {
   const subject = question.cat.replace(/ • PYQ$/, '');
@@ -330,7 +330,7 @@ const arithmeticLibrary = jsonFile('explanations/arithmetic.json');
 const meghalayaLibrary = jsonFile('explanations/meghalaya-gk.json');
 const gsIds = ['7103','7104','7107','7108','7109','7110','7111','7112','7113','7114','7115','7116'];
 const gstIds = ['3008','5038','5039','5085','5086','6128','6129','6156','6157','6196','6197','6228','6229','6230','6244'];
-const caIds = ['7137','7138','7139','7140','7141','7142'];
+const caIds = ['7137','7138','7139','7140','7141','7142','9543','9544','9545','9546','9547','9548','9549','9550'];
 const englishIds = ['21','22','23','24','25','26','27','28','29','30','136','137','138','139','140','141','142','143','144','145'];
 const arithmeticIds = ['3004','4001','4002','4003','4005','4020','5021','5022','5023','5024','5025'];
 const meghalayaIds = ['11','12','14','15','17','18','127','128','183','186','188','189','195','3003','4006','4008','4010','5004','5089','5090'];
@@ -338,7 +338,7 @@ for (const [name,library,ids] of [['General Studies',gsLibrary,gsIds],['GST',gst
   if (Object.keys(library.explanations || {}).length !== ids.length || ids.some(id => !library.explanations[id])) fail(name + ' explanation library does not cover its audited question IDs');
 }
 const allStructured = new Set([...Object.keys(historyLibrary.explanations),...Object.keys(polityLibrary.explanations),...Object.keys(gsLibrary.explanations),...Object.keys(gstLibrary.explanations),...Object.keys(caLibrary.explanations),...Object.keys(englishLibrary.explanations),...Object.keys(arithmeticLibrary.explanations),...Object.keys(meghalayaLibrary.explanations)]);
-if (allStructured.size !== 219) fail('structured explanation total must be 219 unique active IDs');
+if (allStructured.size !== 227) fail('structured explanation total must be 227 unique active IDs');
 if (arithmeticLibrary.questionCount !== 11 || arithmeticIds.some(id=>!active.some(q=>String(q.id)===id&&q.cat==='Arithmetic'))) fail('Arithmetic library must cover the 11 selected active Arithmetic IDs');
 for (const id of arithmeticIds) { const d=arithmeticLibrary.explanations[id]; if (!d.formula || !d.steps || !d.check || !d.commonMistakes || !Array.isArray(d.references) || !d.references.length || d.references.some(r=>!r.label || !r.url || !r.url.startsWith('https://'))) fail('Arithmetic explanation '+id+' is missing a formula, worked steps, check, common-mistake note or valid HTTPS reference'); }
 if (englishLibrary.questionCount !== 20 || englishIds.some(id=>!active.some(q=>String(q.id)===id&&/^English/.test(q.cat)))) fail('English explanation library must cover the 20 selected active English question IDs');
@@ -358,7 +358,7 @@ if (!notesMatch) fail('could not locate Study Notes library');
 const noteSource = notesMatch[1];
 const subjectCount = (noteSource.match(/\{id:'/g) || []).length;
 const chapterCount = (noteSource.match(/\['[^']+',\[/g) || []).length;
-if (subjectCount !== 14 || chapterCount !== 37) fail('Study Notes expected 14 subjects / 37 chapters, found ' + subjectCount + ' / ' + chapterCount);
+if (subjectCount !== 15 || chapterCount !== 40) fail('Study Notes expected 15 subjects / 40 chapters, found ' + subjectCount + ' / ' + chapterCount);
 if (!noteSource.includes('Agriculture, millets & local livelihoods') || !noteSource.includes('Scrutiny and evidence-led return review') || !noteSource.includes('State finance & Union tax devolution') || !noteSource.includes('Finance Commission, tax devolution & grants') || !noteSource.includes('Cryosphere & climate overshoot')) fail('new Study Notes chapters are missing');
 if (!script.includes("const key='mpscV4'")) fail('local progress storage key changed unexpectedly');
 if (!script.includes('mpscTopicPracticeSelectionV1') || !script.includes('function subjectTopicMatches') || !script.includes('ACTIVE_SUBJECT_PRACTICE')) fail('topic-specific practice selection is missing');
@@ -467,8 +467,8 @@ if (new Set(ids23).size !== 101 || ids23.some(id=>!embeddedById.has(id))) fail('
 for (const q of expansionBatch23.questions) {
  if (!q.topic || !q.examTags || !q.examTags.length || !q.e || q.e.length < 70 || !q.source || !q.source.includes('not an official PYQ') || q.label !== 'Original Practice' || q.sourceType !== 'Original Practice' || !q.sourceName || !q.sourceURL || !q.sourceURL.startsWith('https://') || q.sourceVerifiedDate !== '2026-11-23' || !q.verificationStatus || q.answerIndex !== q.a) fail('23 November question ' + q.id + ' is missing explanation, source, date, tags or Original Practice label');
 }
-if (!sw.includes('./question-batches/2026-11-23-original-practice.json') || !sw.includes('mpsc-smart-study-v5-61-20261124')) fail('23 November archive or current service-worker cache version is missing');
-if (!html.includes('2026-11-24-original-practice-118') || !html.includes('Q.length')) fail('23 November build marker or Q.length dashboard count is missing');
+if (!sw.includes('./question-batches/2026-11-23-original-practice.json') || !sw.includes('mpsc-smart-study-v5-62-20261203')) fail('23 November archive or current service-worker cache version is missing');
+if (!html.includes('2026-12-03-jobs-current-affairs-8') || !html.includes('Q.length')) fail('23 November build marker or Q.length dashboard count is missing');
 const dedupIndex23 = jsonFile('audit/dedup-index-2026-11-23.json');
 if (dedupIndex23.schemaVersion !== 8 || dedupIndex23.canonical.questionCount !== 1288 || dedupIndex23.canonical.activeFingerprints.length !== 1288 || dedupIndex23.officialPyq.questionCount !== 2433 || dedupIndex23.allPyqFiles.questionCount !== 2572 || dedupIndex23.archive.fileCount !== 21 || dedupIndex23.archive.questionCount !== 696 || dedupIndex23.candidateScan.drafted !== 110 || dedupIndex23.candidateScan.accepted !== 101 || dedupIndex23.candidateScan.rejected !== 9 || dedupIndex23.candidateScan.unresolved !== 0 || dedupIndex23.mergeStatus !== 'merged' || dedupIndex23.postMergeAudit !== true || dedupIndex23.mergedMainSha !== completedRun23.mergeCommitSha || dedupIndex23.archive.mirrorParityVerified !== true || dedupIndex23.canonical.postMergeParityVerified !== true) fail('23 November dedup index totals or candidate scan are incorrect');
 if (new Set(dedupIndex23.canonical.activeFingerprints.map(r=>r.i)).size !== 1288 || dedupIndex23.canonical.activeFingerprints.some(r=>!r.s || !r.o || !r.k || !Array.isArray(r.w))) fail('23 November active dedup fingerprints are incomplete or duplicated');
@@ -478,6 +478,22 @@ const pyqFingerprints23 = jsonFile('audit/dedup-pyq-fingerprints-2026-11-23.json
 if (pyqFingerprints23.count !== 2572 || pyqFingerprints23.files.length !== 19 || pyqFingerprints23.officialDistinctFileCount !== 18 || pyqFingerprints23.officialDistinctQuestionRecords !== 2433 || pyqFingerprints23.partialDuplicate.exactStemMatchesInFullPaper !== 139) fail('23 November PYQ fingerprint inventory is incomplete');
 
 console.log('Local progress key and exact-paper guard preserved.');
+
+const jobsFeed = jsonFile('job-advertisements/2026-12-03.json');
+if (jobsFeed.items.length !== 4 || jobsFeed.items.find(x=>x.id==='JOB-MPSC-2026-01')?.vacancies !== 20 || jobsFeed.items.find(x=>x.id==='JOB-MPSC-2026-02')?.vacancies !== 18 || !jobsFeed.items.find(x=>x.id==='JOB-MATI-2026-G4')?.status.includes('awaited')) fail('3 December Meghalaya job feed is incomplete or MATI status is incorrect');
+const caFeed = jsonFile('current-affairs/2026-12-03.json');
+if (caFeed.items.length !== 5 || caFeed.items.some(item=>!item.sourceURL || !item.publishedDate || !item.verificationStatus)) fail('3 December current-affairs feed is incomplete');
+const newCAQuestions = jsonFile('question-batches/2026-12-03-current-affairs.json');
+if (newCAQuestions.questions.length !== 8 || newCAQuestions.questionCount !== 8 || newCAQuestions.questionIdRange !== '9543-9550' || newCAQuestions.subjects['Current Affairs'] !== 8) fail('3 December current-affairs question batch totals are incorrect');
+for (const question of newCAQuestions.questions) {
+ if (!embeddedById.has(String(question.id)) || !question.topic || !question.examTags || question.examTags.length !== 3 || question.exam !== question.examTags.join('; ') || !question.e || question.e.length < 120 || !question.source || !question.source.includes('not an official PYQ') || question.label !== 'Original Practice' || question.sourceType !== 'Original Practice' || !question.sourceName || !question.sourceURL || !question.sourceURL.startsWith('https://') || question.sourceVerifiedDate !== '2026-12-03' || !question.verificationStatus || !question.verificationStatus.includes('2026-12-03') || question.difficulty === 'PYQ' || question.answerIndex !== question.a || question.o.length !== 4) fail('3 December current-affairs question ' + question.id + ' is missing its source, explanation, tags or Original Practice metadata');
+}
+if (!sw.includes('./job-advertisements/2026-12-03.json') || !sw.includes('./current-affairs/2026-12-03.json') || !sw.includes('./question-batches/2026-12-03-current-affairs.json')) fail('service worker does not precache the 3 December jobs/current-affairs resources');
+const newCAIds = ['9543','9544','9545','9546','9547','9548','9549','9550'];
+if (newCAIds.some(id=>!caLibrary.explanations[id])) fail('current-affairs explanation library is missing one or more 3 December question explanations');
+if (!html.includes('data-tab="jobs"') || !html.includes('id="jobs"') || !html.includes('Latest verified briefing · 3 December 2026')) fail('Jobs tab or latest current-affairs briefing is missing');
+if (!noteSource.includes('Current Affairs & Meghalaya Job Notifications — December 2026')) fail('3 December current-affairs Study Notes collection is missing');
+
 
 
 const expansionBatch24 = jsonFile('question-batches/2026-11-24-original-practice.json');

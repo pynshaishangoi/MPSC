@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-04",
-  "updatedAt": "2026-11-04",
-  "methodology": "Dated explanations based on PIB, NITI Aayog, TRAI and Reuters where relevant.",
-  "questionCount": 6,
+  "date": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "methodology": "Dated explanations based on PIB, NITI Aayog, TRAI and Reuters where relevant. Added eight new original practice explanations for 3 December 2026.",
+  "questionCount": 14,
   "explanations": {
     "7137": {
       "title": "Exercise Tiger Triumph 2026: India and the United States",
@@ -117,6 +117,158 @@
         {
           "label": "Reuters: COP30 roadmaps and COP31 in Antalya",
           "url": "https://www.reuters.com/sustainability/cop/brazil-wraps-up-cop30-with-fossil-fuel-forest-roadmaps-urging-shift-talks-action-2026-11-03/"
+        }
+      ]
+    },
+    "9543": {
+      "title": "MPSC Stenographer Grade III — application deadline",
+      "overview": "MPSC Advertisement No. 02/2026–2027 closes at 17:00 on 26 December 2026.",
+      "context": "The advertisement covers Stenographer Grade III under Heads of Department and Meghalaya Secretariat.",
+      "who": "Meghalaya Public Service Commission.",
+      "what": "Online applications are accepted up to 5 PM on 26 December 2026.",
+      "why": "A correct closing date prevents candidates from missing the application window.",
+      "significance": "Always distinguish the advertisement date from the closing date and check for corrigenda.",
+      "exam": "Advt No. 02/2026–2027, dated 26 November 2026.",
+      "source": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf",
+      "url": [
+        {
+          "label": "Official MPSC advertisement PDF",
+          "url": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf"
+        },
+        {
+          "label": "MPSC advertisements and application portal",
+          "url": "https://mpsc.meghalaya.gov.in/advertisements.html"
+        }
+      ]
+    },
+    "9544": {
+      "title": "MPSC Stenographer Grade III — total vacancies",
+      "overview": "The MPSC advertisement lists a grand total of 18 Stenographer Grade III posts.",
+      "context": "The total combines 8 fresh vacancies under Heads of Department and 10 unfilled vacancies, including posts under the Meghalaya Secretariat.",
+      "who": "Meghalaya Public Service Commission.",
+      "what": "The official advertisement states Grand Total = 10 + 08 = 18.",
+      "why": "Vacancy totals must be read with the category-wise roster and post allocation.",
+      "significance": "Do not mistake the 8 fresh vacancies for the complete advertised total.",
+      "exam": "Remember 18 total posts in Advertisement No. 02/2026–2027.",
+      "source": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf",
+      "url": [
+        {
+          "label": "Official MPSC advertisement PDF",
+          "url": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf"
+        }
+      ]
+    },
+    "9545": {
+      "title": "MPSC Stenographer Grade III — shorthand qualification",
+      "overview": "The essential qualification includes graduation in any discipline and a minimum shorthand speed of 80 words per minute.",
+      "context": "The qualification applies to the Stenographer Grade III posts in Advertisement No. 02/2026–2027.",
+      "who": "Candidates applying to MPSC Stenographer Grade III.",
+      "what": "A recognised university degree plus shorthand speed of at least 80 WPM is prescribed.",
+      "why": "Candidates should confirm that they meet the technical shorthand requirement before applying.",
+      "significance": "Remember the combination: graduate in any discipline + 80 WPM shorthand.",
+      "exam": "Use the full advertisement for other eligibility and roster conditions.",
+      "source": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf",
+      "url": [
+        {
+          "label": "Official MPSC advertisement PDF",
+          "url": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf"
+        }
+      ]
+    },
+    "9546": {
+      "title": "MPSC Advertisement No. 01/2026–2027 — closing date",
+      "overview": "Online applications close at 17:00 on 12 December 2026.",
+      "context": "The advertisement covers five post categories across Meghalaya government departments.",
+      "who": "Meghalaya Public Service Commission.",
+      "what": "The official PDF specifies 12 December 2026 at 5 PM as the last date.",
+      "why": "This is an actionable deadline for eligible applicants.",
+      "significance": "Update the MPSC profile and read post-wise eligibility before submitting.",
+      "exam": "Advertisement No. 01/2026–2027, dated 12 November 2026.",
+      "source": "https://mpsc.meghalaya.gov.in/advt/Advt12Nov2026.pdf",
+      "url": [
+        {
+          "label": "Official MPSC advertisement PDF",
+          "url": "https://mpsc.meghalaya.gov.in/advt/Advt12Nov2026.pdf"
+        },
+        {
+          "label": "MPSC advertisements portal",
+          "url": "https://mpsc.meghalaya.gov.in/advertisements.html"
+        }
+      ]
+    },
+    "9547": {
+      "title": "MPSC Advertisement No. 01/2026–2027 — vacancy distribution",
+      "overview": "The advertisement contains 20 posts across five categories.",
+      "context": "The vacancy totals are Assistant Engineer (Mechanical) 4, Assistant Research Officer 5, Junior Athletic Coach 2, Junior Archery Coach 1 and Journalist 8.",
+      "who": "Meghalaya Public Service Commission and the respective recruiting departments.",
+      "what": "The five post-wise totals add to 20 vacancies.",
+      "why": "Vacancy distribution helps candidates identify relevant posts, but eligibility and category roster must be checked separately.",
+      "significance": "4 + 5 + 2 + 1 + 8 = 20.",
+      "exam": "Advertisement No. 01/2026–2027.",
+      "source": "https://mpsc.meghalaya.gov.in/advt/Advt12Nov2026.pdf",
+      "url": [
+        {
+          "label": "Official MPSC advertisement PDF",
+          "url": "https://mpsc.meghalaya.gov.in/advt/Advt12Nov2026.pdf"
+        }
+      ]
+    },
+    "9548": {
+      "title": "RBI draft directions — proposed wilful defaulter threshold",
+      "overview": "RBI proposes to raise the wilful-defaulter classification and reporting threshold from ₹25 lakh to ₹50 lakh prospectively from 1 April 2027.",
+      "context": "The existing threshold has remained unchanged since 1999. RBI says the draft also aims to make the identification process more operationally efficient while preserving natural justice.",
+      "who": "Reserve Bank of India; the draft applies to commercial banks.",
+      "what": "The proposed framework replaces the two-stage identification and review committee process with a competent authority under a board-approved policy, with safeguards. A board special committee would review material cases.",
+      "why": "This is relevant to banking regulation, credit discipline and procedural fairness.",
+      "significance": "It is a draft, not a final direction. Comments are invited until 28 December 2026.",
+      "exam": "Distinguish a draft circular from a final notified direction.",
+      "source": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
+      "url": [
+        {
+          "label": "RBI official press release, 2 December 2026",
+          "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107"
+        }
+      ]
+    },
+    "9549": {
+      "title": "India's Q2 FY 2026–27 GDP estimate",
+      "overview": "The NSO estimated real GDP growth at 7.9% in Q2 (July–September) FY 2026–27.",
+      "context": "MoSPI's press note dated 30 November 2026 provides quarterly GDP estimates at constant and current prices.",
+      "who": "National Statistics Office under the Ministry of Statistics and Programme Implementation.",
+      "what": "The press note reports real GDP growth of 7.9%, nominal GDP growth of 12.5% and real GVA growth of 7.8%.",
+      "why": "GDP measures overall production while GVA measures value added by producers; both are important indicators of economic activity.",
+      "significance": "Secondary sector growth was 9.6% and tertiary sector growth 8.8% at constant prices.",
+      "exam": "Remember the period: Q2 means July–September, not the calendar-year second quarter.",
+      "source": "https://mospi.gov.in/uploads/latestreleasesfiles/1796035596614-Press%20Note%20on%20GDP%20Estimates%20for%20Q2%202026-27.pdf",
+      "url": [
+        {
+          "label": "Official MoSPI Q2 GDP press note",
+          "url": "https://mospi.gov.in/uploads/latestreleasesfiles/1796035596614-Press%20Note%20on%20GDP%20Estimates%20for%20Q2%202026-27.pdf"
+        }
+      ]
+    },
+    "9550": {
+      "title": "MATI Grade IV recruitment — revised schedule",
+      "overview": "The 1 December 2026 corrigendum says the MATI online application portal will be made operational shortly and revised application dates will be notified separately.",
+      "context": "The original Grade IV advertisement was released on 24 November 2026 for Peon, Cleaner, Sweeper and Chowkidar posts.",
+      "who": "Meghalaya Administrative Training Institute and the Personnel & A.R. Department.",
+      "what": "The State says the revised commencement and closing dates will be published on mati.gov.in, the State Portal and leading local dailies. Other eligibility and conditions remain unchanged.",
+      "why": "Applicants should not rely on superseded dates or assume that the application portal is currently open.",
+      "significance": "Status: schedule awaited. Check the corrigendum and the official MATI site.",
+      "exam": "A corrigendum changes or clarifies an earlier recruitment notice; applicants should read both documents.",
+      "source": "https://meghalaya.gov.in/announce/content/52444",
+      "url": [
+        {
+          "label": "Official State Portal corrigendum",
+          "url": "https://meghalaya.gov.in/announce/content/52444"
+        },
+        {
+          "label": "Original MATI recruitment advertisement",
+          "url": "https://meghalaya.gov.in/recruitment/content/52393"
+        },
+        {
+          "label": "MATI official website",
+          "url": "https://mati.gov.in/"
         }
       ]
     }
