@@ -34,7 +34,7 @@ catch (error) { fail('embedded question array is not valid JSON: ' + error.messa
 
 const sw = fs.readFileSync('sw.js', 'utf8');
 const readme = fs.readFileSync('README.md', 'utf8');
-if (!readme.includes('1,414 active unique question records') || !readme.includes('822 records mirrored in 23 archived batches') || !readme.includes('16.1% of the active bank') || !readme.includes('102 active regional questions') || !readme.includes('197 active questions') || !readme.includes('15 subject collections and 41 revision chapters')) fail('README snapshot counts are stale');
+if (!readme.includes('1,414 active unique question records') || !readme.includes('822 records mirrored in 23 archived batches') || !readme.includes('16.1% of the active bank') || !readme.includes('102 active regional questions') || !readme.includes('197 active questions') || !readme.includes('15 subject collections and 40 revision chapters')) fail('README snapshot counts are stale');
 try { new vm.Script(sw, { filename: 'sw.js' }); }
 catch (error) { fail('service-worker JavaScript syntax: ' + error.message); }
 const cacheVersion = (sw.match(/const CACHE="([^"]+)"/) || [])[1];
