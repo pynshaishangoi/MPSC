@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Questions 1–150 first-pass transcribed. Q25, Q61–62 and Q121–122, Q128–130, Q132, Q134, Q137, Q139, Q141 and Q150 require source image/logic review. No answer key supplied.",
+  "transcriptionNote": "Questions 1–150 first-pass transcribed. Independently solved and explained Q126–128, Q134–135, Q137, Q139, Q143–145, Q148 and Q150 in the 3 December 2026 solution pass. Q132, Q138, Q140 and Q149 explicitly left unscored with reasons. Other questions still require answer/explanation coverage and remaining source/logic verification. Paper remains incomplete.",
   "questions": [
     {
       "number": 1,
@@ -1520,8 +1520,11 @@
         "120°",
         "145°"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "At 10:20, the minute hand is at 120°. The hour hand is at 10×30° + 20×0.5° = 310°. Their difference is 190°, so the smaller angle is 170°. Option A.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 127,
@@ -1532,8 +1535,11 @@
         "Tuesday, 2001",
         "Tuesday, 2002"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Counting the weekdays from Tuesday, 30 September 1997, the date falls on Tuesday again on 30 September 2003. Option A.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 128,
@@ -1544,8 +1550,11 @@
         "36",
         "43"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The HCF of 78, 104, 117 and 169 is 13 cm. The pieces are 6, 8, 9 and 13 respectively, giving 36 pieces. Option C.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 129,
@@ -1593,7 +1602,10 @@
         "18 km/h"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "unresolved_ambiguous",
+      "explanation": "With journey fractions 1/2, 1/4 and 1/4, time per unit distance is 0.5/50 + 0.25/30 + 0.25/10 = 13/300. Average speed is therefore 300/13 ≈ 23.08 km/h; none of the printed options matches. Leave unscored.",
+      "explanationStatus": "unresolved_reason_recorded"
     },
     {
       "number": 133,
@@ -1616,8 +1628,11 @@
         "B and D",
         "C and E"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The order from left to right is C–A–B–D–E. Therefore the two extreme positions are C and E. Option D.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 135,
@@ -1628,8 +1643,11 @@
         "8 km",
         "5 km"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "A finishes at (4,3) and B at (−5,3), taking the common start as (0,0). Their separation is 9 km. Option B.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 136,
@@ -1652,8 +1670,11 @@
         "192",
         "136"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The intended increments halve: +64, +32, +16, +8, +4, +2. The expected sequence is 72, 136, 168, 184, 192, 196, 198. Thus 194 is wrong. Option B.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 138,
@@ -1665,7 +1686,10 @@
         "30"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "transcriptionStatus": "needs_visual_or_logic_review",
+      "answerStatus": "unresolved_defective",
+      "explanation": "The printed sequence and choices do not establish a unique, consistent rule identifying exactly one wrong term. Leave unscored rather than impose a speculative pattern.",
+      "explanationStatus": "unresolved_reason_recorded"
     },
     {
       "number": 139,
@@ -1676,8 +1700,11 @@
         "12 years, 44 years",
         "21 years, 42 years"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Let daughter = d and mother = m. d + m = 56; m + 4 = 3(d + 4), so m = 3d + 8. Hence 4d = 48, d = 12 and m = 44. Option C.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 140,
@@ -1689,7 +1716,10 @@
         "3 times"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "transcriptionStatus": "needs_visual_or_logic_review",
+      "answerStatus": "unresolved_ambiguous",
+      "explanation": "The phrase 'three times more than' is ambiguous between three times as much and three times additional. The interpretations produce different equations and the options do not resolve the wording. Leave unscored.",
+      "explanationStatus": "unresolved_reason_recorded"
     },
     {
       "number": 141,
@@ -1724,8 +1754,11 @@
         "40 m, East",
         "60 m, North"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The southward and northward 25 m movements cancel. The eastward movements total 20 + 15 = 35 m. Option A.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 144,
@@ -1736,8 +1769,11 @@
         "Only conclusion II follows",
         "Either conclusion I or II follows"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The statements do not logically imply nationalisation or that poor people do not need health insurance. Neither conclusion follows. Option A.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 145,
@@ -1748,8 +1784,11 @@
         "Neither conclusion I nor II follows",
         "Both conclusion I and II follow"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The premises do not establish any overlap between shoes and razors or desks. Neither conclusion follows. Option C.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 146,
@@ -1784,8 +1823,11 @@
         "Saturday",
         "Monday"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "In a leap year, 1 March is 60 days after 1 January. 60 mod 7 = 4; Friday plus four days is Tuesday. Option A.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 149,
@@ -1797,7 +1839,10 @@
         "4200"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "transcriptionStatus": "needs_visual_or_logic_review",
+      "answerStatus": "unresolved_source",
+      "explanation": "The exponent/superscript notation in the scanned source is not legible enough to transcribe safely. The plain-number OCR is not a reliable substitute for the printed mathematical expressions. Leave unscored pending a clearer source image.",
+      "explanationStatus": "unresolved_reason_recorded"
     },
     {
       "number": 150,
@@ -1808,8 +1853,11 @@
         "5¹⁰⁰",
         "4²⁰⁰"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_check"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Comparing logarithms: 250 ln 2 ≈ 173.29; 150 ln 3 ≈ 164.79; 100 ln 5 ≈ 160.94; 200 ln 4 ≈ 277.26. Thus 5^100 is smallest. Option C.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     }
   ]
 }
