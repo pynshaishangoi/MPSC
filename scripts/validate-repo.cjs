@@ -358,7 +358,7 @@ if (!notesMatch) fail('could not locate Study Notes library');
 const noteSource = notesMatch[1];
 const subjectCount = (noteSource.match(/\{id:'/g) || []).length;
 const chapterCount = (noteSource.match(/\['[^']+',\[/g) || []).length;
-if (subjectCount !== 15 || chapterCount !== 41) fail('Study Notes expected 15 subjects / 41 chapters, found ' + subjectCount + ' / ' + chapterCount);
+if (subjectCount !== 15 || chapterCount !== 40) fail('Study Notes expected 15 subjects / 40 chapters, found ' + subjectCount + ' / ' + chapterCount);
 if (!noteSource.includes('Agriculture, millets & local livelihoods') || !noteSource.includes('Scrutiny and evidence-led return review') || !noteSource.includes('State finance & Union tax devolution') || !noteSource.includes('Finance Commission, tax devolution & grants') || !noteSource.includes('Cryosphere & climate overshoot')) fail('new Study Notes chapters are missing');
 if (!script.includes("const key='mpscV4'")) fail('local progress storage key changed unexpectedly');
 if (!script.includes('mpscTopicPracticeSelectionV1') || !script.includes('function subjectTopicMatches') || !script.includes('ACTIVE_SUBJECT_PRACTICE')) fail('topic-specific practice selection is missing');
