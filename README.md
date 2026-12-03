@@ -38,22 +38,22 @@ Editorial classification of the 75 English questions remains: 4 reading-comprehe
 
 | Subject | Active records |
 |---|---:|
-| Arithmetic | 178 |
-| English | 171 |
-| Polity | 115 |
-| Meghalaya GK | 86 |
-| Science | 73 |
-| Economy | 74 |
-| Current Affairs | 50 |
-| Geography | 75 |
+| Arithmetic | 197 |
+| English | 189 |
+| Polity | 133 |
+| Meghalaya GK | 102 |
+| Science | 95 |
+| Economy | 90 |
+| Current Affairs | 64 |
+| Geography | 93 |
 | Aptitude | 32 |
-| Environment | 52 |
+| Environment | 69 |
 | Officer Technical | 17 |
-| GST / Inspector of Taxes | 71 |
-| Reasoning | 53 |
+| GST / Inspector of Taxes | 100 |
+| Reasoning | 60 |
 | General Science | 11 |
-| Computer | 46 |
-| History | 77 |
+| Computer | 63 |
+| History | 93 |
 | Static GK | 3 |
 | Art & Culture | 1 |
 | International Organisations | 1 |
