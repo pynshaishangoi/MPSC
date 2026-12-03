@@ -2,9 +2,9 @@
 
 A mobile-friendly GitHub Pages study hub for Meghalaya competitive examinations. Priority tracks: MPSC Inspector of Taxes, DSC East Khasi Hills LDA-cum-Typist and MPSC Secretariat LDA.
 
-## Verified repository snapshot — 24 November 2026
+## Verified repository snapshot — 3 December 2026
 
-- **1,414 active unique question records**: 592 legacy embedded questions plus 822 records mirrored in 23 archived batches. All 1,406 are embedded directly in `index.html` for immediate offline availability; the archives are preserved for audit and are not a runtime dependency.
+- **1,414 active unique question records**: 592 legacy embedded questions plus 822 records mirrored in 23 archived batches. All 1,414 are embedded directly in `index.html` for immediate offline availability; the archives are preserved for audit and are not a runtime dependency.
 - **111 records tagged PYQ**. A PYQ tag is not the same as a complete paper.
 - **227 structured detailed explanations** across eight libraries: 52 History, 83 Polity, 20 English, 11 Arithmetic, 20 Meghalaya GK, 12 General Studies, 15 GST / Inspector of Taxes and 14 Current Affairs. This is **16.1% of the active bank**; 1,187 active IDs still need structured library explanations. The Meghalaya GK library explains 20 of 102 active regional questions (19.6%); 82 remain. The Arithmetic library adds worked solutions for 11 of 197 active questions (5.6%); 186 remain. Coverage is audited by ID in `audit/explanation-coverage-2026-11-06.json`.
 - **Study Notes:** 15 subject collections and 40 revision chapters (including 4 newly integrated collections from the 6 November uploaded-note analysis).
