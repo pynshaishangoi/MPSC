@@ -2501,6 +2501,7 @@
     "validationWorkflowRunId": 47029530560,
     "validationConclusion": "success",
     "pagesWorkflowRunId": 47029529274,
-    "pagesWorkflowStatus": "in_progress"
+    "pagesWorkflowStatus": "success",
+    "pagesWorkflowConclusion": "success"
   }
 }
