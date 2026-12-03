@@ -78,7 +78,7 @@ for (const name of batchFiles) {
   archiveCount += batch.questions.length;
 }
 if (embedded.length !== 592 + archiveCount) fail('canonical embedded Q must equal the 592 legacy questions plus every archived question-batch record');
-if (batchFiles.length < 23 || archiveIdSet.size !== archiveCount || archiveCount !== 821) fail('question-batch archives must include the 20 audited batches and every archive ID must be unique');
+if (batchFiles.length < 23 || archiveIdSet.size !== archiveCount || archiveCount !== 821) fail('question-batch archive totals mismatch: files=' + batchFiles.length + ', uniqueIds=' + archiveIdSet.size + ', records=' + archiveCount + ', expected=23/821');
 for (const question of active) {
   if (!question.q || !Array.isArray(question.o) || question.o.length !== 4) fail('question ' + question.id + ' must have a prompt and exactly four options');
   if (!Number.isInteger(question.a) || question.a < 0 || question.a >= question.o.length) fail('question ' + question.id + ' has an invalid answer index');
