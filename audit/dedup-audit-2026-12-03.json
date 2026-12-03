@@ -3,8 +3,8 @@
   "date": "2026-12-03",
   "baseMainSha": "7de046b4e4254d9a6bda6a0d02d24da302d57be4",
   "branch": "audit/2026-12-03-dedup-refresh",
-  "mergeStatus": "pending_merge",
-  "postMergeAudit": false,
+  "mergeStatus": "merged",
+  "postMergeAudit": true,
   "target": 150,
   "targetReason": "The previous completed production run achieved 118/130 (90.77%), qualifying for 150.",
   "startingActiveQuestions": 1406,
@@ -124,10 +124,18 @@
     "baseMainValidationConclusion": "success",
     "baseMainPagesWorkflowRunId": 47025743050,
     "baseMainPagesConclusion": "success",
-    "liveDeploymentVerified": false
+    "liveDeploymentVerified": false,
+    "validationWorkflowRunId": 47029530560,
+    "validationConclusion": "success",
+    "pagesWorkflowRunId": 47029529274,
+    "pagesConclusion": "in_progress"
   },
   "cumulativeUniqueAdditionsSinceRampStart": 532,
   "remainingTo10000": 8587,
   "nextDailyTarget": 150,
-  "postMergeRequired": "After PR merge, re-read main SHA, verify 1,413 active questions, 821 archive records, archive/canonical parity, update merge SHA and post-merge status."
+  "postMergeRequired": "After PR merge, re-read main SHA, verify 1,413 active questions, 821 archive records, archive/canonical parity, update merge SHA and post-merge status.",
+  "mergedMainSha": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
+  "postMergeActiveCount": 1413,
+  "postMergeArchiveRecords": 821,
+  "postMergeParityVerified": true
 }
