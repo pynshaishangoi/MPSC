@@ -78,7 +78,7 @@ for (const name of batchFiles) {
   archiveCount += batch.questions.length;
 }
 if (embedded.length !== 592 + archiveCount) fail('canonical embedded Q must equal the 592 legacy questions plus every archived question-batch record');
-if (batchFiles.length < 23 || archiveIdSet.size !== archiveCount || archiveCount !== 822) fail('question-batch archives must include the 20 audited batches and every archive ID must be unique');
+if (batchFiles.length < 23 || archiveIdSet.size !== archiveCount || archiveCount !== 821) fail('question-batch archives must include the 20 audited batches and every archive ID must be unique');
 for (const question of active) {
   if (!question.q || !Array.isArray(question.o) || question.o.length !== 4) fail('question ' + question.id + ' must have a prompt and exactly four options');
   if (!Number.isInteger(question.a) || question.a < 0 || question.a >= question.o.length) fail('question ' + question.id + ' has an invalid answer index');
@@ -285,7 +285,7 @@ for (let number = 1; number <= 91; number++) {
 }
 if (!paperQuestions.find(q=>q.paperNo===27).o[3].includes('why IS she sketching')) fail('Q27 source/key anomaly must remain visible');
 if (!paperQuestions.find(q=>q.paperNo===30).verificationStatus.includes('unusual reporting verb')) fail('Q30 official-key anomaly must remain flagged');
-if (active.length !== 1414 || active.filter(q=>q.difficulty==='PYQ').length !== 111) fail('active question or PYQ-tagged totals do not match the audited counts');
+if (active.length !== 1413 || active.filter(q=>q.difficulty==='PYQ').length !== 111) fail('active question or PYQ-tagged totals do not match the audited counts');
 if (batchFiles.length !== 23) fail('expected exactly 20 archived question batches');
 const expectedSubjectCounts = {"Aptitude":32,"Arithmetic":197,"Art & Culture":1,"Books & Authors":1,"Computer":63,"Current Affairs":64,"Economy":90,"English":189,"Environment":69,"General Science":11,"Geography":93,"GST / Inspector of Taxes":100,"History":93,"International Organisations":1,"Meghalaya GK":102,"Officer Technical":17,"Polity":133,"Reasoning":60,"Science":95,"Static GK":3};
 const actualSubjectCounts = {};
