@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "baseMainSha": "7de046b4e4254d9a6bda6a0d02d24da302d57be4",
+  "branch": "audit/2026-12-03-dedup-refresh",
+  "mergeStatus": "pending_merge",
+  "postMergeAudit": false,
+  "target": 150,
+  "targetReason": "The previous completed production run achieved 118/130 (90.77%), qualifying for 150.",
+  "startingActiveQuestions": 1406,
+  "preReviewSameDayActiveQuestions": 1414,
+  "projectedActiveQuestionsAfterCleanup": 1413,
+  "draftedCandidatesThisAutomation": 0,
+  "validatedNewQuestionsThisAutomation": 0,
+  "mergedNewQuestionsThisAutomation": 0,
+  "sameDayMainCommit": {
+    "sha": "7de046b4e4254d9a6bda6a0d02d24da302d57be4",
+    "commitDate": "2026-12-03T03:11:39Z",
+    "commitMessage": "Add Meghalaya jobs and December 3 current affairs",
+    "preexistingOriginalPracticeQuestions": 8,
+    "retainedAfterReview": 7,
+    "rejectedQuestionIds": [
+      9547
+    ],
+    "alreadyMergedBeforeAudit": true
+  },
+  "dailyTargetAchievement": {
+    "validatedPublishedAdditions": 7,
+    "rate": 0.04666666666666667,
+    "gatePassed": false,
+    "nextDailyTarget": 150
+  },
+  "qualityGatePassed": true,
+  "dedupGatePassed": true,
+  "sourceGatePassed": true,
+  "repositoryGatePassed": true,
+  "mergeGatePassed": false,
+  "targetGatePassed": false,
+  "overallRampGatePassed": false,
+  "deduplication": {
+    "activeQuestions": 1413,
+    "activeUniqueIds": 1413,
+    "archiveFiles": 23,
+    "archiveRecords": 821,
+    "archiveMirrorParityVerified": true,
+    "pyqFiles": 19,
+    "pyqRecords": 2572,
+    "exactStemCollisions": 0,
+    "optionSetCollisions": 0,
+    "activeNearPairs": 0,
+    "pyqNearPairs": 0,
+    "withinBatchNearPairsDetected": 4,
+    "withinBatchNearPairsRetainedAfterManualReview": 3,
+    "withinBatchNearPairsRejected": 1,
+    "activeAnswerTextMatchesReviewedAsFalsePositives": 2,
+    "pyqAnswerTextMatchesReviewedAsFalsePositives": 1,
+    "unresolvedSemanticCollisions": 0,
+    "rejectedQuestionIds": [
+      9547
+    ],
+    "historicalDuplicateClusters": {
+      "activeNormalizedStemClusters": 35,
+      "pyqNormalizedStemClusters": 158,
+      "activeToPyqExactStemClusters": 68,
+      "source": "prior audit records; active normalized-stem clusters recomputed on the 1,413-question bank"
+    }
+  },
+  "subjectDistribution": {
+    "Polity": 131,
+    "Meghalaya GK": 102,
+    "English": 108,
+    "History": 86,
+    "Science": 88,
+    "Economy": 87,
+    "Geography": 86,
+    "Aptitude": 30,
+    "Environment": 67,
+    "Officer Technical": 17,
+    "English • PYQ": 81,
+    "Environment • PYQ": 2,
+    "Geography • PYQ": 7,
+    "Economy • PYQ": 3,
+    "History • PYQ": 7,
+    "Polity • PYQ": 2,
+    "Science • PYQ": 7,
+    "Aptitude • PYQ": 2,
+    "Arithmetic": 197,
+    "GST / Inspector of Taxes": 100,
+    "General Science": 11,
+    "Reasoning": 60,
+    "Computer": 63,
+    "Static GK": 3,
+    "Current Affairs": 63,
+    "Art & Culture": 1,
+    "International Organisations": 1,
+    "Books & Authors": 1
+  },
+  "examTracks": [
+    "MPSC Inspector of Taxes",
+    "DSC East Khasi Hills LDA-cum-Typist",
+    "MPSC Secretariat LDA"
+  ],
+  "sources": {
+    "verifiedDate": "2026-12-03",
+    "primaryURLs": [
+      "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf",
+      "https://mpsc.meghalaya.gov.in/advt/Advt12Nov2026.pdf",
+      "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
+      "https://mospi.gov.in/uploads/latestreleasesfiles/1796035596614-Press%20Note%20on%20GDP%20Estimates%20for%20Q2%202026-27.pdf",
+      "https://meghalaya.gov.in/announce/content/52444"
+    ],
+    "officialMpscListing": "https://mpsc.meghalaya.gov.in/advertisements.html",
+    "notes": "MPSC advertisement 02/2026-2027 and advertisement 01/2026-2027 PDFs are hosted on the official MPSC domain; the MPSC listing confirms the advertisement numbers and issue dates. RBI press release dated 2 December 2026, MoSPI GDP note dated 30 November 2026, and Meghalaya MATI corrigendum dated 1 December 2026 were checked on their official sites. The PDF text extraction for Advertisement 01 was unavailable in the browser; its official PDF remains the controlling source. Question 9547 was removed after post-merge near-duplicate review."
+  },
+  "repository": {
+    "visibility": "public",
+    "baseMainSha": "7de046b4e4254d9a6bda6a0d02d24da302d57be4",
+    "projectedActiveCount": 1413,
+    "buildMarker": "2026-12-03-dedup-reviewed-7",
+    "serviceWorkerCache": "mpsc-smart-study-v5-63-20261203",
+    "dashboardUsesQLength": true,
+    "noRuntimeArchiveFetch": true,
+    "baseMainValidationWorkflowRunId": 47025744946,
+    "baseMainValidationConclusion": "success",
+    "baseMainPagesWorkflowRunId": 47025743050,
+    "baseMainPagesConclusion": "success",
+    "liveDeploymentVerified": false
+  },
+  "cumulativeUniqueAdditionsSinceRampStart": 532,
+  "remainingTo10000": 8587,
+  "nextDailyTarget": 150,
+  "postMergeRequired": "After PR merge, re-read main SHA, verify 1,413 active questions, 821 archive records, archive/canonical parity, update merge SHA and post-merge status."
+}
