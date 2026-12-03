@@ -285,9 +285,9 @@ for (let number = 1; number <= 91; number++) {
 }
 if (!paperQuestions.find(q=>q.paperNo===27).o[3].includes('why IS she sketching')) fail('Q27 source/key anomaly must remain visible');
 if (!paperQuestions.find(q=>q.paperNo===30).verificationStatus.includes('unusual reporting verb')) fail('Q30 official-key anomaly must remain flagged');
-if (active.length !== 1406 || active.filter(q=>q.difficulty==='PYQ').length !== 111) fail('active question or PYQ-tagged totals do not match the audited counts');
-if (batchFiles.length !== 22) fail('expected exactly 20 archived question batches');
-const expectedSubjectCounts = {"Aptitude":32,"Arithmetic":197,"Art & Culture":1,"Books & Authors":1,"Computer":63,"Current Affairs":56,"Economy":90,"English":189,"Environment":69,"General Science":11,"Geography":93,"GST / Inspector of Taxes":100,"History":93,"International Organisations":1,"Meghalaya GK":102,"Officer Technical":17,"Polity":133,"Reasoning":60,"Science":95,"Static GK":3};
+if (active.length !== 1414 || active.filter(q=>q.difficulty==='PYQ').length !== 111) fail('active question or PYQ-tagged totals do not match the audited counts');
+if (batchFiles.length !== 23) fail('expected exactly 20 archived question batches');
+const expectedSubjectCounts = {"Aptitude":32,"Arithmetic":197,"Art & Culture":1,"Books & Authors":1,"Computer":63,"Current Affairs":64,"Economy":90,"English":189,"Environment":69,"General Science":11,"Geography":93,"GST / Inspector of Taxes":100,"History":93,"International Organisations":1,"Meghalaya GK":102,"Officer Technical":17,"Polity":133,"Reasoning":60,"Science":95,"Static GK":3};
 const actualSubjectCounts = {};
 for (const question of active) {
   const subject = question.cat.replace(/ • PYQ$/, '');
@@ -330,7 +330,7 @@ const arithmeticLibrary = jsonFile('explanations/arithmetic.json');
 const meghalayaLibrary = jsonFile('explanations/meghalaya-gk.json');
 const gsIds = ['7103','7104','7107','7108','7109','7110','7111','7112','7113','7114','7115','7116'];
 const gstIds = ['3008','5038','5039','5085','5086','6128','6129','6156','6157','6196','6197','6228','6229','6230','6244'];
-const caIds = ['7137','7138','7139','7140','7141','7142'];
+const caIds = ['7137','7138','7139','7140','7141','7142','9543','9544','9545','9546','9547','9548','9549','9550'];
 const englishIds = ['21','22','23','24','25','26','27','28','29','30','136','137','138','139','140','141','142','143','144','145'];
 const arithmeticIds = ['3004','4001','4002','4003','4005','4020','5021','5022','5023','5024','5025'];
 const meghalayaIds = ['11','12','14','15','17','18','127','128','183','186','188','189','195','3003','4006','4008','4010','5004','5089','5090'];
@@ -338,7 +338,7 @@ for (const [name,library,ids] of [['General Studies',gsLibrary,gsIds],['GST',gst
   if (Object.keys(library.explanations || {}).length !== ids.length || ids.some(id => !library.explanations[id])) fail(name + ' explanation library does not cover its audited question IDs');
 }
 const allStructured = new Set([...Object.keys(historyLibrary.explanations),...Object.keys(polityLibrary.explanations),...Object.keys(gsLibrary.explanations),...Object.keys(gstLibrary.explanations),...Object.keys(caLibrary.explanations),...Object.keys(englishLibrary.explanations),...Object.keys(arithmeticLibrary.explanations),...Object.keys(meghalayaLibrary.explanations)]);
-if (allStructured.size !== 219) fail('structured explanation total must be 219 unique active IDs');
+if (allStructured.size !== 227) fail('structured explanation total must be 227 unique active IDs');
 if (arithmeticLibrary.questionCount !== 11 || arithmeticIds.some(id=>!active.some(q=>String(q.id)===id&&q.cat==='Arithmetic'))) fail('Arithmetic library must cover the 11 selected active Arithmetic IDs');
 for (const id of arithmeticIds) { const d=arithmeticLibrary.explanations[id]; if (!d.formula || !d.steps || !d.check || !d.commonMistakes || !Array.isArray(d.references) || !d.references.length || d.references.some(r=>!r.label || !r.url || !r.url.startsWith('https://'))) fail('Arithmetic explanation '+id+' is missing a formula, worked steps, check, common-mistake note or valid HTTPS reference'); }
 if (englishLibrary.questionCount !== 20 || englishIds.some(id=>!active.some(q=>String(q.id)===id&&/^English/.test(q.cat)))) fail('English explanation library must cover the 20 selected active English question IDs');
