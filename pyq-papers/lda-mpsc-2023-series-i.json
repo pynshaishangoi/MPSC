@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Source pages 17–20 were visually checked in the 4 December pass. The missing printed Q126 line-position item was restored; Q127 clock-angle, Q128 anniversary and Q129 rods now follow the printed order. Q129–132, Q137 and Q147 were independently solved. Remaining answer/explanation coverage and repository/practice validation are pending; paper remains incomplete.",
+  "transcriptionNote": "Source pages 16–20 were visually checked in the 4 December pass. The missing printed Q121 Gross Domestic Savings item was restored, the duplicate line-position entry removed, and Q122–150 realigned to the printed order. Q121, Q126–132, Q137 and Q147 have independent answers/explanations. Remaining answer/explanation coverage and repository/practice validation are pending; paper remains incomplete.",
   "questions": [
     {
       "number": 1,
@@ -1453,6 +1453,21 @@
     },
     {
       "number": 121,
+      "text": "Which of the following is correct regarding the Gross Domestic Savings in India?",
+      "options": [
+        "Contribution of the Household Sector is the largest",
+        "Contribution of the Government Sector is the largest",
+        "Contribution of the Corporate Sector is the largest",
+        "Contribution of the Agricultural Sector is the largest"
+      ],
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "In the standard sectoral composition of gross domestic savings in India, the household sector has been the largest contributor among the household, private corporate and public sectors. Option A.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
+    },
+    {
+      "number": 122,
       "text": "Which of the following sports involves animals?",
       "options": [
         "Jallikattu",
@@ -1464,7 +1479,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 122,
+      "number": 123,
       "text": "'Sangai' festival is celebrated in which of the following Indian States?",
       "options": [
         "Manipur",
@@ -1476,7 +1491,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 123,
+      "number": 124,
       "text": "Avani Lekhara became the first Indian woman to win two Paralympic medals at the Tokyo Paralympics, 2020. Which of the following was her discipline?",
       "options": [
         "Badminton",
@@ -1488,25 +1503,13 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 124,
+      "number": 125,
       "text": "Chronologically arrange the following Indian-origin astronauts on the basis of their flying into space, starting with the first.",
       "options": [
         "Sunita Williams, Kalpana Chawla, Sirisha Bandla, Rakesh Sharma",
         "Rakesh Sharma, Kalpana Chawla, Sunita Williams, Sirisha Bandla",
         "Rakesh Sharma, Sunita Williams, Kalpana Chawla, Sirisha Bandla",
         "Kalpana Chawla, Sirisha Bandla, Rakesh Sharma, Sunita Williams"
-      ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
-    },
-    {
-      "number": 125,
-      "text": "In a line of 45 students, Amit is 10th from the left end and Mary is 15th from the right end. How many students are between Amit and Mary?",
-      "options": [
-        "25",
-        "19",
-        "20",
-        "21"
       ],
       "answerIndex": null,
       "transcriptionStatus": "transcribed"
@@ -1520,11 +1523,8 @@
         "20",
         "21"
       ],
-      "answerIndex": 2,
-      "transcriptionStatus": "transcribed",
-      "explanation": "Mary's position from the left is 45 − 15 + 1 = 31. The students between positions 10 and 31 are 31 − 10 − 1 = 20. Option C.",
-      "answerStatus": "independently_solved",
-      "explanationStatus": "independently_written"
+      "answerIndex": null,
+      "transcriptionStatus": "transcribed"
     },
     {
       "number": 127,
