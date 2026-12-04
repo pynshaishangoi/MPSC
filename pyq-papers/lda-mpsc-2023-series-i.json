@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "All 150 printed questions are now aligned to the original printed numbering. Q129–132 were source-checked and independently solved in the 4 December 2026 pass; Q133 remains explicitly unscored because no option matches the calculated average speed. Remaining answer/explanation coverage and source/logic verification are pending; paper remains incomplete.",
+  "transcriptionNote": "All 150 printed questions are aligned to source numbering. In the 4 December pass, Q129–132, Q137 and Q147 were independently solved and explained; Q133, Q139, Q141 and other defective/uncertain items remain explicitly unscored where applicable. Remaining answer/explanation coverage and repository/practice validation are pending; paper remains incomplete.",
   "questions": [
     {
       "number": 1,
@@ -1685,8 +1685,11 @@
         "G",
         "Cannot be determined"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Fix B at one seat and apply the stated left/right offsets around the circle. The conditions place H opposite B, F two seats to the right of H, A three seats to the left of C, G two seats to the left of A, and D two seats to the right of E. The only arrangement satisfying all clues has A immediately to F's right. Option A.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 138,
@@ -1829,8 +1832,11 @@
         "Son-in-law",
         "Uncle"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The only brother of Danny's father's wife (his mother) is Danny's maternal uncle. That uncle's son Wilburn is Danny's cousin. Option A.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 148,
