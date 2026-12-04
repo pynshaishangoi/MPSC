@@ -1523,8 +1523,11 @@
         "20",
         "21"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Mary's position from the left is 45 − 15 + 1 = 31. The students between positions 10 and 31 are 31 − 10 − 1 = 20. Option C.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 127,
