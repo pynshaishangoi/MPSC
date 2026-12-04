@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Source pages 16–20 were visually checked in the 4 December pass. The missing printed Q121 Gross Domestic Savings item was restored, the duplicate line-position entry removed, and Q122–150 realigned to the printed order. Q121, Q126–132, Q137 and Q147 have independent answers/explanations. Remaining answer/explanation coverage and repository/practice validation are pending; paper remains incomplete.",
+  "transcriptionNote": "Source pages 16–20 were visually checked in the 4 December pass. Q121–132 and Q137/Q147 now have independent answers/explanations except explicitly unresolved Q133. Missing Q121 was restored and Q122–150 aligned to the source. Remaining earlier questions and unresolved/source-flagged items still require coverage; paper remains incomplete.",
   "questions": [
     {
       "number": 1,
@@ -1475,8 +1475,11 @@
         "Lagori",
         "Vallamkali"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Jallikattu is a traditional Tamil sport involving the handling of bulls. The other listed activities do not involve animals in this way. Option A.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 123,
@@ -1487,8 +1490,11 @@
         "Nagaland",
         "Tripura"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The Sangai Festival is celebrated in Manipur, named after the endangered brow-antlered deer found in the state. Option A.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 124,
@@ -1499,8 +1505,11 @@
         "Table tennis",
         "Archery"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Avani Lekhara is an Indian para-shooter. She won her Paralympic medals in shooting, specifically rifle events. Option B.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 125,
@@ -1511,8 +1520,11 @@
         "Rakesh Sharma, Sunita Williams, Kalpana Chawla, Sirisha Bandla",
         "Kalpana Chawla, Sirisha Bandla, Rakesh Sharma, Sunita Williams"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The chronological order is Rakesh Sharma (1984), Kalpana Chawla (1997), Sunita Williams (2006) and Sirisha Bandla (2021). This sequence is option B.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 126,
