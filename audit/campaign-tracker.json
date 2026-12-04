@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "campaign": "MPSC Smart Study Hub — original practice question ramp-up",
-  "updatedDate": "2026-12-03",
+  "updatedDate": "2026-12-04",
   "repository": "pynshaishangoi/MPSC",
   "repositoryVisibility": "public",
-  "mainShaAtAudit": "7de046b4e4254d9a6bda6a0d02d24da302d57be4",
+  "mainShaAtAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
   "rampPolicy": "Start at 50; normally add 10 to next day's target; add 20 only after >=90% of target and all quality, deduplication, source, repository and merge gates pass; hold target after any failed gate; cap 250.",
   "rampStartTarget": 50,
   "currentDailyTarget": 150,
@@ -476,12 +476,12 @@
   "targetActiveQuestions": 10000,
   "currentActiveQuestions": 1413,
   "remainingTo10000": 8587,
-  "dedupRefreshRequiredBeforeDrafting": false,
+  "dedupRefreshRequiredBeforeDrafting": true,
   "nextRequiredActions": [
-    "Continue with the 150-question target; do not increase until at least 135 validated and merged additions pass all gates.",
-    "Before drafting, use the refreshed 1,413-question active fingerprint index and compare against all 23 archive batches and all 19 official/partial PYQ files.",
-    "For future current-affairs batches, review same-source questions for repeated factual-recall objectives, not only exact wording.",
-    "After PR #135 merges, perform a fresh post-merge audit and verify the live Pages build marker."
+    "Refresh all 23 archive batches, 19 official/partial PYQ files, canonical bank and other question-bank sources before drafting.",
+    "Use 1,413-question embedded bank and 3 December semantic audit as baseline, not as a substitute for today's complete source refresh.",
+    "Hold target at 150 until at least 135 validated and merged questions pass all gates.",
+    "Verify live Pages build marker independently."
   ],
   "priorPreflightRun": {
     "date": "2026-11-17",
@@ -808,7 +808,7 @@
       "questionStemsOrAnswersChanged": false
     }
   },
-  "latestMainShaAtAudit": "7de046b4e4254d9a6bda6a0d02d24da302d57be4",
+  "latestMainShaAtAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
   "previousRunTwoBack": {
     "date": "2026-11-19",
     "target": 50,
@@ -829,8 +829,8 @@
     "githubActionsConclusion": "success",
     "deploymentVerified": false
   },
-  "currentMainShaAtRunEnd": "7de046b4e4254d9a6bda6a0d02d24da302d57be4",
-  "repositoryVisibilityVerifiedDate": "2026-12-03",
+  "currentMainShaAtRunEnd": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
+  "repositoryVisibilityVerifiedDate": "2026-12-04",
   "repositoryDefaultBranch": "main",
   "pendingRun": null,
   "mainShaAtStartOfCurrentRun": "7de046b4e4254d9a6bda6a0d02d24da302d57be4",
@@ -863,7 +863,7 @@
       "nextTarget": 150
     }
   ],
-  "currentMainShaAtAudit": "7de046b4e4254d9a6bda6a0d02d24da302d57be4",
+  "currentMainShaAtAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
   "latestCompletedRun": {
     "date": "2026-11-24",
     "status": "completed",
@@ -2454,43 +2454,34 @@
     "blocker": "Cannot satisfy zero-repeat requirement without complete canonical index.html content and a regenerated active fingerprint set that also includes the 150-question Secretariat LDA paper."
   },
   "latestAuditRun": {
-    "date": "2026-12-03",
-    "status": "pending_merge",
+    "date": "2026-12-04",
+    "status": "preflight-held",
     "target": 150,
-    "startingActiveQuestions": 1406,
-    "preReviewSameDayActiveQuestions": 1414,
+    "startingActiveQuestions": 1413,
     "draftedCandidates": 0,
-    "validatedQuestions": 7,
-    "mergedQuestions": 7,
-    "mergedBeforeAudit": true,
-    "activeUniqueAdditions": 7,
-    "projectedActiveUniqueCount": 1413,
-    "targetAchievementRate": 0.04666666666666667,
-    "rejectedCandidates": 1,
-    "rejectedCandidateIds": [
-      9547
-    ],
-    "qualityGatePassed": true,
-    "dedupGatePassed": true,
-    "sourceGatePassed": true,
+    "validatedQuestions": 0,
+    "mergedQuestions": 0,
+    "activeUniqueAdditions": 0,
+    "rejectedCandidates": 0,
+    "qualityGatePassed": false,
+    "dedupGatePassed": false,
+    "sourceGatePassed": false,
     "repositoryGatePassed": true,
     "mergeGatePassed": false,
     "targetGatePassed": false,
     "gatePassed": false,
     "nextDailyTarget": 150,
-    "exactStemCollisions": 0,
-    "optionSetCollisions": 0,
-    "nearSemanticCollisionsDetected": 4,
-    "nearSemanticCollisionsRejected": 1,
-    "nearSemanticPairsRetainedAfterReview": 3,
-    "unresolvedSemanticCollisions": 0,
-    "activeAnswerTextMatchesReviewedAsFalsePositives": 2,
-    "pyqAnswerTextFalsePositiveReviewed": 1,
-    "baseMainSha": "7de046b4e4254d9a6bda6a0d02d24da302d57be4",
-    "pullRequest": 135,
-    "activeDedupIndex": "audit/dedup-index-2026-12-03.json",
-    "auditFile": "audit/dedup-audit-2026-12-03.json",
+    "activeBankQuestionsVerified": 1413,
+    "activeUniqueIdsVerified": 1413,
+    "activeSchemaIssues": 0,
+    "latestDedupIndex": "audit/dedup-index-2026-12-03.json",
+    "archiveFilesInLatestIndex": 23,
+    "archiveRecordsInLatestIndex": 821,
+    "pyqFilesInLatestIndex": 19,
+    "pyqRecordsInLatestIndex": 2572,
+    "fullArchiveAndPyqTextRefetchToday": false,
     "liveDeploymentVerified": false,
-    "notes": "Eight same-day Original Practice records were found in main; post-merge semantic review retained seven and removed question 9547 as a same-skill duplicate of question 9544. No official PYQ was changed. The net daily addition is seven, 4.67% of the 150 target, so the next target remains 150."
+    "auditPath": "audit/dedup-audit-2026-12-04.json",
+    "notes": "Full embedded index.html parsed today: 1,413 records, 1,413 unique IDs, valid four-option/answer-index schema. No candidates drafted because archive/PYQ full-text source re-fetch was not completed. Latest completed full corpus audit remains 3 December. Previous 7/150 result fails target gate; hold at 150."
   }
 }
