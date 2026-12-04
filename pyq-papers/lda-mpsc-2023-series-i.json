@@ -1543,16 +1543,16 @@
     },
     {
       "number": 128,
-      "text": "Four metal rods of lengths 78 cm, 104 cm, 117 cm and 169 cm are to be cut into parts of equal length. Each part must be as long as possible. The maximum number of pieces that can be obtained will be",
+      "text": "If Sunita celebrated her wedding anniversary on Tuesday, 30th September, 1997, when will she celebrate her next wedding anniversary on the same day?",
       "options": [
-        "27",
-        "13",
-        "36",
-        "43"
+        "Tuesday, 2003",
+        "Tuesday, 2004",
+        "Tuesday, 2001",
+        "Tuesday, 2002"
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "explanation": "The HCF of 78, 104, 117 and 169 is 13 cm. The pieces are 6, 8, 9 and 13 respectively, giving 36 pieces. Option C.",
+      "explanation": "The weekday for 30 September advances by one day in an ordinary year and by two days when the intervening February includes 29 days. Checking the anniversary dates, 30 September 2003 falls on Tuesday again. Option A.",
       "answerStatus": "independently_solved",
       "explanationStatus": "independently_written"
     },
