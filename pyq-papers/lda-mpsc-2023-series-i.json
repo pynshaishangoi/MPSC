@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Questions 1–150 first-pass transcribed. Independently solved and explained Q126–128, Q134–135, Q137, Q139, Q143–145, Q148 and Q150 in the 3 December 2026 solution pass. Q132, Q138, Q140 and Q149 explicitly left unscored with reasons. Other questions still require answer/explanation coverage and remaining source/logic verification. Paper remains incomplete.",
+  "transcriptionNote": "All 150 printed questions are now aligned to the original printed numbering. Q129–132 were source-checked and independently solved in the 4 December 2026 pass; Q133 remains explicitly unscored because no option matches the calculated average speed. Remaining answer/explanation coverage and source/logic verification are pending; paper remains incomplete.",
   "questions": [
     {
       "number": 1,
@@ -1558,6 +1558,21 @@
     },
     {
       "number": 129,
+      "text": "Four metal rods of lengths 78 cm, 104 cm, 117 cm and 169 cm are to be cut into parts of equal length. Each part must be as long as possible. The maximum number of pieces that can be obtained will be",
+      "options": [
+        "27",
+        "13",
+        "36",
+        "43"
+      ],
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The greatest possible equal length is the HCF of 78, 104, 117 and 169, which is 13 cm. The rods yield 6, 8, 9 and 13 pieces respectively, for a total of 36. Option C.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
+    },
+    {
+      "number": 130,
       "text": "In the series given below, a number is missing. Find the missing number: 91, 73, ?, 43, 31, 21.",
       "options": [
         "65",
@@ -1565,11 +1580,14 @@
         "59",
         "45"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The differences follow a descending even-number pattern: −18, −16, −14, −12 and −10. Thus the missing term is 73 − 16 = 57. Option B.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
-      "number": 130,
+      "number": 131,
       "text": "If in a certain code, E = 5, HOTEL = 12, then how will the word LAMB be represented?",
       "options": [
         "28",
@@ -1577,11 +1595,14 @@
         "10",
         "26"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The values are the average alphabetical positions of the letters: HOTEL has positions 8, 15, 20, 5 and 12, whose average is 12. LAMB has 12, 1, 13 and 2, whose average is 7. Option B.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
-      "number": 131,
+      "number": 132,
       "text": "Pointing to a man in a photograph, Nisha said, 'He is the brother of the daughter of the wife of my husband.' How is the man in the photograph related to Nisha?",
       "options": [
         "Son",
@@ -1589,11 +1610,14 @@
         "Husband",
         "Maternal uncle"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The wife of Nisha's husband is Nisha herself. The daughter of Nisha is therefore their daughter; her brother is Nisha's son. Option A.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
-      "number": 132,
+      "number": 133,
       "text": "A tourist covers half of her journey by train at 50 km/h, half of the remainder by bus at 30 km/h and the rest by cycle at 10 km/h. The average speed of the tourist during the journey is",
       "options": [
         "35 km/h",
@@ -1608,7 +1632,7 @@
       "explanationStatus": "unresolved_reason_recorded"
     },
     {
-      "number": 133,
+      "number": 134,
       "text": "In a certain code, '253' means 'books are old', '546' means 'man is old' and '378' means 'buy good books'. What stands for 'are' in that code?",
       "options": [
         "6",
@@ -1623,7 +1647,7 @@
       "explanationStatus": "independently_written"
     },
     {
-      "number": 134,
+      "number": 135,
       "text": "Five friends are sitting on a bench. A is to the left of B but on the right of C. D is to the right of B but on the left of E. Who are sitting at the extremes of the bench?",
       "options": [
         "A and B",
@@ -1638,7 +1662,7 @@
       "explanationStatus": "independently_written"
     },
     {
-      "number": 135,
+      "number": 136,
       "text": "A and B start walking from the same point. A goes North and covers 3 km, then turns right and covers 4 km. B goes West and covers 5 km and then turns right and covers 3 km. How far apart are they from each other?",
       "options": [
         "10 km",
@@ -1653,7 +1677,7 @@
       "explanationStatus": "independently_written"
     },
     {
-      "number": 136,
+      "number": 137,
       "text": "A, B, C, D, E, F, G and H are sitting around a circle facing the centre. H is fourth to the left of B and second to the right of F. A is third to the left of C, who is not an immediate neighbour of F. G is second to the left of A. D is second to the right of E. Who is on the immediate right of F?",
       "options": [
         "A",
@@ -1665,7 +1689,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 137,
+      "number": 138,
       "text": "Find the wrong number in the following number series: 72, 136, 168, 184, 192, 194, 198.",
       "options": [
         "198",
@@ -1680,7 +1704,7 @@
       "explanationStatus": "independently_written"
     },
     {
-      "number": 138,
+      "number": 139,
       "text": "Find the wrong number in the following number series: 21, 30, 37, 55, 85, 131, 197.",
       "options": [
         "131",
@@ -1695,7 +1719,7 @@
       "explanationStatus": "unresolved_reason_recorded"
     },
     {
-      "number": 139,
+      "number": 140,
       "text": "The sum of the ages of a daughter and mother is 56 years. After four years, the age of the mother will be three times the age of the daughter. What is the age of the daughter and mother respectively?",
       "options": [
         "12 years, 41 years",
@@ -1710,7 +1734,7 @@
       "explanationStatus": "independently_written"
     },
     {
-      "number": 140,
+      "number": 141,
       "text": "Father is aged three times more than his son Ronald. After 8 years, he would be two and a half times Ronald's age. After another 16 years, how many times would he be of Ronald's age?",
       "options": [
         "2 times",
@@ -1725,7 +1749,7 @@
       "explanationStatus": "unresolved_reason_recorded"
     },
     {
-      "number": 141,
+      "number": 142,
       "text": "A total of 324 notes comprising ₹20 and ₹50 denominations make a sum of ₹12,450. The total number of ₹20 notes is",
       "options": [
         "144",
@@ -1740,7 +1764,7 @@
       "explanationStatus": "independently_written"
     },
     {
-      "number": 142,
+      "number": 143,
       "text": "Select the correct combination of mathematical signs to replace the '*' signs and balance the following equation (symbols as printed in source).",
       "options": [
         "× + +",
@@ -1752,7 +1776,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 143,
+      "number": 144,
       "text": "Johnny walked 25 m towards South. Then he turned to his left and walked 20 m. He then turned to his left and walked 25 m. He again turned to his right and walked 15 m. At what distance is he from his starting point and in which direction?",
       "options": [
         "35 m, East",
@@ -1767,7 +1791,7 @@
       "explanationStatus": "independently_written"
     },
     {
-      "number": 144,
+      "number": 145,
       "text": "Given below are two statements followed by two conclusions. Consider the statements true even if they seem to be at variance with commonly known facts. Statements: I. Health Insurance in India caters only to the rich. II. Health Insurance Sector should be regularized. Conclusions: I. Health Insurance Sector should be nationalized. II. Health Insurance is not required for the poor. Which conclusion follows?",
       "options": [
         "Neither conclusion I nor II follows",
@@ -1782,7 +1806,7 @@
       "explanationStatus": "independently_written"
     },
     {
-      "number": 145,
+      "number": 146,
       "text": "Given below are three statements followed by two conclusions. Statements: I. All shoes are pens. II. Some pens are razors. III. Some razors are desks. Conclusions: I. Some desks are shoes. II. Some razors are shoes. Which conclusion(s) follow?",
       "options": [
         "Only conclusion I follows",
@@ -1797,7 +1821,7 @@
       "explanationStatus": "independently_written"
     },
     {
-      "number": 146,
+      "number": 147,
       "text": "Danny introduced Wilburn as the son of the only brother of his father's wife. How is Wilburn related to Danny?",
       "options": [
         "Cousin",
@@ -1809,7 +1833,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 147,
+      "number": 148,
       "text": "Select the related letters from the given alternatives: Bbc : cBB :: Llm : ?",
       "options": [
         "mlM",
@@ -1821,7 +1845,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 148,
+      "number": 149,
       "text": "If 1st January is a Friday, then what is the first day of the month of March in a leap year?",
       "options": [
         "Tuesday",
@@ -1834,21 +1858,6 @@
       "explanation": "In a leap year, 1 March is 60 days after 1 January. 60 mod 7 = 4; Friday plus four days is Tuesday. Option A.",
       "answerStatus": "independently_solved",
       "explanationStatus": "independently_written"
-    },
-    {
-      "number": 149,
-      "text": "Which is the smallest in value among the following numbers? (Superscript notation in the scan is unclear.)",
-      "options": [
-        "2250",
-        "3150",
-        "5100",
-        "4200"
-      ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review",
-      "answerStatus": "unresolved_source",
-      "explanation": "The exponent/superscript notation in the scanned source is not legible enough to transcribe safely. The plain-number OCR is not a reliable substitute for the printed mathematical expressions. Leave unscored pending a clearer source image.",
-      "explanationStatus": "unresolved_reason_recorded"
     },
     {
       "number": 150,
