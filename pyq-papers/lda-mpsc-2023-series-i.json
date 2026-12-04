@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "All 150 printed questions are aligned to source numbering. In the 4 December pass, Q129–132, Q137 and Q147 were independently solved and explained; Q133, Q139, Q141 and other defective/uncertain items remain explicitly unscored where applicable. Remaining answer/explanation coverage and repository/practice validation are pending; paper remains incomplete.",
+  "transcriptionNote": "Source pages 17–20 were visually checked in the 4 December pass. The missing printed Q126 line-position item was restored; Q127 clock-angle, Q128 anniversary and Q129 rods now follow the printed order. Q129–132, Q137 and Q147 were independently solved. Remaining answer/explanation coverage and repository/practice validation are pending; paper remains incomplete.",
   "questions": [
     {
       "number": 1,
@@ -1513,6 +1513,21 @@
     },
     {
       "number": 126,
+      "text": "In a line of 45 students, Amit is 10th from the left end and Mary is 15th from the right end. How many students are between Amit and Mary?",
+      "options": [
+        "25",
+        "19",
+        "20",
+        "21"
+      ],
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Mary's position from the left is 45 − 15 + 1 = 31. The students between positions 10 and 31 are 31 − 10 − 1 = 20. Option C.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
+    },
+    {
+      "number": 127,
       "text": "Find the smaller angle made by an hour and minute hand at 10:20.",
       "options": [
         "170°",
@@ -1522,22 +1537,7 @@
       ],
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "explanation": "At 10:20, the minute hand is at 120°. The hour hand is at 10×30° + 20×0.5° = 310°. Their difference is 190°, so the smaller angle is 170°. Option A.",
-      "answerStatus": "independently_solved",
-      "explanationStatus": "independently_written"
-    },
-    {
-      "number": 127,
-      "text": "If Sunita celebrated her wedding anniversary on Tuesday, 30th September, 1997, when will she celebrate her next wedding anniversary on the same day?",
-      "options": [
-        "Tuesday, 2003",
-        "Tuesday, 2004",
-        "Tuesday, 2001",
-        "Tuesday, 2002"
-      ],
-      "answerIndex": 0,
-      "transcriptionStatus": "transcribed",
-      "explanation": "Counting the weekdays from Tuesday, 30 September 1997, the date falls on Tuesday again on 30 September 2003. Option A.",
+      "explanation": "At 10:20, the minute hand is at 120° and the hour hand is at 10 × 30° + 20 × 0.5° = 310°. Their difference is 190°, so the smaller angle is 360° − 190° = 170°. Option A.",
       "answerStatus": "independently_solved",
       "explanationStatus": "independently_written"
     },
