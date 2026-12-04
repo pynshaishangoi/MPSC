@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "baseMainSha": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
+  "branch": "audit/2026-12-04-daily-preflight",
+  "target": 150,
+  "targetReason": "The previous run on 2026-12-03 retained and merged 7 of 150 reviewed same-day additions (4.67%); the target must therefore be held.",
+  "startingActiveQuestions": 1413,
+  "embeddedBankAudit": {
+    "path": "index.html",
+    "blobSha": "fee089cde3d173f9db80300f7b02e128c69c6d06",
+    "buildMarker": "2026-12-03-dedup-reviewed-7",
+    "questions": 1413,
+    "uniqueIds": 1413,
+    "invalidSchemaRecords": 0,
+    "subjectDistribution": {
+      "Polity": 131,
+      "Meghalaya GK": 102,
+      "English": 108,
+      "History": 86,
+      "Science": 88,
+      "Economy": 87,
+      "Geography": 86,
+      "Aptitude": 30,
+      "Environment": 67,
+      "Officer Technical": 17,
+      "English • PYQ": 81,
+      "Environment • PYQ": 2,
+      "Geography • PYQ": 7,
+      "Economy • PYQ": 3,
+      "History • PYQ": 7,
+      "Polity • PYQ": 2,
+      "Science • PYQ": 7,
+      "Aptitude • PYQ": 2,
+      "Arithmetic": 197,
+      "GST / Inspector of Taxes": 100,
+      "General Science": 11,
+      "Reasoning": 60,
+      "Computer": 63,
+      "Static GK": 3,
+      "Current Affairs": 63,
+      "Art & Culture": 1,
+      "International Organisations": 1,
+      "Books & Authors": 1
+    }
+  },
+  "priorDedupCorpus": {
+    "index": "audit/dedup-index-2026-12-03.json",
+    "indexDate": "2026-12-03",
+    "archiveFiles": 23,
+    "archiveRecords": 821,
+    "pyqFiles": 19,
+    "pyqRecords": 2572,
+    "secretariatPaperIncluded": true,
+    "fullFreshTextRefetchToday": false
+  },
+  "draftedCandidates": 0,
+  "validatedNewQuestions": 0,
+  "mergedNewQuestions": 0,
+  "activeUniqueAdditions": 0,
+  "rejectedCandidates": 0,
+  "collisionChecks": {
+    "candidateExact": 0,
+    "candidateOptionInsensitive": 0,
+    "candidateSemantic": 0,
+    "reason": "No candidates were drafted; candidate collision counts are not applicable, not zero-collision evidence."
+  },
+  "historicalDuplicateClusters": {
+    "activeNormalizedStem": 35,
+    "pyqNormalizedStem": 158,
+    "activeToPyqExactStem": 68,
+    "source": "2026-12-03 audit; not recalculated today"
+  },
+  "gates": {
+    "quality": false,
+    "dedup": false,
+    "source": false,
+    "repository": true,
+    "merge": false,
+    "target": false,
+    "overall": false
+  },
+  "blockers": [
+    "No new candidate batch was drafted. The complete active bank was retrieved and schema/ID checked, but all archive and PYQ source files were not re-fetched today; the 3 December index is used as the latest completed corpus audit.",
+    "Live GitHub Pages URL could not be accessed to verify the deployed build marker."
+  ],
+  "subjectsCovered": [],
+  "examTracksCovered": [],
+  "repository": {
+    "visibility": "public",
+    "defaultBranch": "main",
+    "mainSha": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
+    "canonicalEmbeddedBankPreserved": true,
+    "dashboardUsesQLength": true,
+    "archiveRuntimeDependency": false,
+    "liveDeploymentVerified": false
+  },
+  "previousRun": {
+    "date": "2026-12-03",
+    "target": 150,
+    "validatedAndMerged": 7,
+    "targetAchievementRate": 0.04666666666666667,
+    "gatePassed": false
+  },
+  "nextDailyTarget": 150,
+  "cumulativeUniqueAdditionsSinceRampStart": 532,
+  "currentActiveQuestions": 1413,
+  "remainingTo10000": 8587
+}
