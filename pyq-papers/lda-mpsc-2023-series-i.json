@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Source pages 16–20 were visually checked in the 4 December pass. Q121–132 and Q137/Q147 now have independent answers/explanations except explicitly unresolved Q133. Missing Q121 was restored and Q122–150 aligned to the source. Remaining earlier questions and unresolved/source-flagged items still require coverage; paper remains incomplete.",
+  "transcriptionNote": "Source pages 16–20 were visually checked in the 4 December pass. This pass independently solved and explained the defensible grammar items Q1–6, Q8, Q11–13, Q15, Q17–24. Q7, Q9, Q10, Q14 and Q16 remain unscored where the printed choices/context do not support a unique answer; Q25 wording/options require further source verification. Q121–132 and Q137/Q147 have independent answers/explanations except explicitly unresolved Q133. Earlier questions and remaining flagged items still require coverage; paper remains incomplete.",
   "questions": [
     {
       "number": 1,
@@ -20,8 +20,11 @@
         "a",
         "Zero article"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The sentence uses “mud” as an uncountable material noun in a general sense, so no article is needed: “wallow in mud.” Option D.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 2,
@@ -32,8 +35,11 @@
         "to",
         "into"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The standard construction is “welcome someone to a place.” Therefore, “welcomed the students to the school” is correct. Option C.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 3,
@@ -44,8 +50,11 @@
         "a",
         "Zero article"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Eggs” is a plural count noun used generally to describe breakfast food, so the zero article is appropriate. Option D.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 4,
@@ -56,8 +65,11 @@
         "many",
         "a group"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“A lot of” is the natural quantifier before the plural count noun “things.” “Much” is used with uncountable nouns. Option B.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 5,
@@ -68,8 +80,11 @@
         "met",
         "had met"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“The members” is a plural subject, so it takes the plural present-tense verb “meet.” Option B.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 6,
@@ -80,8 +95,11 @@
         "through",
         "mainly"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The idiomatic expression is “of European stock,” indicating ancestry or origin. Option A.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 7,
@@ -104,8 +122,11 @@
         "has",
         "could"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Event” is singular, so the present perfect uses “has”; “has never happened” is the correct form. Option C.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 9,
@@ -140,8 +161,11 @@
         "into",
         "below"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Dive into the sea” expresses movement from the surface to a position within the water. Option C.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 12,
@@ -152,8 +176,11 @@
         "had been",
         "has been"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The past perfect “had been” marks the children’s earlier state of being asleep before the concert ended. Option C.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 13,
@@ -164,8 +191,11 @@
         "his hard-heartedness",
         "his busyness"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Despite his hard-heartedness” supplies the contrast that explains why the judge’s pity was unexpected. Option C.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 14,
@@ -188,8 +218,11 @@
         "have you not",
         "aren't you"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The statement “You've understood” is affirmative and uses the auxiliary “have”; its matching negative question tag is “haven't you?” Option A.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 16,
@@ -212,8 +245,11 @@
         "Food",
         "Munching"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The fixed expression is “food and lodging.” “Fooding” is not standard English in this expression. Option C.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 18,
@@ -224,8 +260,11 @@
         "may be",
         "is"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Walking” is a gerund phrase functioning as a singular subject, so it takes “is.” Option D.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 19,
@@ -236,8 +275,11 @@
         "has",
         "have"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The sentence describes a change continuing up to the present; singular “climate” takes “has changed.” Option C.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 20,
@@ -248,8 +290,11 @@
         "alright",
         "funny"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Without freedom, democracy lacks an essential feature and is therefore described as “meaningless.” Option A.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 21,
@@ -260,8 +305,11 @@
         "an expert",
         "a powerful man"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“A man on a mission” idiomatically describes someone strongly driven toward a particular goal, matching the stated passion for the job. Option B.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 22,
@@ -272,8 +320,11 @@
         "are wanting",
         "wants"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Who” asks about the singular person seeking to apply; in this simple-present question the verb is “wants.” Option D.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 23,
@@ -284,8 +335,11 @@
         "but",
         "either"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The sentence presents two alternatives—eating in the café or ordering takeout—so “or” is the appropriate conjunction. Option B.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 24,
@@ -296,8 +350,11 @@
         "while",
         "and"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Where” introduces a contrastive clause meaning “in the situation/place in which everyone failed”; it fits the sentence’s contrast between her success and others’ failure. Option A.",
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 25,
