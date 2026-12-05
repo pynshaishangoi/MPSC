@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "campaign": "MPSC Smart Study Hub — original practice question ramp-up",
-  "updatedDate": "2026-12-04",
+  "updatedDate": "2026-12-05",
   "repository": "pynshaishangoi/MPSC",
   "repositoryVisibility": "public",
-  "mainShaAtAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
+  "mainShaAtAudit": "aaa9dd07202a2e04d03770ff121e30244e8e767f",
   "rampPolicy": "Start at 50; normally add 10 to next day's target; add 20 only after >=90% of target and all quality, deduplication, source, repository and merge gates pass; hold target after any failed gate; cap 250.",
   "rampStartTarget": 50,
   "currentDailyTarget": 150,
@@ -478,10 +478,11 @@
   "remainingTo10000": 8587,
   "dedupRefreshRequiredBeforeDrafting": true,
   "nextRequiredActions": [
-    "Refresh all 23 archive batches, 19 official/partial PYQ files, canonical bank and other question-bank sources before drafting.",
-    "Use 1,413-question embedded bank and 3 December semantic audit as baseline, not as a substitute for today's complete source refresh.",
-    "Hold target at 150 until at least 135 validated and merged questions pass all gates.",
-    "Verify live Pages build marker independently."
+    "Re-fetch and reconcile the full 19-file / 2,572-record PYQ comparison corpus, including the four sources not included in today's 15-file catalog retrieval.",
+    "Verify exact record parity between the 1,413-question embedded Q array and all 23 archive batches.",
+    "Refresh exact, option-insensitive and semantic fingerprints before drafting.",
+    "Hold target at 150 until at least 135 validated and merged additions pass every gate.",
+    "Verify the public Pages URL serves the current main build marker."
   ],
   "priorPreflightRun": {
     "date": "2026-11-17",
@@ -808,7 +809,7 @@
       "questionStemsOrAnswersChanged": false
     }
   },
-  "latestMainShaAtAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
+  "latestMainShaAtAudit": "aaa9dd07202a2e04d03770ff121e30244e8e767f",
   "previousRunTwoBack": {
     "date": "2026-11-19",
     "target": 50,
@@ -829,8 +830,8 @@
     "githubActionsConclusion": "success",
     "deploymentVerified": false
   },
-  "currentMainShaAtRunEnd": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
-  "repositoryVisibilityVerifiedDate": "2026-12-04",
+  "currentMainShaAtRunEnd": "aaa9dd07202a2e04d03770ff121e30244e8e767f",
+  "repositoryVisibilityVerifiedDate": "2026-12-05",
   "repositoryDefaultBranch": "main",
   "pendingRun": null,
   "mainShaAtStartOfCurrentRun": "7de046b4e4254d9a6bda6a0d02d24da302d57be4",
@@ -2454,9 +2455,10 @@
     "blocker": "Cannot satisfy zero-repeat requirement without complete canonical index.html content and a regenerated active fingerprint set that also includes the 150-question Secretariat LDA paper."
   },
   "latestAuditRun": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "status": "preflight-held",
     "target": 150,
+    "targetReason": "The previous production run retained 7 of 150 reviewed same-day additions (4.67%), so the target remains 150.",
     "startingActiveQuestions": 1413,
     "draftedCandidates": 0,
     "validatedQuestions": 0,
@@ -2471,17 +2473,70 @@
     "targetGatePassed": false,
     "gatePassed": false,
     "nextDailyTarget": 150,
-    "activeBankQuestionsVerified": 1413,
-    "activeUniqueIdsVerified": 1413,
-    "activeSchemaIssues": 0,
-    "latestDedupIndex": "audit/dedup-index-2026-12-03.json",
-    "archiveFilesInLatestIndex": 23,
-    "archiveRecordsInLatestIndex": 821,
-    "pyqFilesInLatestIndex": 19,
-    "pyqRecordsInLatestIndex": 2572,
-    "fullArchiveAndPyqTextRefetchToday": false,
-    "liveDeploymentVerified": false,
-    "auditPath": "audit/dedup-audit-2026-12-04.json",
-    "notes": "Full embedded index.html parsed today: 1,413 records, 1,413 unique IDs, valid four-option/answer-index schema. No candidates drafted because archive/PYQ full-text source re-fetch was not completed. Latest completed full corpus audit remains 3 December. Previous 7/150 result fails target gate; hold at 150."
+    "embeddedBank": {
+      "path": "index.html",
+      "blobSha": "fee089cde3d173f9db80300f7b02e128c69c6d06",
+      "verifiedQuestionCount": 1413,
+      "uniqueIds": 1413,
+      "schemaIssues": 0,
+      "buildMarker": "2026-12-03-dedup-reviewed-7",
+      "dashboardUsesQLength": true,
+      "archiveRuntimeDependency": false
+    },
+    "archiveRefresh": {
+      "filesExpected": 23,
+      "filesFetched": 23,
+      "recordsFetched": 821,
+      "allJsonParsed": true,
+      "canonicalParityRechecked": false,
+      "semanticComparisonCompleted": false
+    },
+    "pyqRefresh": {
+      "cataloguedFilesExpected": 15,
+      "cataloguedFilesFetched": 15,
+      "recordsFetched": 2175,
+      "priorFullCorpusFiles": 19,
+      "priorFullCorpusRecords": 2572,
+      "allPriorCorpusSourcesRefetched": false,
+      "semanticComparisonCompleted": false
+    },
+    "collisionChecks": {
+      "candidateExact": null,
+      "candidateOptionInsensitive": null,
+      "candidateSemantic": null,
+      "reason": "No candidates drafted; candidate collision checks are not applicable."
+    },
+    "historicalDuplicateClusters": {
+      "activeNormalizedStem": 35,
+      "pyqNormalizedStem": 158,
+      "activeToPyqExactStem": 68,
+      "source": "2026-12-03 audit; not recalculated today"
+    },
+    "subjectsCovered": [],
+    "examTracksCovered": [],
+    "blockers": [
+      "The 23 archive batches (821 records) were fetched and parsed, but canonical/archive content parity was not rechecked today.",
+      "All 15 catalogued PYQ files (2,175 records) were fetched and parsed; the previously audited 19-file/2,572-record corpus was not fully re-fetched, leaving four prior comparison sources outside today's refresh.",
+      "No semantic candidate comparison was run because no candidates were drafted.",
+      "Live GitHub Pages content/build marker was not independently verified."
+    ],
+    "repository": {
+      "visibility": "public",
+      "defaultBranch": "main",
+      "baseMainSha": "aaa9dd07202a2e04d03770ff121e30244e8e767f",
+      "activeQuestionCount": 1413,
+      "canonicalEmbeddedBankPreserved": true,
+      "liveDeploymentVerified": false
+    },
+    "previousRun": {
+      "date": "2026-12-03",
+      "target": 150,
+      "validatedAndMerged": 7,
+      "targetAchievementRate": 0.04666666666666667,
+      "gatePassed": false
+    },
+    "cumulativeUniqueAdditionsSinceRampStart": 532,
+    "currentActiveQuestions": 1413,
+    "remainingTo10000": 8587
   }
 }
