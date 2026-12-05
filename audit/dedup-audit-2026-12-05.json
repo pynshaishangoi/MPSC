@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "baseMainSha": "aaa9dd07202a2e04d03770ff121e30244e8e767f",
+  "branch": "audit/2026-12-04-daily-preflight",
+  "target": 150,
+  "startingActiveQuestions": 1413,
+  "embeddedBank": {
+    "blobSha": "fee089cde3d173f9db80300f7b02e128c69c6d06",
+    "questions": 1413,
+    "uniqueIds": 1413,
+    "schemaIssues": 0,
+    "buildMarker": "2026-12-03-dedup-reviewed-7"
+  },
+  "archives": {
+    "expectedFiles": 23,
+    "fetchedFiles": 23,
+    "records": 821,
+    "jsonParseFailures": 0,
+    "canonicalArchiveParityVerified": false
+  },
+  "pyqSources": {
+    "cataloguedFiles": 15,
+    "fetchedFiles": 15,
+    "records": 2175,
+    "priorAuditFiles": 19,
+    "priorAuditRecords": 2572,
+    "fullPriorCorpusRefetched": false
+  },
+  "draftedCandidates": 0,
+  "validatedNewQuestions": 0,
+  "mergedNewQuestions": 0,
+  "activeUniqueAdditions": 0,
+  "rejectedCandidates": 0,
+  "candidateCollisionChecks": {
+    "exact": null,
+    "optionInsensitive": null,
+    "semantic": null,
+    "notApplicableReason": "No candidates were drafted."
+  },
+  "historicalDuplicateClusters": {
+    "activeNormalizedStem": 35,
+    "pyqNormalizedStem": 158,
+    "activeToPyqExactStem": 68,
+    "source": "2026-12-03 audit; not recalculated today"
+  },
+  "subjectsCovered": [],
+  "examTracksCovered": [],
+  "gates": {
+    "quality": false,
+    "dedup": false,
+    "source": false,
+    "repository": true,
+    "merge": false,
+    "target": false,
+    "overall": false
+  },
+  "blockers": [
+    "The 23 archive batches (821 records) were fetched and parsed, but canonical/archive content parity was not rechecked today.",
+    "All 15 catalogued PYQ files (2,175 records) were fetched and parsed; the previously audited 19-file/2,572-record corpus was not fully re-fetched, leaving four prior comparison sources outside today's refresh.",
+    "No semantic candidate comparison was run because no candidates were drafted.",
+    "Live GitHub Pages content/build marker was not independently verified."
+  ],
+  "previousRun": {
+    "date": "2026-12-03",
+    "target": 150,
+    "validatedAndMerged": 7,
+    "targetAchievementRate": 0.04666666666666667,
+    "gatePassed": false
+  },
+  "cumulativeUniqueAdditionsSinceRampStart": 532,
+  "currentActiveQuestions": 1413,
+  "remainingTo10000": 8587,
+  "nextDailyTarget": 150,
+  "liveDeploymentVerified": false
+}
