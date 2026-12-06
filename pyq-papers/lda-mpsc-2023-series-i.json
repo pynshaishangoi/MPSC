@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Questions 1–150 first-pass transcribed. Q25, Q61–62 and Q121–122, Q128–130, Q132, Q134, Q137, Q139, Q141 and Q150 require source image/logic review. No answer key supplied.",
+  "transcriptionNote": "Q1–150 first-pass transcribed. Q1–24 reviewed in printed order; independently solved items have explanations and ambiguous/defective items are explicitly unscored. Remaining questions await answer review and flagged source verification.",
   "questions": [
     {
       "number": 1,
@@ -20,8 +20,10 @@
         "a",
         "Zero article"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Mud” is an uncountable noun used in a general sense, so no article is needed.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 2,
@@ -32,8 +34,10 @@
         "to",
         "into"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The standard construction is “welcome someone to a place”: the Principal welcomed the students to the school.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 3,
@@ -44,8 +48,10 @@
         "a",
         "Zero article"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Eggs” is a plural count noun used generally, so the zero article is appropriate.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 4,
@@ -56,8 +62,10 @@
         "many",
         "a group"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“A lot of” is the natural quantifier with the plural count noun “things”.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 5,
@@ -68,8 +76,10 @@
         "met",
         "had met"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“The members” is plural, so the simple-present verb is “meet”.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 6,
@@ -80,8 +90,10 @@
         "through",
         "mainly"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The idiomatic expression is “of European stock,” indicating ancestry or origin.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 7,
@@ -93,7 +105,9 @@
         "sad"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "Both “surprised” and “amazed” are grammatically and semantically suitable after “was”; the sentence supplies no distinction that selects one uniquely.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 8,
@@ -104,8 +118,10 @@
         "has",
         "could"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The singular subject “event” takes “has”; “has never happened” is the present perfect form.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 9,
@@ -117,7 +133,9 @@
         "unmatched"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Incomparable,” “unparalleled,” “outstanding,” and “unmatched” can all describe exceptional beauty. The options are near-synonyms and the sentence gives no unique discriminator.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 10,
@@ -129,7 +147,9 @@
         "waiting"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The phrase “since morning” calls for a present-perfect or present-perfect-continuous construction, but none of the four options supplies a correct form. The item is defective as printed.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 11,
@@ -140,8 +160,10 @@
         "into",
         "below"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Dive into the sea” expresses movement from the surface to a point within the water.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 12,
@@ -152,8 +174,10 @@
         "had been",
         "has been"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The concert ended before the children were already asleep; the earlier past state is expressed with “had been”.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 13,
@@ -164,8 +188,10 @@
         "his hard-heartedness",
         "his busyness"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Despite his hard-heartedness” sets up the contrast that explains why the judge’s pity was notable.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 14,
@@ -177,7 +203,9 @@
         "softly"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "Both “loudly” and “wildly” can naturally describe cheering after a goal. The context does not uniquely determine the intended adverb.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 15,
@@ -188,8 +216,10 @@
         "have you not",
         "aren't you"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The statement uses “you've” (= “you have”), so the matching negative question tag is “haven't you?”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 16,
@@ -201,7 +231,9 @@
         "are showing up"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "Both “shows up” (habitual/general) and “showed up” (completed past event) are grammatical. No time reference selects one.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 17,
@@ -212,8 +244,10 @@
         "Food",
         "Munching"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The established collocation is “food and lodging.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 18,
@@ -224,8 +258,10 @@
         "may be",
         "is"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Walking” is a gerund phrase functioning as a singular subject, so it takes “is”.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 19,
@@ -236,8 +272,10 @@
         "has",
         "have"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The singular subject “the climate” takes “has”; “has changed” is present perfect.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 20,
@@ -248,8 +286,10 @@
         "alright",
         "funny"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Without freedom, democracy lacks a defining feature; “meaningless” best completes the sentence.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 21,
@@ -260,8 +300,10 @@
         "an expert",
         "a powerful man"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“A man on a mission” is the idiom for someone intensely determined to achieve a goal.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 22,
@@ -272,8 +314,10 @@
         "are wanting",
         "wants"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Who” asks about the applicant; in this construction the singular verb is “wants”.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 23,
@@ -284,8 +328,10 @@
         "but",
         "either"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The sentence offers two alternatives—eat in the café or order takeout—so “or” is correct.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 24,
@@ -296,8 +342,10 @@
         "while",
         "and"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Where everyone failed” means she succeeded in the very situation or task in which others failed.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 25,
