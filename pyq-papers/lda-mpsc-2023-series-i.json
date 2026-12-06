@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Q1–150 first-pass transcribed. Q1–24 and Q26–50 reviewed in printed order; independently solved items include explanations and ambiguous/defective items are explicitly unscored. Remaining questions await answer review and flagged source verification.",
+  "transcriptionNote": "Q1–75 first-pass transcribed. Q1–24, Q26–50 and Q51–75 reviewed in printed order; solved questions include explanations and ambiguous/defective items are explicitly unscored. Remaining questions await answer review and flagged source verification.",
   "questions": [
     {
       "number": 1,
@@ -718,8 +718,10 @@
         "a coward",
         "a warmonger"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“A snake in the grass” is a concealed enemy or treacherous person; “a traitor” is the closest option.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 52,
@@ -730,8 +732,10 @@
         "enjoy without paying",
         "absolve yourself of guilt"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The expression means that a person cannot enjoy two mutually exclusive advantages; the matching option is “have it both ways.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 53,
@@ -742,8 +746,10 @@
         "slapped",
         "doomed"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Wipe the nose of” is an idiom meaning to cheat or swindle someone.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 54,
@@ -754,8 +760,10 @@
         "played falsely with others",
         "spend lavishly"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Play ducks and drakes with” property means to spend it recklessly or lavishly.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 55,
@@ -766,8 +774,10 @@
         "starting a new business",
         "keeping himself busy"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Rest on one's oars” means to stop exerting oneself after previous effort; “resting after hard work” is the closest option.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 56,
@@ -778,8 +788,10 @@
         "malleable",
         "potable"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Malleable” means capable of being shaped or moulded into a desired form.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 57,
@@ -790,8 +802,10 @@
         "mouthful",
         "luscious"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Luscious” describes food that is richly pleasing or delicious to eat.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 58,
@@ -802,8 +816,10 @@
         "terrorist",
         "militant"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "An anarchist advocates the absence or abolition of coercive government control.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 59,
@@ -814,8 +830,10 @@
         "imperishable",
         "omnipotent"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Imperishable” means not liable to perish or be destroyed by the passage of time.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 60,
@@ -827,7 +845,9 @@
         "vacillating"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The definition calls for the adjective “heterogeneous” (made up of diverse elements), but the option list gives the noun “heterogeneity.” The other options do not fit; the item is defective in grammatical form.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 61,
@@ -838,8 +858,10 @@
         "tardy",
         "meticulous"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_check"
+      "answerIndex": 3,
+      "transcriptionStatus": "needs_visual_check",
+      "explanation": "“Punctilious” means very attentive to detail or exact observance; “meticulous” is the closest synonym.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 62,
@@ -850,8 +872,10 @@
         "deceitful",
         "veracity"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_check"
+      "answerIndex": 2,
+      "transcriptionStatus": "needs_visual_check",
+      "explanation": "“Mendacious” means lying or untruthful; “deceitful” is the matching option.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 63,
@@ -862,8 +886,10 @@
         "improve",
         "dissemble"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Ameliorate” means to make something better or improve it.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 64,
@@ -874,8 +900,10 @@
         "degrading",
         "thorough"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Cursory” means hasty or superficial, done without close attention; “casual” is the closest option.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 65,
@@ -886,8 +914,10 @@
         "corrupt",
         "accuse"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "To implicate someone is to show or involve them in an offence or wrongdoing; “involve” is the closest option.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 66,
@@ -898,8 +928,10 @@
         "kind",
         "prejudiced"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Selfless” is the direct antonym of “selfish”; it describes concern for others rather than oneself.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 67,
@@ -910,8 +942,10 @@
         "difficult",
         "easy"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Uncomfortable” is the direct opposite of “comfortable.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 68,
@@ -923,7 +957,9 @@
         "not needed"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "Both “trivial” and “not needed” can function as opposites of “important” in different senses. The question does not establish whether it means insignificant or unnecessary, so no unique option can be defended.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 69,
@@ -934,8 +970,10 @@
         "overestimate",
         "appreciate"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Overestimate” is the direct opposite of “underestimate”: it means to assess something as greater than it is.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 70,
@@ -946,8 +984,10 @@
         "bad",
         "dying"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Thriving” is the opposite of “decayed,” describing vigorous growth or healthy development.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 71,
@@ -958,8 +998,10 @@
         "a place to populate",
         "an influence"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "In the passage's social context, a “breeding place” is a formative environment in which attitudes or conditions develop; “a formative space” is the closest option.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 72,
@@ -970,8 +1012,10 @@
         "coerce",
         "spoil"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "To “pander” is to gratify or give in to another person's demands or desires.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 73,
@@ -982,8 +1026,10 @@
         "effect",
         "reason"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "A symptom is a sign or indication of a condition or problem.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 74,
@@ -994,8 +1040,10 @@
         "the neighbourhood",
         "the greater community"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Society at large” means the wider or greater community, not merely the family or neighbourhood.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 75,
@@ -1006,8 +1054,10 @@
         "stylish life",
         "lifetime"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Lifestyle” means a person's characteristic way of life.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 76,
