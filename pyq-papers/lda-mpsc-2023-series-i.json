@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Q1–150 first-pass transcribed. Q1–24 reviewed in printed order; independently solved items have explanations and ambiguous/defective items are explicitly unscored. Remaining questions await answer review and flagged source verification.",
+  "transcriptionNote": "Q1–150 first-pass transcribed. Q1–24 and Q26–50 reviewed in printed order; independently solved items include explanations and ambiguous/defective items are explicitly unscored. Remaining questions await answer review and flagged source verification.",
   "questions": [
     {
       "number": 1,
@@ -369,7 +369,9 @@
         "with"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "Both “by her pleas” (the means by which she tried to convince the jury) and “with her pleas” (using her pleas) are possible. The sentence does not provide a unique grammatical choice.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 27,
@@ -380,8 +382,10 @@
         "above",
         "in"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The fixed expression is “walk on the grass”; “on” indicates contact with its surface.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 28,
@@ -392,8 +396,10 @@
         "fly",
         "flew"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“How time flies!” is the established exclamation expressing how quickly time passes.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 29,
@@ -404,8 +410,10 @@
         "hefty",
         "beautiful"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Hefty pay” is a common collocation meaning a large or generous salary.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 30,
@@ -416,8 +424,10 @@
         "am calling",
         "was calling"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Last night” places the completed call in the past, so the simple past “called” is required.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 31,
@@ -428,8 +438,10 @@
         "(i) and (ii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Sentences (i) and (ii) are coherent. Sentence (iii) incorrectly describes the bulldozer itself as irritated; the intended meaning is that people were irritated by its noise.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 32,
@@ -440,8 +452,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "All three statements are grammatically sound and form a coherent sequence about a lavish dinner party.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 33,
@@ -452,8 +466,10 @@
         "(ii) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (iii) are correct. In (ii), the natural construction is “invited to speak at the meeting,” not “invited to speech on the meeting.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 34,
@@ -464,8 +480,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (ii) and (iii) are correct. In (i), “smooth” should be the adverb “smoothly” to modify “glided.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 35,
@@ -476,8 +494,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (iii) are correct. After the modal “could,” the base verb “swim” is required, not “swam.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 36,
@@ -488,8 +508,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "All three statements are grammatical: the negative question, the report of integrity, and the combination of strictness with approachability are all acceptable.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 37,
@@ -500,8 +522,10 @@
         "(i) and (ii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (ii) and (iii) are correct. Statement (i) needs an article: “do me a favour.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 38,
@@ -512,8 +536,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (iii) are correct. “Interesting listeners” in (ii) changes the intended meaning; listeners are captivated by an interesting story.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 39,
@@ -524,8 +550,10 @@
         "(ii) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (ii) are correctly formed questions. Statement (iii) has an unnatural question-word order; the usual form is “How many books do you wish to buy?”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 40,
@@ -536,8 +564,10 @@
         "(i) and (ii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "All three are grammatical. “Class monitor” is a role, and both the simple-past and past-perfect constructions can describe a five-year period in suitable contexts.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 41,
@@ -548,8 +578,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "All three expressions are idiomatic ways of describing seeing a tiger nearby or at short distance.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 42,
@@ -560,8 +592,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (iii) refer correctly to a former or past-famous actress. “Yesterday” in (ii) cannot modify “is” in that construction.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 43,
@@ -572,8 +606,10 @@
         "(ii) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (ii) are natural. Statement (iii), “went happy to bed,” uses an unnatural placement of the predicative adjective; “went to bed happy” is the idiomatic order.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 44,
@@ -584,8 +620,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Too strong” and “too powerful” describe a current that cannot be crossed. “Too wide” describes width rather than the force that makes a current unsafe to cross.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 45,
@@ -596,8 +634,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (ii) and (iii) are correct. “Heat” is a noun, so “too heat” is ungrammatical; “hot” is the required adjective.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 46,
@@ -609,7 +649,9 @@
         "(i), (ii) and (iii)"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statement (ii) is awkward but can be understood as asking whether someone has anything with which to occupy their time. Since it can be read as grammatical, the intended distinction among the combinations is not secure.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 47,
@@ -620,8 +662,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (iii) correctly use “stop wasting.” In (ii), “stop” must be followed by the gerund “wasting,” not the bare verb “waste.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 48,
@@ -632,8 +676,10 @@
         "(ii) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (iii) are correct. “Confident” is an adjective, but the verb “exudes” needs the noun “confidence” in statement (ii).",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 49,
@@ -644,8 +690,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "All three questions are grammatical: “pairs of shoes,” “pair of shoes,” and “these pairs” are all valid constructions.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 50,
@@ -656,8 +704,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (ii) both express continuous opening hours. Statement (iii) is not the natural way to express a regular schedule; “is opening” describes an event in progress or a temporary arrangement.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 51,
