@@ -1812,9 +1812,9 @@
         "36",
         "43"
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "transcriptionStatus": "transcribed",
-      "explanation": "The terms decrease by consecutive even numbers: 18, 16, 14, 12 and 10. Therefore the missing term is 73 − 16 = 57.",
+      "explanation": "The greatest common divisor of 78, 104, 117 and 169 is 13 cm. Cutting the rods into 13 cm lengths gives 6 + 8 + 9 + 13 = 36 pieces.",
       "answerStatus": "independently_solved"
     },
     {
@@ -1826,10 +1826,10 @@
         "59",
         "45"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review",
-      "answerStatus": "unresolved",
-      "explanation": "The example E = 5 and HOTEL = 12 suggests the value may be the alphabet position of the final letter (L = 12), which would give B = 2 for LAMB. No option is 2. The printed coding rule is therefore inconsistent with the options, so the item is retained unscored."
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "independently_solved",
+      "explanation": "The sequence decreases by consecutive even numbers: 18, 16, 14, 12 and 10. The missing term is 73 − 16 = 57."
     },
     {
       "number": 131,
@@ -1840,10 +1840,10 @@
         "10",
         "26"
       ],
-      "answerIndex": 0,
+      "answerIndex": null,
       "transcriptionStatus": "transcribed",
-      "explanation": "The wife of Nisha's husband is Nisha. The daughter of Nisha is her daughter; that daughter's brother is Nisha's son.",
-      "answerStatus": "independently_solved"
+      "explanation": "E = 5 and HOTEL = 12 indicate the value is the alphabet position of the final letter (L = 12). On that rule, LAMB gives B = 2, which is absent from the options. The item is internally inconsistent and is retained unscored.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 132,
@@ -1854,10 +1854,10 @@
         "Husband",
         "Maternal uncle"
       ],
-      "answerIndex": null,
+      "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "answerStatus": "unresolved",
-      "explanation": "Using the stated journey fractions, let the total distance be D. Travel time is D/100 + D/120 + D/40 = 13D/300 hours, so average speed is 300/13 ≈ 23.08 km/h. None of the printed options is exact; 24 km/h is only a rounded approximation not specified by the question, so it remains unscored."
+      "answerStatus": "independently_solved",
+      "explanation": "The wife of Nisha's husband is Nisha. The daughter of Nisha is her daughter; the brother of that daughter is Nisha's son."
     },
     {
       "number": 133,
@@ -1868,10 +1868,10 @@
         "24 km/h",
         "18 km/h"
       ],
-      "answerIndex": 1,
+      "answerIndex": null,
       "transcriptionStatus": "transcribed",
-      "explanation": "The code 253 shares the words 'books' and 'old' with 378 and 546 respectively; the remaining digit 2 in 253 represents 'are'.",
-      "answerStatus": "independently_solved"
+      "explanation": "For total distance D, the journey time is D/100 + D/120 + D/40 = 13D/300 hours. Average speed is therefore 300/13 ≈ 23.08 km/h. No printed option gives this result exactly; 24 km/h is only a rounded approximation not specified in the question.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 134,
