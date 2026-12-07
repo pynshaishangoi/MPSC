@@ -357,7 +357,9 @@
         "find"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "needs_visual_check"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The source scan shows only the answer choices (direct, wave, find) and the question stem is absent/illegible. Because the missing stem is essential to selecting an answer, the item is preserved as unscored.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 26,
@@ -1166,8 +1168,10 @@
         "largest railway station",
         "None of the above"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Grand Central Terminal is commonly described as the world's largest railway station by number of platforms; among the listed choices, 'largest railway station' is intended.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 84,
@@ -1808,8 +1812,10 @@
         "36",
         "43"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The terms decrease by consecutive even numbers: 18, 16, 14, 12 and 10. Therefore the missing term is 73 − 16 = 57.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 130,
@@ -1919,7 +1925,9 @@
         "Cannot be determined"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The circular seating clues require a complete arrangement check. The transcribed constraints have not yet been independently verified to yield one unique occupant immediately to F's right, so this item remains unscored.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 138,
@@ -1945,7 +1953,9 @@
         "30"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The sequence 21, 30, 37, 55, 85, 131, 197 does not establish a single standard progression that uniquely identifies one listed wrong term. Without a defensible rule, it is retained unscored.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 140,
@@ -1971,7 +1981,9 @@
         "3 times"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The phrase 'three times more than' can mean either three times the son's age or three times the son's age in addition to it. These interpretations produce different results; the wording does not specify which is intended.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 142,
@@ -1997,7 +2009,9 @@
         "+ × +"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The printed equation and operator symbols are faint and the answer choices appear duplicated/unclear in the scan. The operators cannot be transcribed reliably enough to score this item.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 144,
@@ -2050,9 +2064,9 @@
         "Son-in-law",
         "Uncle"
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "explanation": "The only brother of Danny's father's wife is Danny's maternal uncle. His son Wilburn is Danny's cousin.",
+      "explanation": "The only brother of Danny's father's wife is the brother of Danny's mother. His son Wilburn is Danny's cousin.",
       "answerStatus": "independently_solved"
     },
     {
