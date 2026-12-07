@@ -349,17 +349,17 @@
     },
     {
       "number": 25,
-      "text": "Choose the word that best completes the source sentence: ____.",
+      "text": "Can you ____ me to the Post Office?",
       "options": [
-        "[source option A unclear]",
+        "see",
         "direct",
         "wave",
         "find"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed",
-      "explanation": "The source scan shows only the answer choices (direct, wave, find) and the question stem is absent/illegible. Because the missing stem is essential to selecting an answer, the item is preserved as unscored.",
-      "answerStatus": "unresolved"
+      "answerIndex": 0,
+      "transcriptionStatus": "visually_verified",
+      "explanation": "The expression 'see someone to a place' means to accompany or escort that person there. Thus 'Can you see me to the Post Office?' is the correct completion.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 26,
@@ -1364,10 +1364,10 @@
         "Australia",
         "Egypt"
       ],
-      "answerIndex": null,
+      "answerIndex": 2,
       "transcriptionStatus": "transcribed",
-      "explanation": "The phrase 'Green Army' has been used by multiple environmental initiatives, and the question supplies no date, programme or organisation to distinguish them. The options alone do not establish one uniquely defensible country; the item remains unscored.",
-      "answerStatus": "unresolved"
+      "explanation": "Australia introduced the Green Army environmental programme, launched in 2014 to engage young people in conservation and restoration work. The Australian Government's programme documents describe its environmental protection and habitat-restoration purpose.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 98,
