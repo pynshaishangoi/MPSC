@@ -853,7 +853,7 @@
     },
     {
       "number": 61,
-      "text": "Punctilious (word appears OCR-corrupted in the source)",
+      "text": "Punctilious",
       "options": [
         "careless",
         "apathetic",
@@ -861,13 +861,13 @@
         "meticulous"
       ],
       "answerIndex": 3,
-      "transcriptionStatus": "needs_visual_check",
+      "transcriptionStatus": "visually_verified",
       "explanation": "“Punctilious” means very attentive to detail or exact observance; “meticulous” is the closest synonym.",
       "answerStatus": "independently_solved"
     },
     {
       "number": 62,
-      "text": "Mendacious (word appears OCR-corrupted in the source)",
+      "text": "Mendacious",
       "options": [
         "broken",
         "truthful",
@@ -875,7 +875,7 @@
         "veracity"
       ],
       "answerIndex": 2,
-      "transcriptionStatus": "needs_visual_check",
+      "transcriptionStatus": "visually_verified",
       "explanation": "“Mendacious” means lying or untruthful; “deceitful” is the matching option.",
       "answerStatus": "independently_solved"
     },
@@ -1827,7 +1827,7 @@
         "45"
       ],
       "answerIndex": 1,
-      "transcriptionStatus": "transcribed",
+      "transcriptionStatus": "visually_verified",
       "answerStatus": "independently_solved",
       "explanation": "The sequence decreases by consecutive even numbers: 18, 16, 14, 12 and 10. The missing term is 73 − 16 = 57."
     },
