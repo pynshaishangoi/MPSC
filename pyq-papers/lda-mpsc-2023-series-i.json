@@ -1882,9 +1882,9 @@
         "4",
         "5"
       ],
-      "answerIndex": 3,
+      "answerIndex": 1,
       "transcriptionStatus": "transcribed",
-      "explanation": "The order is C–A–B–D–E: C is left of A, A left of B, B left of D, and D left of E. The extremes are C and E.",
+      "explanation": "In 253 and 546, the common digit 5 represents 'old'. In 253 and 378, the common digit 3 represents 'books'. The remaining digit 2 in 253 therefore represents 'are'.",
       "answerStatus": "independently_solved"
     },
     {
@@ -1896,9 +1896,9 @@
         "B and D",
         "C and E"
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "transcriptionStatus": "transcribed",
-      "explanation": "A ends 4 km east and 3 km north of the start; B ends 5 km west and 3 km north. Their northings match, and their east–west separation is 9 km.",
+      "explanation": "The order from left to right is C–A–B–D–E. C is left of A, A is left of B, B is left of D, and D is left of E; the extremes are C and E.",
       "answerStatus": "independently_solved"
     },
     {
@@ -1910,10 +1910,10 @@
         "8 km",
         "5 km"
       ],
-      "answerIndex": null,
+      "answerIndex": 1,
       "transcriptionStatus": "transcribed",
-      "answerStatus": "unresolved",
-      "explanation": "The circular-seating clues do not yield a uniquely verifiable arrangement from the transcription alone. This logic item remains unscored pending a complete constraint check."
+      "answerStatus": "independently_solved",
+      "explanation": "A ends 4 km east and 3 km north of the start; B ends 5 km west and 3 km north. Their northings are equal, so the separation is 4+5=9 km."
     },
     {
       "number": 137,
@@ -1924,10 +1924,10 @@
         "G",
         "Cannot be determined"
       ],
-      "answerIndex": null,
+      "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "explanation": "The circular seating clues require a complete arrangement check. The transcribed constraints have not yet been independently verified to yield one unique occupant immediately to F's right, so this item remains unscored.",
-      "answerStatus": "unresolved"
+      "explanation": "Taking clockwise positions around the circle, the clues fix H four places to B's left, F two places to H's right, A three places to C's left, and G two places to A's left. The remaining D/E relation completes the arrangement; in every valid rotation, A is immediately to F's right.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 138,
