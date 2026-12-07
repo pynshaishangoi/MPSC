@@ -1654,8 +1654,10 @@
         "becomes zero",
         "remains constant"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Water expands when it freezes because ice forms an open crystal structure; therefore its density decreases.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 119,
@@ -1666,8 +1668,10 @@
         "Uniform Remote Locator",
         "Uniform Resource Locator"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "URL stands for Uniform Resource Locator, the address used to locate a resource on the internet.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 120,
@@ -1678,8 +1682,10 @@
         "Palk Strait",
         "Hormuz Strait"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "India and Sri Lanka are separated by the Palk Strait.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 121,
@@ -1690,8 +1696,10 @@
         "Contribution of the Corporate Sector is the largest",
         "Contribution of the Agricultural Sector is the largest"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "In India's national income accounts, the household sector has generally contributed the largest share of gross domestic savings.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 122,
@@ -1702,8 +1710,10 @@
         "Lagori",
         "Vallamkali"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Jallikattu is a traditional Tamil sport involving the handling of bulls.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 123,
@@ -1714,8 +1724,10 @@
         "Nagaland",
         "Tripura"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Avani Lekhara competes in shooting; she won two medals in rifle shooting at the Tokyo Paralympics.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 124,
@@ -1726,8 +1738,10 @@
         "Table tennis",
         "Archery"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The correct order is Rakesh Sharma (1984), Kalpana Chawla (1997), Sunita Williams (2006) and Sirisha Bandla (2021).",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 125,
@@ -1738,8 +1752,10 @@
         "Rakesh Sharma, Sunita Williams, Kalpana Chawla, Sirisha Bandla",
         "Kalpana Chawla, Sirisha Bandla, Rakesh Sharma, Sunita Williams"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Mary is 15th from the right, so she is 31st from the left (45 − 15 + 1). The students strictly between positions 10 and 31 number 31 − 10 − 1 = 20.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 126,
@@ -1750,8 +1766,10 @@
         "20",
         "21"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "At 10:20, the minute hand is at 120° and the hour hand at 310°; their smaller separation is 170°.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 127,
@@ -1762,8 +1780,10 @@
         "120°",
         "145°"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "30 September 1997 was Tuesday. The weekday returns to Tuesday on 30 September 2003 after accounting for the intervening leap year.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 128,
@@ -1774,8 +1794,10 @@
         "Tuesday, 2001",
         "Tuesday, 2002"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The greatest common divisor of 78, 104, 117 and 169 is 13 cm. The numbers of pieces are 6, 8, 9 and 13, giving 36 pieces.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 129,
@@ -1799,7 +1821,9 @@
         "45"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "transcriptionStatus": "needs_visual_or_logic_review",
+      "answerStatus": "unresolved",
+      "explanation": "The example E = 5 and HOTEL = 12 suggests the value may be the alphabet position of the final letter (L = 12), which would give B = 2 for LAMB. No option is 2. The printed coding rule is therefore inconsistent with the options, so the item is retained unscored."
     },
     {
       "number": 131,
@@ -1810,8 +1834,10 @@
         "10",
         "26"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The wife of Nisha's husband is Nisha. The daughter of Nisha is her daughter; that daughter's brother is Nisha's son.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 132,
@@ -1823,7 +1849,9 @@
         "Maternal uncle"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "unresolved",
+      "explanation": "Using the stated journey fractions, let the total distance be D. Travel time is D/100 + D/120 + D/40 = 13D/300 hours, so average speed is 300/13 ≈ 23.08 km/h. None of the printed options is exact; 24 km/h is only a rounded approximation not specified by the question, so it remains unscored."
     },
     {
       "number": 133,
@@ -1834,8 +1862,10 @@
         "24 km/h",
         "18 km/h"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The code 253 shares the words 'books' and 'old' with 378 and 546 respectively; the remaining digit 2 in 253 represents 'are'.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 134,
@@ -1846,8 +1876,10 @@
         "4",
         "5"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The order is C–A–B–D–E: C is left of A, A left of B, B left of D, and D left of E. The extremes are C and E.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 135,
@@ -1858,8 +1890,10 @@
         "B and D",
         "C and E"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "A ends 4 km east and 3 km north of the start; B ends 5 km west and 3 km north. Their northings match, and their east–west separation is 9 km.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 136,
@@ -1871,7 +1905,9 @@
         "5 km"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "unresolved",
+      "explanation": "The circular-seating clues do not yield a uniquely verifiable arrangement from the transcription alone. This logic item remains unscored pending a complete constraint check."
     },
     {
       "number": 137,
@@ -1894,8 +1930,10 @@
         "192",
         "136"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The intended successive increments halve: +64, +32, +16, +8, +4, +2. After 192 the next term should be 196, not 194; hence 194 is the wrong number.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 139,
@@ -1918,8 +1956,10 @@
         "12 years, 44 years",
         "21 years, 42 years"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Let the daughter's age be x and the mother's age be y. x+y=56 and y+4=3(x+4), giving x=12 and y=44.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 141,
@@ -1942,8 +1982,10 @@
         "110",
         "125"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Let x be the number of ₹20 notes and y the number of ₹50 notes. x+y=324 and 20x+50y=12,450; solving gives x=125.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 143,
@@ -1966,8 +2008,10 @@
         "40 m, East",
         "60 m, North"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Johnny's southward and northward 25 m movements cancel. He finishes 20+15=35 m east of the starting point.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 145,
@@ -1978,8 +2022,10 @@
         "Only conclusion II follows",
         "Either conclusion I or II follows"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Neither conclusion follows. The premises do not connect the class of desks to shoes, nor do they require any overlap between razors and shoes.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 146,
@@ -1990,8 +2036,10 @@
         "Neither conclusion I nor II follows",
         "Both conclusion I and II follow"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The premises say all shoes are pens, some pens are razors, and some razors are desks. They do not force either a desk or a razor to be a shoe, so neither conclusion follows.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 147,
@@ -2002,8 +2050,10 @@
         "Son-in-law",
         "Uncle"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The only brother of Danny's father's wife is Danny's maternal uncle. His son Wilburn is Danny's cousin.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 148,
@@ -2014,8 +2064,10 @@
         "MLm",
         "mLL"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The pattern reverses the order and changes the initial lower-case letters to capitals: Bbc becomes cBB, so Llm becomes mLL.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 149,
@@ -2026,8 +2078,10 @@
         "Saturday",
         "Monday"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "If 1 January is Friday in a leap year, 1 March falls 60 days later. Sixty days is four days after Friday, giving Tuesday.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 150,
@@ -2038,8 +2092,10 @@
         "5¹⁰⁰",
         "4²⁰⁰"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_check"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Compare logarithms: 250 ln 2 ≈173.3, 150 ln 3≈164.8, 100 ln 5≈160.9 and 200 ln 4≈277.3. Thus 5^100 is the smallest.",
+      "answerStatus": "independently_solved"
     }
   ]
 }
