@@ -2001,7 +2001,7 @@
     },
     {
       "number": 143,
-      "text": "Select the correct combination of mathematical signs to replace the '*' signs and balance the following equation (symbols as printed in source).",
+      "text": "Select the correct combination of mathematical signs to replace the '*' signs and balance the following equation: 8 * 8 * 1 * 7 = 8.",
       "options": [
         "× + +",
         "+ + ×",
@@ -2009,8 +2009,8 @@
         "+ × +"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed",
-      "explanation": "The printed equation and operator symbols are faint and the answer choices appear duplicated/unclear in the scan. The operators cannot be transcribed reliably enough to score this item.",
+      "transcriptionStatus": "needs_visual_check",
+      "explanation": "The equation is legible as 8 * 8 * 1 * 7 = 8, but the four operator-combination choices are too faint in the source scan to transcribe confidently (the OCR also duplicates two choices). The exact answer options must be visually resolved before scoring; this item remains unscored.",
       "answerStatus": "unresolved"
     },
     {
