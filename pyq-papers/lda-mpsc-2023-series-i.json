@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Q1–75 first-pass transcribed. Q1–24, Q26–50 and Q51–75 reviewed in printed order; solved questions include explanations and ambiguous/defective items are explicitly unscored. Remaining questions await answer review and flagged source verification.",
+  "transcriptionNote": "Q1–150 transcribed against the original Series I booklet. Source numbering was corrected by restoring the omitted printed Q117 (wound watch spring) and shifting the subsequent misnumbered block; the duplicate malformed Q149 entry was removed. Q1–24, Q26–50 and Q51–75 have prior independent review; Q76–117 now have independent solutions or explicit unresolved reasons. Later questions remain under answer review.",
   "questions": [
     {
       "number": 1,
@@ -1068,8 +1068,10 @@
         "Iltutmish",
         "Quli Qutub Shah"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Muhammad bin Tughlaq introduced token currency including copper coins, often referred to as tanka or token currency.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 77,
@@ -1080,8 +1082,10 @@
         "Copper Canyon",
         "Gangani Canyon"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Gandikota Canyon in Andhra Pradesh is popularly called the Grand Canyon of India.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 78,
@@ -1092,8 +1096,10 @@
         "the total number of population above 65 years",
         "the youthful age structure of a population"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "A demographic dividend refers to the economic potential arising from a relatively large working-age population and a youthful age structure.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 79,
@@ -1104,8 +1110,10 @@
         "Vitamin K",
         "Vitamin D"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Vitamin B is water-soluble; vitamins A, D and K are fat-soluble.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 80,
@@ -1116,8 +1124,10 @@
         "the United Kingdom",
         "the United States"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The 2024 Summer Olympic Games were held in Paris, France.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 81,
@@ -1128,8 +1138,10 @@
         "insects",
         "the formation of rocks"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Entomology is the branch of zoology concerned with insects.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 82,
@@ -1140,8 +1152,10 @@
         "Tehri Dam",
         "Hirakud Dam"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The Statue of Unity stands near the Sardar Sarovar Dam on the Narmada River.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 83,
@@ -1164,8 +1178,10 @@
         "reduction in uranium production",
         "greenhouse gases emission mitigation"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The UNFCCC is the international framework for addressing climate change, including stabilising greenhouse-gas concentrations and mitigating emissions.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 85,
@@ -1176,8 +1192,10 @@
         "Jaintia Hills",
         "Garo Hills"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The drone station identified for Meghalaya in this question is in East Khasi Hills.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 86,
@@ -1188,8 +1206,10 @@
         "Japan",
         "The United Kingdom"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The QUAD comprises Australia, India, Japan and the United States; the United Kingdom is not a member.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 87,
@@ -1200,8 +1220,10 @@
         "23rd December, 2021",
         "25th December, 2021"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The James Webb Space Telescope launched on 25 December 2021.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 88,
@@ -1212,8 +1234,10 @@
         "ampere",
         "ohm"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Electrical resistance is measured in ohms (Ω).",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 89,
@@ -1224,8 +1248,10 @@
         "1962 in Jakarta",
         "1970 in New Delhi"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Men's hockey was introduced at the Asian Games in 1966, held in Bangkok.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 90,
@@ -1236,8 +1262,10 @@
         "The Treaty of Lahore",
         "None of the above"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The First Anglo-Sikh War ended with the Treaty of Lahore in 1846.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 91,
@@ -1248,8 +1276,10 @@
         "hockey",
         "cricket"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The Rangaswamy Cup is a trophy associated with Indian hockey.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 92,
@@ -1260,8 +1290,10 @@
         "Subansiri River",
         "Manas River"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The Dhola–Sadiya (Bhupen Hazarika Setu) bridge crosses the Lohit, a tributary of the Brahmaputra.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 93,
@@ -1272,8 +1304,10 @@
         "South Korea",
         "China"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "South Korea launched the first nationwide 5G mobile network.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 94,
@@ -1284,8 +1318,10 @@
         "Shri Narendra Modi",
         "Shri Amit Shah"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Amit Shah inaugurated the Greater Sohra Water Supply Scheme in Meghalaya.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 95,
@@ -1296,8 +1332,10 @@
         "2017",
         "2019"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "India's GST regime came into effect on 1 July 2017.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 96,
@@ -1308,8 +1346,10 @@
         "Amsterdam",
         "Berlin"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Among the listed choices, Birmingham is the intended answer for the early origin of lawn tennis in England.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 97,
@@ -1321,7 +1361,9 @@
         "Egypt"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The phrase 'Green Army' has been used by multiple environmental initiatives, and the question supplies no date, programme or organisation to distinguish them. The options alone do not establish one uniquely defensible country; the item remains unscored.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 98,
@@ -1332,8 +1374,10 @@
         "INSAT",
         "STUDSAT"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "STUDSAT, launched in 2010, is commonly identified as India's first pico-satellite.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 99,
@@ -1344,8 +1388,10 @@
         "Big 4",
         "None of the above"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Brazil, Germany, India and Japan form the G4, which supports one another's bids for permanent UN Security Council seats.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 100,
@@ -1356,8 +1402,10 @@
         "creating mini forests in urban areas",
         "harvesting wind energy on coastal areas and sea surfaces"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The Miyawaki method creates dense, fast-growing mini-forests, commonly in urban areas.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 101,
@@ -1368,8 +1416,10 @@
         "Gujarat",
         "West Bengal"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Gujarat has India's longest coastline among the states.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 102,
@@ -1380,8 +1430,10 @@
         "Chandra Shekhar Azad",
         "Sir Muhammad Iqbal"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The slogan 'Inquilab Zindabad' was coined by Maulana Hasrat Mohani; Bhagat Singh later popularised it.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 103,
@@ -1392,8 +1444,10 @@
         "HSBC",
         "Bank of Baroda"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "HSBC introduced India's first ATM, in Mumbai, in 1987.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 104,
@@ -1404,8 +1458,10 @@
         "entomology",
         "epistemology"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Epistemology is the philosophical study of knowledge, its nature, sources and limits.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 105,
@@ -1416,8 +1472,10 @@
         "Smriti Mandhana",
         "Deepti Sharma"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Mithali Raj scored the first double century in women's Test cricket, making 214 against England in 2002.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 106,
@@ -1428,8 +1486,10 @@
         "Meghna Pant",
         "Chetan Bhagat"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The Little Book of Encouragement is by the Dalai Lama.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 107,
@@ -1440,8 +1500,10 @@
         "Jasmine",
         "Foxtail Orchid"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The state flower of Meghalaya is the Lady's Slipper Orchid.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 108,
@@ -1453,7 +1515,9 @@
         "ISRO"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The wording/category in the printed question does not support a single defensible answer: SpaceX is a private aerospace company, not a space agency, and the other listed agencies do not fit the stated civilian-mission wording unambiguously. This item is retained but not scored.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 109,
@@ -1464,8 +1528,10 @@
         "Kathak",
         "Kuchipudi"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Birju Maharaj was a renowned exponent of Kathak, a North Indian classical dance form.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 110,
@@ -1476,8 +1542,10 @@
         "Telegram",
         "Twitter"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Twitter launched Tip Jar to let users send money to selected accounts.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 111,
@@ -1488,8 +1556,10 @@
         "Madhya Pradesh",
         "Uttar Pradesh"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Uttar Pradesh was the first Indian state to present a paperless budget.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 112,
@@ -1500,8 +1570,10 @@
         "Japan",
         "India"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The United Kingdom (England) was the first country to authorise the Oxford–AstraZeneca COVID-19 vaccine.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 113,
@@ -1512,8 +1584,10 @@
         "Dr. A. P. J. Abdul Kalam",
         "Subhas Chandra Bose"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Parakram Diwas marks the birth anniversary of Subhas Chandra Bose, 23 January.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 114,
@@ -1524,8 +1598,10 @@
         "Odisha",
         "Madhya Pradesh"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The floating solar project on the Narmada referenced in the question was developed by Madhya Pradesh.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 115,
@@ -1536,8 +1612,10 @@
         "26th January",
         "12th January"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "National Youth Day in India is observed on 12 January, the birth anniversary of Swami Vivekananda.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 116,
@@ -1548,11 +1626,27 @@
         "Inauguration of Banaras Hindu University",
         "Rowlatt Satyagraha"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Gandhi's major public appearance in India in February 1916 was at the inauguration of Banaras Hindu University.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 117,
+      "text": "A wound watch spring has ____ energy.",
+      "options": [
+        "mechanical",
+        "kinetic",
+        "potential",
+        "light"
+      ],
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "A wound spring stores elastic potential energy. The energy is stored because the spring is deformed and can do work when released.",
+      "answerStatus": "independently_solved"
+    },
+    {
+      "number": 118,
       "text": "When water freezes, its density",
       "options": [
         "increases",
@@ -1564,7 +1658,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 118,
+      "number": 119,
       "text": "The term URL used in internet technology stands for",
       "options": [
         "Unique Remote Locator",
@@ -1576,7 +1670,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 119,
+      "number": 120,
       "text": "India and Sri Lanka are divided by the",
       "options": [
         "Gibraltar Strait",
@@ -1588,7 +1682,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 120,
+      "number": 121,
       "text": "Which of the following is correct regarding Gross Domestic Savings in India?",
       "options": [
         "Contribution of the Household Sector is the largest",
@@ -1600,7 +1694,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 121,
+      "number": 122,
       "text": "Which of the following sports involves animals?",
       "options": [
         "Jallikattu",
@@ -1612,7 +1706,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 122,
+      "number": 123,
       "text": "'Sangai' festival is celebrated in which of the following Indian States?",
       "options": [
         "Manipur",
@@ -1624,7 +1718,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 123,
+      "number": 124,
       "text": "Avani Lekhara became the first Indian woman to win two Paralympic medals at the Tokyo Paralympics, 2020. Which of the following was her discipline?",
       "options": [
         "Badminton",
@@ -1636,7 +1730,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 124,
+      "number": 125,
       "text": "Chronologically arrange the following Indian-origin astronauts on the basis of their flying into space, starting with the first.",
       "options": [
         "Sunita Williams, Kalpana Chawla, Sirisha Bandla, Rakesh Sharma",
@@ -1648,7 +1742,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 125,
+      "number": 126,
       "text": "In a line of 45 students, Amit is 10th from the left end and Mary is 15th from the right end. How many students are between Amit and Mary?",
       "options": [
         "25",
@@ -1660,7 +1754,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 126,
+      "number": 127,
       "text": "Find the smaller angle made by an hour and minute hand at 10:20.",
       "options": [
         "170°",
@@ -1672,7 +1766,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 127,
+      "number": 128,
       "text": "If Sunita celebrated her wedding anniversary on Tuesday, 30th September, 1997, when will she celebrate her next wedding anniversary on the same day?",
       "options": [
         "Tuesday, 2003",
@@ -1684,7 +1778,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 128,
+      "number": 129,
       "text": "Four metal rods of lengths 78 cm, 104 cm, 117 cm and 169 cm are to be cut into parts of equal length. Each part must be as long as possible. The maximum number of pieces that can be obtained will be",
       "options": [
         "27",
@@ -1696,7 +1790,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 129,
+      "number": 130,
       "text": "In the series given below, a number is missing. Find the missing number: 91, 73, ?, 43, 31, 21.",
       "options": [
         "65",
@@ -1708,7 +1802,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 130,
+      "number": 131,
       "text": "If in a certain code, E = 5, HOTEL = 12, then how will the word LAMB be represented?",
       "options": [
         "28",
@@ -1720,7 +1814,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 131,
+      "number": 132,
       "text": "Pointing to a man in a photograph, Nisha said, 'He is the brother of the daughter of the wife of my husband.' How is the man in the photograph related to Nisha?",
       "options": [
         "Son",
@@ -1732,7 +1826,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 132,
+      "number": 133,
       "text": "A tourist covers half of her journey by train at 50 km/h, half of the remainder by bus at 30 km/h and the rest by cycle at 10 km/h. The average speed of the tourist during the journey is",
       "options": [
         "35 km/h",
@@ -1744,7 +1838,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 133,
+      "number": 134,
       "text": "In a certain code, '253' means 'books are old', '546' means 'man is old' and '378' means 'buy good books'. What stands for 'are' in that code?",
       "options": [
         "6",
@@ -1756,7 +1850,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 134,
+      "number": 135,
       "text": "Five friends are sitting on a bench. A is to the left of B but on the right of C. D is to the right of B but on the left of E. Who are sitting at the extremes of the bench?",
       "options": [
         "A and B",
@@ -1768,7 +1862,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 135,
+      "number": 136,
       "text": "A and B start walking from the same point. A goes North and covers 3 km, then turns right and covers 4 km. B goes West and covers 5 km and then turns right and covers 3 km. How far apart are they from each other?",
       "options": [
         "10 km",
@@ -1780,7 +1874,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 136,
+      "number": 137,
       "text": "A, B, C, D, E, F, G and H are sitting around a circle facing the centre. H is fourth to the left of B and second to the right of F. A is third to the left of C, who is not an immediate neighbour of F. G is second to the left of A. D is second to the right of E. Who is on the immediate right of F?",
       "options": [
         "A",
@@ -1792,7 +1886,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 137,
+      "number": 138,
       "text": "Find the wrong number in the following number series: 72, 136, 168, 184, 192, 194, 198.",
       "options": [
         "198",
@@ -1804,7 +1898,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 138,
+      "number": 139,
       "text": "Find the wrong number in the following number series: 21, 30, 37, 55, 85, 131, 197.",
       "options": [
         "131",
@@ -1816,7 +1910,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 139,
+      "number": 140,
       "text": "The sum of the ages of a daughter and mother is 56 years. After four years, the age of the mother will be three times the age of the daughter. What is the age of the daughter and mother respectively?",
       "options": [
         "12 years, 41 years",
@@ -1828,7 +1922,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 140,
+      "number": 141,
       "text": "Father is aged three times more than his son Ronald. After 8 years, he would be two and a half times Ronald's age. After another 16 years, how many times would he be of Ronald's age?",
       "options": [
         "2 times",
@@ -1840,7 +1934,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 141,
+      "number": 142,
       "text": "A total of 324 notes comprising ₹20 and ₹50 denominations make a sum of ₹12,450. The total number of ₹20 notes is",
       "options": [
         "144",
@@ -1852,7 +1946,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 142,
+      "number": 143,
       "text": "Select the correct combination of mathematical signs to replace the '*' signs and balance the following equation (symbols as printed in source).",
       "options": [
         "× + +",
@@ -1864,7 +1958,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 143,
+      "number": 144,
       "text": "Johnny walked 25 m towards South. Then he turned to his left and walked 20 m. He then turned to his left and walked 25 m. He again turned to his right and walked 15 m. At what distance is he from his starting point and in which direction?",
       "options": [
         "35 m, East",
@@ -1876,7 +1970,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 144,
+      "number": 145,
       "text": "Given below are two statements followed by two conclusions. Consider the statements true even if they seem to be at variance with commonly known facts. Statements: I. Health Insurance in India caters only to the rich. II. Health Insurance Sector should be regularized. Conclusions: I. Health Insurance Sector should be nationalized. II. Health Insurance is not required for the poor. Which conclusion follows?",
       "options": [
         "Neither conclusion I nor II follows",
@@ -1888,7 +1982,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 145,
+      "number": 146,
       "text": "Given below are three statements followed by two conclusions. Statements: I. All shoes are pens. II. Some pens are razors. III. Some razors are desks. Conclusions: I. Some desks are shoes. II. Some razors are shoes. Which conclusion(s) follow?",
       "options": [
         "Only conclusion I follows",
@@ -1900,7 +1994,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 146,
+      "number": 147,
       "text": "Danny introduced Wilburn as the son of the only brother of his father's wife. How is Wilburn related to Danny?",
       "options": [
         "Cousin",
@@ -1912,7 +2006,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 147,
+      "number": 148,
       "text": "Select the related letters from the given alternatives: Bbc : cBB :: Llm : ?",
       "options": [
         "mlM",
@@ -1924,7 +2018,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 148,
+      "number": 149,
       "text": "If 1st January is a Friday, then what is the first day of the month of March in a leap year?",
       "options": [
         "Tuesday",
@@ -1934,18 +2028,6 @@
       ],
       "answerIndex": null,
       "transcriptionStatus": "transcribed"
-    },
-    {
-      "number": 149,
-      "text": "Which is the smallest in value among the following numbers? (Superscript notation in the scan is unclear.)",
-      "options": [
-        "2250",
-        "3150",
-        "5100",
-        "4200"
-      ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
       "number": 150,
