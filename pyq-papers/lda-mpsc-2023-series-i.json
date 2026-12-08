@@ -1728,9 +1728,9 @@
         "Nagaland",
         "Tripura"
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "explanation": "Avani Lekhara competes in shooting; she won two medals in rifle shooting at the Tokyo Paralympics.",
+      "explanation": "The Sangai Festival is celebrated in Manipur. The festival is named after the endangered brow-antlered deer found there.",
       "answerStatus": "independently_solved"
     },
     {
@@ -1744,7 +1744,7 @@
       ],
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
-      "explanation": "The correct order is Rakesh Sharma (1984), Kalpana Chawla (1997), Sunita Williams (2006) and Sirisha Bandla (2021).",
+      "explanation": "Avani Lekhara is a rifle shooter. At the Tokyo 2020 Paralympics she won medals in the 10 m air rifle and 50 m rifle events.",
       "answerStatus": "independently_solved"
     },
     {
@@ -1756,9 +1756,9 @@
         "Rakesh Sharma, Sunita Williams, Kalpana Chawla, Sirisha Bandla",
         "Kalpana Chawla, Sirisha Bandla, Rakesh Sharma, Sunita Williams"
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "transcriptionStatus": "transcribed",
-      "explanation": "Mary is 15th from the right, so she is 31st from the left (45 − 15 + 1). The students strictly between positions 10 and 31 number 31 − 10 − 1 = 20.",
+      "explanation": "Rakesh Sharma flew into space in 1984, Kalpana Chawla in 1997, Sunita Williams in 2006 and Sirisha Bandla in 2021. Option B gives this chronological order.",
       "answerStatus": "independently_solved"
     },
     {
@@ -1770,9 +1770,9 @@
         "20",
         "21"
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "transcriptionStatus": "transcribed",
-      "explanation": "At 10:20, the minute hand is at 120° and the hour hand at 310°; their smaller separation is 170°.",
+      "explanation": "Mary is 15th from the right, so she is 31st from the left (45 − 15 + 1). The students strictly between positions 10 and 31 number 31 − 10 − 1 = 20; option C is correct.",
       "answerStatus": "independently_solved"
     },
     {
@@ -1786,7 +1786,7 @@
       ],
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "explanation": "30 September 1997 was Tuesday. The weekday returns to Tuesday on 30 September 2003 after accounting for the intervening leap year.",
+      "explanation": "At 10:20, the minute hand is at 120° from 12. The hour hand is at 310° (10×30° + 20×0.5°). Their smaller separation is 170°.",
       "answerStatus": "independently_solved"
     },
     {
@@ -1798,9 +1798,9 @@
         "Tuesday, 2001",
         "Tuesday, 2002"
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "explanation": "The greatest common divisor of 78, 104, 117 and 169 is 13 cm. The numbers of pieces are 6, 8, 9 and 13, giving 36 pieces.",
+      "explanation": "30 September 1997 was Tuesday. After six years, 30 September 2003 was also Tuesday; the intervening leap year is accounted for in the weekday shift. Thus option A is correct.",
       "answerStatus": "independently_solved"
     },
     {
@@ -2010,7 +2010,7 @@
       ],
       "answerIndex": null,
       "transcriptionStatus": "needs_visual_check",
-      "explanation": "The equation is legible as 8 * 8 * 1 * 7 = 8, but the four operator-combination choices are too faint in the source scan to transcribe confidently (the OCR also duplicates two choices). The exact answer options must be visually resolved before scoring; this item remains unscored.",
+      "explanation": "The equation is legible, but the scanned option symbols are not reliably distinguishable: the image appears to repeat operator combinations, so a unique choice cannot be established. It is retained unscored rather than assigning a guessed answer.",
       "answerStatus": "unresolved"
     },
     {
@@ -2038,7 +2038,7 @@
       ],
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "explanation": "Neither conclusion follows. The premises do not connect the class of desks to shoes, nor do they require any overlap between razors and shoes.",
+      "explanation": "Neither conclusion follows. The statements say that health insurance in India caters only to the rich and that the sector should be regularised. They do not imply that the sector should be nationalised, nor that poor people do not need health insurance.",
       "answerStatus": "independently_solved"
     },
     {
