@@ -2111,5 +2111,46 @@
       "explanation": "Compare logarithms: 250 ln 2 ≈173.3, 150 ln 3≈164.8, 100 ln 5≈160.9 and 200 ln 4≈277.3. Thus 5^100 is the smallest.",
       "answerStatus": "independently_solved"
     }
-  ]
+  ],
+  "answerKeyStatus": "compared_official_key_with_disputed_items",
+  "answerKeySource": "https://mpsc.meghalaya.gov.in/answerkeys/anskey%20LDA%20Oct%202023.pdf",
+  "answerKeyDate": "2024-12-19",
+  "answerKeyDocumentNumber": "MPSC-ExC/100/AKP/2024/51",
+  "answerKeyComparison": {
+    "method": "Official Series I key checked separately against independent solutions; the copyrighted answer table is not reproduced.",
+    "clearDisagreements": [
+      {
+        "question": 37,
+        "issue": "Official key and independent grammar assessment differ; retained independent answer pending review."
+      },
+      {
+        "question": 40,
+        "issue": "Official key and independent grammar assessment differ; all three printed sentences appear grammatical."
+      },
+      {
+        "question": 41,
+        "issue": "Official key and independent grammar assessment differ; all three printed sentences appear grammatical."
+      },
+      {
+        "question": 49,
+        "issue": "Official key differs; all three printed sentence forms appear grammatical."
+      },
+      {
+        "question": 127,
+        "issue": "Official key conflicts with the clock-angle calculation; at 10:20 the smaller angle is 170 degrees."
+      },
+      {
+        "question": 145,
+        "issue": "Official key conflicts with the syllogism assessment; neither conclusion follows from the two statements."
+      }
+    ],
+    "officialKeyOptionsForUnscoredItems": [
+      131,
+      133,
+      139,
+      141,
+      143
+    ],
+    "note": "Unscored questions remain unscored where the printed wording, data or options do not support a defensible unique answer. The official key is not treated as proof that a defective item is sound."
+  }
 }
