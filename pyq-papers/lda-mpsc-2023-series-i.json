@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Q1–150 transcribed against the original Series I booklet. Source numbering was corrected by restoring the omitted printed Q117 (wound watch spring) and shifting the subsequent misnumbered block; the duplicate malformed Q149 entry was removed. Q1–24, Q26–50 and Q51–75 have prior independent review; Q76–117 now have independent solutions or explicit unresolved reasons. Later questions remain under answer review.",
+  "transcriptionNote": "Q1–150 transcribed against the original Series I booklet. Printed numbering was corrected by restoring the omitted Q117 (wound watch spring) and shifting the subsequent block; the malformed duplicate Q149 entry was removed. Q1–24, Q26–50, Q51–75 and Q76–150 have independent answers or explicit unresolved reasons. Source-image checks corrected Q129 (100 cm, not 104 cm), Q131 (HOTEL = 13), Q143 (defective duplicated options) and confirmed the superscripts in Q150. Fifteen questions remain unscored because the printed wording/data/options do not support a defensible unique answer.",
   "questions": [
     {
       "number": 1,
@@ -1805,17 +1805,17 @@
     },
     {
       "number": 129,
-      "text": "Four metal rods of lengths 78 cm, 104 cm, 117 cm and 169 cm are to be cut into parts of equal length. Each part must be as long as possible. The maximum number of pieces that can be obtained will be",
+      "text": "Four metal rods of lengths 78 cm, 100 cm, 117 cm and 169 cm are to be cut into parts of equal length. Each part must be as long as possible. The maximum number of pieces that can be obtained will be",
       "options": [
         "27",
         "13",
         "36",
         "43"
       ],
-      "answerIndex": 2,
-      "transcriptionStatus": "transcribed",
-      "explanation": "The greatest common divisor of 78, 104, 117 and 169 is 13 cm. Cutting the rods into 13 cm lengths gives 6 + 8 + 9 + 13 = 36 pieces.",
-      "answerStatus": "independently_solved"
+      "answerIndex": null,
+      "transcriptionStatus": "visually_verified",
+      "explanation": "The greatest common divisor of 78, 100, 117 and 169 is 1 cm, so the longest equal piece is 1 cm. The total number of pieces is 78 + 100 + 117 + 169 = 464. None of the printed options (27, 13, 36, 43) matches. The item is defective as printed and is retained unscored.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 130,
@@ -1833,7 +1833,7 @@
     },
     {
       "number": 131,
-      "text": "If in a certain code, E = 5, HOTEL = 12, then how will the word LAMB be represented?",
+      "text": "If in a certain code, E = 5, HOTEL = 13, then how will the word LAMB be represented?",
       "options": [
         "28",
         "7",
@@ -1841,8 +1841,8 @@
         "26"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed",
-      "explanation": "E = 5 and HOTEL = 12 indicate the value is the alphabet position of the final letter (L = 12). On that rule, LAMB gives B = 2, which is absent from the options. The item is internally inconsistent and is retained unscored.",
+      "transcriptionStatus": "visually_verified",
+      "explanation": "The source clearly prints HOTEL = 13. The apparent rule suggested by E = 5 and the final letter of HOTEL (L = 12) would not produce 13, and the corresponding final letter of LAMB is B = 2, which is not among the options. The examples do not establish a consistent coding rule, so the item is retained unscored.",
       "answerStatus": "unresolved"
     },
     {
@@ -2009,8 +2009,8 @@
         "+ × +"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "needs_visual_check",
-      "explanation": "The equation is legible, but the scanned option symbols are not reliably distinguishable: the image appears to repeat operator combinations, so a unique choice cannot be established. It is retained unscored rather than assigning a guessed answer.",
+      "transcriptionStatus": "visually_verified",
+      "explanation": "The source options visibly print × + +; + + ×; + × +; + × +. Under standard operator precedence, these give 72, 23, 23 and 23 respectively, not 8. The last two options are also duplicates. No printed option balances the equation, so the item is defective and retained unscored.",
       "answerStatus": "unresolved"
     },
     {
@@ -2099,7 +2099,7 @@
     },
     {
       "number": 150,
-      "text": "Which is the smallest in value among the following numbers? (The superscript notation is unclear in the source scan.)",
+      "text": "Which is the smallest in value among the following numbers?",
       "options": [
         "2²⁵⁰",
         "3¹⁵⁰",
@@ -2107,8 +2107,8 @@
         "4²⁰⁰"
       ],
       "answerIndex": 2,
-      "transcriptionStatus": "transcribed",
-      "explanation": "Compare logarithms: 250 ln 2 ≈173.3, 150 ln 3≈164.8, 100 ln 5≈160.9 and 200 ln 4≈277.3. Thus 5^100 is the smallest.",
+      "transcriptionStatus": "visually_verified",
+      "explanation": "The printed numbers are 2^250, 3^150, 5^100 and 4^200. Compare their natural logarithms: 250 ln 2 ≈ 173.29, 150 ln 3 ≈ 164.79, 100 ln 5 ≈ 160.94, and 200 ln 4 ≈ 277.26. Since 100 ln 5 is the smallest, 5^100 (option C) has the smallest value.",
       "answerStatus": "independently_solved"
     }
   ],
