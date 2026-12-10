@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "campaign": "MPSC Smart Study Hub — original practice question ramp-up",
-  "updatedDate": "2026-12-08",
+  "updatedDate": "2026-12-10",
   "repository": "pynshaishangoi/MPSC",
   "repositoryVisibility": "public",
   "mainShaAtAudit": "aaa9dd07202a2e04d03770ff121e30244e8e767f",
@@ -2454,65 +2454,68 @@
     "blocker": "Cannot satisfy zero-repeat requirement without complete canonical index.html content and a regenerated active fingerprint set that also includes the 150-question Secretariat LDA paper."
   },
   "latestAuditRun": {
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "status": "preflight_blocked_before_drafting",
     "target": 150,
     "startingActiveQuestions": 1413,
+    "canonicalSourceSha": "fee089cde3d173f9db80300f7b02e128c69c6d06",
+    "canonicalBuildMarker": "2026-12-03-dedup-reviewed-7",
     "draftedCandidates": 0,
     "validatedQuestions": 0,
     "mergedQuestions": 0,
     "activeUniqueAdditions": 0,
     "rejectedCandidates": 0,
-    "targetAchievementRate": 0,
-    "previousCompletedRunDate": "2026-12-03",
-    "previousCompletedRunResult": "7/150 (4.67%)",
-    "qualityGatePassed": false,
-    "dedupGatePassed": false,
-    "sourceGatePassed": false,
-    "repositoryGatePassed": true,
-    "mergeGatePassed": false,
-    "targetGatePassed": false,
-    "gatePassed": false,
-    "activeBankRecords": 1413,
-    "uniqueIds": 1413,
-    "invalidSchemaRecords": 0,
-    "normalizedStemCollisionGroups": 0,
-    "duplicateOptionAnswerPairs": 2,
-    "duplicatePairs": [
-      {
-        "ids": [
-          11,
-          5001
-        ],
-        "topic": "Capital of Meghalaya"
-      },
+    "canonicalParse": {
+      "records": 1413,
+      "uniqueIds": 1413,
+      "invalidSchemaRecords": 0
+    },
+    "exactDuplicateFindings": [
       {
         "ids": [
           184,
           5088
         ],
+        "type": "identical normalized stem, option set, answer and explanation",
         "topic": "Nokrek Biosphere Reserve location"
+      },
+      {
+        "ids": [
+          11,
+          5001
+        ],
+        "type": "option-set, answer and explanation match; stem is a superficial paraphrase",
+        "topic": "Capital of Meghalaya"
       }
     ],
     "archiveFilesPreviouslyRecorded": 23,
     "archiveRecordsPreviouslyRecorded": 821,
+    "archiveParityFreshlyVerified": false,
     "pyqFilesPreviouslyRecorded": 19,
     "pyqRecordsPreviouslyRecorded": 2572,
-    "fullArchiveAndPyqComparisonCompleted": false,
+    "fullPyqReconciliationCompleted": false,
+    "exactArchiveAndPyqCollisionChecksCompleted": false,
     "semanticCollisionChecksCompleted": false,
-    "unresolvedExternalCorpusStatus": "not assessed",
     "historicalDuplicateClusters": {
-      "active": 35,
-      "pyq": 158,
-      "activeToPyq": 68
+      "activeNormalizedStemClusters": 35,
+      "pyqNormalizedStemClusters": 158,
+      "activeToPyqExactStemClusters": 68,
+      "source": "2026-12-03; not recalculated"
     },
-    "auditFile": "audit/dedup-audit-2026-12-08.json",
-    "mainShaAtAudit": "aaa9dd07202a2e04d03770ff121e30244e8e767f",
+    "subjectsAndExamTracksCovered": [],
+    "sourceVerification": "No candidates drafted; no new sources required.",
+    "repositoryTests": "No content changes; no test run.",
+    "prStatus": "Audit update added to existing draft PR #138; not merged.",
+    "deployment": "Unverified",
+    "cumulativeUniqueAdditions": 532,
+    "activeUniqueQuestions": 1413,
+    "remainingTo10000": 8587,
     "nextDailyTarget": 150,
+    "gatePassed": false,
     "blockers": [
-      "Two duplicate pairs were identified within the canonical active bank; safe removal requires archive and source parity review.",
-      "All archive and official/partial PYQ files were not freshly retrieved and compared.",
-      "Full semantic deduplication remains incomplete; no questions were drafted."
+      "Two duplicate pairs remain in canonical active bank and require archive/source reconciliation.",
+      "All 23 archive batches and 19 official/partial PYQ files were not freshly compared.",
+      "Semantic comparison against full historical corpus remains incomplete."
     ]
   }
 }
