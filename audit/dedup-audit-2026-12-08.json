@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "status": "preflight_blocked_before_drafting",
+  "repository": "pynshaishangoi/MPSC",
+  "visibility": "public",
+  "mainSha": "aaa9dd07202a2e04d03770ff121e30244e8e767f",
+  "target": 150,
+  "targetDecision": "Held: prior completed run achieved 7/150 (4.67%); no increase permitted.",
+  "startingActiveQuestions": 1413,
+  "canonicalIndexPath": "index.html",
+  "canonicalBuildMarker": "2026-12-03-dedup-reviewed-7",
+  "canonicalArrayAudit": {
+    "records": 1413,
+    "uniqueIds": 1413,
+    "invalidSchemaRecords": 0,
+    "missingStems": 0,
+    "invalidFourOptionRecords": 0,
+    "invalidAnswerIndices": 0,
+    "normalizedStemCollisionGroups": 0
+  },
+  "internalActiveBankOptionAnswerMatches": [
+    {
+      "ids": [
+        11,
+        5001
+      ],
+      "subject": "Meghalaya GK",
+      "finding": "Same stem meaning, identical four options, same answer and same explanation; duplicate capital-of-Meghalaya recall item."
+    },
+    {
+      "ids": [
+        184,
+        5088
+      ],
+      "subject": "Meghalaya GK",
+      "finding": "Identical stem, options, answer and explanation; duplicate Nokrek Biosphere Reserve location item."
+    }
+  ],
+  "internalActiveBankDuplicatePairs": 2,
+  "activeBankDistribution": {
+    "Polity": 131,
+    "Meghalaya GK": 102,
+    "English": 108,
+    "History": 86,
+    "Science": 88,
+    "Economy": 87,
+    "Geography": 86,
+    "Aptitude": 30,
+    "Environment": 67,
+    "Officer Technical": 17,
+    "English • PYQ": 81,
+    "Environment • PYQ": 2,
+    "Geography • PYQ": 7,
+    "Economy • PYQ": 3,
+    "History • PYQ": 7,
+    "Polity • PYQ": 2,
+    "Science • PYQ": 7,
+    "Aptitude • PYQ": 2,
+    "Arithmetic": 197,
+    "GST / Inspector of Taxes": 100,
+    "General Science": 11,
+    "Reasoning": 60,
+    "Computer": 63,
+    "Static GK": 3,
+    "Current Affairs": 63,
+    "Art & Culture": 1,
+    "International Organisations": 1,
+    "Books & Authors": 1
+  },
+  "archiveAudit": {
+    "filesPreviouslyRecorded": 23,
+    "recordsPreviouslyRecorded": 821,
+    "currentFullRetrieval": false,
+    "canonicalParity": "not freshly verified"
+  },
+  "officialPyqAudit": {
+    "filesPreviouslyRecorded": 19,
+    "recordsPreviouslyRecorded": 2572,
+    "currentFullRetrieval": false,
+    "fullTextReconciliation": "not completed"
+  },
+  "exactAndSemanticScope": {
+    "activeBankInternalExactStem": "completed; no duplicate normalized stems",
+    "activeBankOptionAnswer": "completed; 2 exact duplicate pairs found",
+    "archiveToCanonical": "not completed",
+    "activeToOfficialPyq": "not completed",
+    "semanticNearDuplicate": "not completed"
+  },
+  "draftedCandidates": 0,
+  "validatedQuestions": 0,
+  "mergedQuestions": 0,
+  "activeUniqueAdditions": 0,
+  "rejectedCandidates": 0,
+  "collisionsFound": {
+    "activeBankExactOptionAnswerPairs": 2,
+    "activeBankNormalizedStemGroups": 0,
+    "archiveAndPyqCollisions": "not assessed"
+  },
+  "subjectsAndExamTracksCovered": [],
+  "sourceVerification": "No new question sources were used because no candidates were drafted.",
+  "repositoryTests": "No repository test run for content changes; audit-only branch created.",
+  "prStatus": "Not yet opened",
+  "deployment": "Unverified",
+  "historicalDuplicateClusters": {
+    "activeNormalizedStemClusters": 35,
+    "pyqNormalizedStemClusters": 158,
+    "activeToPyqExactStemClusters": 68,
+    "source": "3 December historical audit; not recalculated today"
+  },
+  "campaign": {
+    "cumulativeUniqueAdditions": 532,
+    "activeUniqueQuestions": 1413,
+    "remainingTo10000": 8587,
+    "nextDailyTarget": 150
+  },
+  "limitations": [
+    "All 19 official/partial PYQ files and all 23 archive batches were not freshly retrieved and compared in this run.",
+    "The two active-bank duplicate pairs are findings from the canonical array; no records were changed because archive/PYQ parity and safe source-of-truth removal have not been established.",
+    "No candidate drafting was attempted until the full corpus is refreshed."
+  ]
+}

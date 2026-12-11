@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-10",
+  "status": "preflight_blocked_before_drafting",
+  "repository": "pynshaishangoi/MPSC",
+  "visibility": "public",
+  "mainSha": "aaa9dd07202a2e04d03770ff121e30244e8e767f",
+  "target": 150,
+  "targetDecision": "Held: previous completed production result was 7/150 (4.67%); quality/source gates remain incomplete.",
+  "startingActiveQuestions": 1413,
+  "canonicalIndex": {
+    "path": "index.html",
+    "blobSha": "fee089cde3d173f9db80300f7b02e128c69c6d06",
+    "buildMarker": "2026-12-03-dedup-reviewed-7",
+    "records": 1413,
+    "uniqueIds": 1413,
+    "invalidSchemaRecords": 0
+  },
+  "internalDuplicateFindings": [
+    {
+      "ids": [
+        184,
+        5088
+      ],
+      "normalizedStemMatch": true,
+      "optionSetMatch": true,
+      "answerMatch": true,
+      "explanationMatch": true,
+      "topic": "Nokrek Biosphere Reserve location"
+    },
+    {
+      "ids": [
+        11,
+        5001
+      ],
+      "normalizedStemMatch": false,
+      "semanticStemMatch": true,
+      "optionSetMatch": true,
+      "answerMatch": true,
+      "explanationMatch": true,
+      "topic": "Capital of Meghalaya"
+    }
+  ],
+  "archiveAudit": {
+    "filesPreviouslyRecorded": 23,
+    "recordsPreviouslyRecorded": 821,
+    "fullRetrievalToday": false,
+    "canonicalParity": "not freshly verified"
+  },
+  "pyqAudit": {
+    "filesPreviouslyRecorded": 19,
+    "recordsPreviouslyRecorded": 2572,
+    "fullRetrievalToday": false,
+    "fullTextReconciliation": "not completed"
+  },
+  "collisionChecks": {
+    "activeInternalExactAndOptionAnswer": "checked; 2 duplicate pairs found",
+    "archiveToCanonical": "not completed",
+    "activeToPyq": "not completed",
+    "semanticAcrossFullCorpus": "not completed"
+  },
+  "draftedCandidates": 0,
+  "validatedQuestions": 0,
+  "mergedQuestions": 0,
+  "activeUniqueAdditions": 0,
+  "rejectedCandidates": 0,
+  "subjectsAndExamTracksCovered": [],
+  "sourceVerification": "No questions drafted; no new sources used.",
+  "repositoryTests": "No code or question content changes; validation workflow not run.",
+  "pr": {
+    "number": 138,
+    "url": "https://github.com/pynshaishangoi/MPSC/pull/138",
+    "status": "draft; audit-only"
+  },
+  "deployment": "unverified",
+  "historicalDuplicateClusters": {
+    "activeNormalizedStemClusters": 35,
+    "pyqNormalizedStemClusters": 158,
+    "activeToPyqExactStemClusters": 68,
+    "source": "2026-12-03; not recalculated"
+  },
+  "campaign": {
+    "cumulativeUniqueAdditions": 532,
+    "activeUniqueQuestions": 1413,
+    "remainingTo10000": 8587,
+    "nextDailyTarget": 150
+  },
+  "blockers": [
+    "Two internal duplicate pairs require source/archive reconciliation before any deletion.",
+    "Full archive and official/partial PYQ retrieval and comparison incomplete.",
+    "Full semantic deduplication not established; no candidates drafted."
+  ]
+}

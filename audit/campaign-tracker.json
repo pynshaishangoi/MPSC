@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "campaign": "MPSC Smart Study Hub — original practice question ramp-up",
-  "updatedDate": "2026-12-03",
+  "updatedDate": "2026-12-10",
   "repository": "pynshaishangoi/MPSC",
   "repositoryVisibility": "public",
-  "mainShaAtAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
+  "mainShaAtAudit": "aaa9dd07202a2e04d03770ff121e30244e8e767f",
   "rampPolicy": "Start at 50; normally add 10 to next day's target; add 20 only after >=90% of target and all quality, deduplication, source, repository and merge gates pass; hold target after any failed gate; cap 250.",
   "rampStartTarget": 50,
   "currentDailyTarget": 150,
@@ -808,7 +808,7 @@
       "questionStemsOrAnswersChanged": false
     }
   },
-  "latestMainShaAtAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
+  "latestMainShaAtAudit": "aaa9dd07202a2e04d03770ff121e30244e8e767f",
   "previousRunTwoBack": {
     "date": "2026-11-19",
     "target": 50,
@@ -863,7 +863,7 @@
       "nextTarget": 150
     }
   ],
-  "currentMainShaAtAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
+  "currentMainShaAtAudit": "aaa9dd07202a2e04d03770ff121e30244e8e767f",
   "latestCompletedRun": {
     "date": "2026-11-24",
     "status": "completed",
@@ -1547,7 +1547,7 @@
     "postMergeMainSha": "ff4813b0109348751255f6e16d1b69311c4cd106",
     "optionOnlyFingerprintMatchesReviewed": 4
   },
-  "latestMainShaAtCurrentAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
+  "latestMainShaAtCurrentAudit": "aaa9dd07202a2e04d03770ff121e30244e8e767f",
   "completedRun22": {
     "date": "2026-11-22",
     "status": "merged",
@@ -2454,54 +2454,68 @@
     "blocker": "Cannot satisfy zero-repeat requirement without complete canonical index.html content and a regenerated active fingerprint set that also includes the 150-question Secretariat LDA paper."
   },
   "latestAuditRun": {
-    "date": "2026-12-03",
-    "status": "completed",
+    "date": "2026-12-10",
+    "status": "preflight_blocked_before_drafting",
     "target": 150,
-    "startingActiveQuestions": 1406,
-    "preReviewSameDayActiveQuestions": 1414,
+    "startingActiveQuestions": 1413,
+    "canonicalSourceSha": "fee089cde3d173f9db80300f7b02e128c69c6d06",
+    "canonicalBuildMarker": "2026-12-03-dedup-reviewed-7",
     "draftedCandidates": 0,
-    "validatedQuestions": 7,
-    "mergedQuestions": 7,
-    "mergedBeforeAudit": true,
-    "activeUniqueAdditions": 7,
-    "projectedActiveUniqueCount": 1413,
-    "targetAchievementRate": 0.04666666666666667,
-    "rejectedCandidates": 1,
-    "rejectedCandidateIds": [
-      9547
+    "validatedQuestions": 0,
+    "mergedQuestions": 0,
+    "activeUniqueAdditions": 0,
+    "rejectedCandidates": 0,
+    "canonicalParse": {
+      "records": 1413,
+      "uniqueIds": 1413,
+      "invalidSchemaRecords": 0
+    },
+    "exactDuplicateFindings": [
+      {
+        "ids": [
+          184,
+          5088
+        ],
+        "type": "identical normalized stem, option set, answer and explanation",
+        "topic": "Nokrek Biosphere Reserve location"
+      },
+      {
+        "ids": [
+          11,
+          5001
+        ],
+        "type": "option-set, answer and explanation match; stem is a superficial paraphrase",
+        "topic": "Capital of Meghalaya"
+      }
     ],
-    "qualityGatePassed": true,
-    "dedupGatePassed": true,
-    "sourceGatePassed": true,
-    "repositoryGatePassed": true,
-    "mergeGatePassed": true,
-    "targetGatePassed": false,
-    "gatePassed": false,
+    "archiveFilesPreviouslyRecorded": 23,
+    "archiveRecordsPreviouslyRecorded": 821,
+    "archiveParityFreshlyVerified": false,
+    "pyqFilesPreviouslyRecorded": 19,
+    "pyqRecordsPreviouslyRecorded": 2572,
+    "fullPyqReconciliationCompleted": false,
+    "exactArchiveAndPyqCollisionChecksCompleted": false,
+    "semanticCollisionChecksCompleted": false,
+    "historicalDuplicateClusters": {
+      "activeNormalizedStemClusters": 35,
+      "pyqNormalizedStemClusters": 158,
+      "activeToPyqExactStemClusters": 68,
+      "source": "2026-12-03; not recalculated"
+    },
+    "subjectsAndExamTracksCovered": [],
+    "sourceVerification": "No candidates drafted; no new sources required.",
+    "repositoryTests": "No content changes; no test run.",
+    "prStatus": "Audit update added to existing draft PR #138; not merged.",
+    "deployment": "Unverified",
+    "cumulativeUniqueAdditions": 532,
+    "activeUniqueQuestions": 1413,
+    "remainingTo10000": 8587,
     "nextDailyTarget": 150,
-    "exactStemCollisions": 0,
-    "optionSetCollisions": 0,
-    "nearSemanticCollisionsDetected": 4,
-    "nearSemanticCollisionsRejected": 1,
-    "nearSemanticPairsRetainedAfterReview": 3,
-    "unresolvedSemanticCollisions": 0,
-    "activeAnswerTextMatchesReviewedAsFalsePositives": 2,
-    "pyqAnswerTextFalsePositiveReviewed": 1,
-    "baseMainSha": "7de046b4e4254d9a6bda6a0d02d24da302d57be4",
-    "pullRequest": 135,
-    "activeDedupIndex": "audit/dedup-index-2026-12-03.json",
-    "auditFile": "audit/dedup-audit-2026-12-03.json",
-    "liveDeploymentVerified": false,
-    "notes": "Eight same-day Original Practice records were found in main; post-merge semantic review retained seven and removed question 9547 as a same-skill duplicate of question 9544. No official PYQ was changed. The net daily addition is seven, 4.67% of the 150 target, so the next target remains 150.",
-    "mainSha": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
-    "mergedMainSha": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
-    "postMergeAudit": true,
-    "postMergeActiveQuestions": 1413,
-    "postMergeArchiveRecords": 821,
-    "postMergeParityVerified": true,
-    "validationWorkflowRunId": 47029530560,
-    "validationConclusion": "success",
-    "pagesWorkflowRunId": 47029529274,
-    "pagesWorkflowStatus": "success",
-    "pagesWorkflowConclusion": "success"
+    "gatePassed": false,
+    "blockers": [
+      "Two duplicate pairs remain in canonical active bank and require archive/source reconciliation.",
+      "All 23 archive batches and 19 official/partial PYQ files were not freshly compared.",
+      "Semantic comparison against full historical corpus remains incomplete."
+    ]
   }
 }
