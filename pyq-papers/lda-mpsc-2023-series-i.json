@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Q1–150 transcribed against the original Series I booklet. Printed numbering was corrected by restoring the omitted Q117 (wound watch spring) and shifting the subsequent block; the malformed duplicate Q149 entry was removed. Q1–24, Q26–50, Q51–75 and Q76–150 have independent answers or explicit unresolved reasons. Source-image checks corrected Q129 (100 cm, not 104 cm), Q131 (HOTEL = 13), Q143 (defective duplicated options) and confirmed the superscripts in Q150. Fifteen questions remain unscored because the printed wording/data/options do not support a defensible unique answer.",
+  "transcriptionNote": "Q1–150 transcribed against the original Series I booklet. Printed numbering was corrected by restoring the omitted Q117 (wound watch spring) and shifting the subsequent block; the malformed duplicate Q149 entry was removed. Q1–24, Q26–50, Q51–75 and Q76–150 have independent answers or explicit unresolved reasons. Source-image checks corrected Q129 (100 cm, not 104 cm), Q131 (HOTEL = 13), Q143 (defective duplicated options) and confirmed the superscripts in Q150. Sixteen questions remain unscored because the printed wording/data/options do not support a defensible unique answer.",
   "questions": [
     {
       "number": 1,
@@ -2152,5 +2152,24 @@
       143
     ],
     "note": "Unscored questions remain unscored where the printed wording, data or options do not support a defensible unique answer. The official key is not treated as proof that a defective item is sound."
-  }
+  },
+  "unscoredQuestions": [
+    7,
+    9,
+    10,
+    14,
+    16,
+    26,
+    46,
+    60,
+    68,
+    108,
+    129,
+    131,
+    133,
+    139,
+    141,
+    143
+  ],
+  "unscoredQuestionCount": 16
 }
