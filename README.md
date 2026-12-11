@@ -189,3 +189,21 @@ The site now has a dedicated **Jobs** tab and a dated current-affairs feed, base
 Primary references: [MPSC Advertisement No. 01/2026–2027](https://mpsc.meghalaya.gov.in/advt/Advt12Nov2026.pdf), [MPSC Advertisement No. 02/2026–2027](https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf), [MATI corrigendum](https://meghalaya.gov.in/announce/content/52444), [MoSPI Q2 GDP note](https://mospi.gov.in/uploads/latestreleasesfiles/1796035596614-Press%20Note%20on%20GDP%20Estimates%20for%20Q2%202026-27.pdf), and [RBI draft-directions release](https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107).
 
 The service-worker cache version is advanced to `mpsc-smart-study-v5-62-20261203` and includes the new dated JSON resources.
+
+
+## Meghalaya Monthly Current Affairs — September 2026
+
+Added a dedicated September 2026 monthly module to the Current Affairs tab, with structured archive data, official-source links, quick-revision figures and **15 new original practice questions (IDs 9551–9565)**. The questions are embedded in the canonical question bank and mirrored in `question-batches/2026-09-meghalaya.json`; they are Original Practice, not official PYQs. Fifteen structured explanations were added to `explanations/current-affairs.json`.
+
+The archive covers:
+- Tracing the Roots, including the 8 September clarification that the 75-person research pool was indicative and did not mean all 75 would travel abroad.
+- Ganol and Umiew catchment-protection MoUs and the September FOCUS Plus instalment.
+- The Vice-President's five foundation-stone projects totalling ₹1,010.95 crore, with item-wise costs and purposes.
+- North East Zone Inter-State Badminton Championship, Meghalaya sports policy facts and the Western Range Police T20 winner.
+- Shillong Technology Park Phase II, Malki Market, Ri-Bhoi banana-fibre CFC, SPARK, health infrastructure and local development grants.
+
+Editorial safeguards: the archive distinguishes foundation stones from completed facilities and targets from achieved outcomes. It also flags the official CMSDF/CMSG release's internal count discrepancy (headline: 62 sanctions; listed subcategories: 54 + 10) instead of silently reconciling it. The Ri-Bhoi CFC is described as not yet formally open as of its 21 September release.
+
+Primary references: [Tracing the Roots launch](https://www.meghalaya.gov.in/meghalaya/index.php/press/content/51680), [8 September clarification](https://www.meghalaya.gov.in/meghalaya/index.php/press/content/51734), [Vice-President's five projects](https://meghalaya.gov.in/meghalaya/sites/default/files/press_release/Press_Release_DIPR_170.pdf), [FOCUS Plus and catchment MoUs](https://meghalaya.gov.in/press/content/51866), [Sports & Youth Affairs release](https://www.meghalaya.gov.in/press/content/51827), [Shillong Technology Park Phase II](https://meghalaya.gov.in/meghalaya/index.php/press/content/51872).
+
+The service-worker cache is advanced to `mpsc-smart-study-v5-64-20261211` and precaches the September monthly archive and question batch.
