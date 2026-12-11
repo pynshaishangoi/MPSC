@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-11",
+  "status": "audit-only-no-production",
+  "target": 150,
+  "targetDecision": "held",
+  "startingActiveQuestions": 1413,
+  "canonicalIndexBlobSha": "fee089cde3d173f9db80300f7b02e128c69c6d06",
+  "canonicalQLength": 1413,
+  "uniqueIdCount": 1413,
+  "structuralChecks": {
+    "allHaveStem": true,
+    "allHaveFourOptions": true,
+    "allAnswerIndicesValid": true
+  },
+  "normalizedStemDuplicateClusters": 35,
+  "exactStemOptionSetAnswerDuplicateClusters": [
+    {
+      "ids": [
+        52,
+        1004
+      ],
+      "stem": "SEBI primarily regulates India's:",
+      "answerIndex": 0,
+      "options": [
+        "Capital securities market",
+        "Weather system",
+        "Postal system",
+        "Census"
+      ]
+    },
+    {
+      "ids": [
+        54,
+        109
+      ],
+      "stem": "NITI Aayog replaced which institution?",
+      "answerIndex": 1,
+      "options": [
+        "Finance Commission",
+        "Planning Commission",
+        "RBI",
+        "SEBI"
+      ]
+    },
+    {
+      "ids": [
+        61,
+        107
+      ],
+      "stem": "The McMahon Line is associated with the boundary between India and:",
+      "answerIndex": 1,
+      "options": [
+        "Pakistan",
+        "China",
+        "Nepal",
+        "Bhutan"
+      ]
+    },
+    {
+      "ids": [
+        81,
+        106
+      ],
+      "stem": "World Environment Day is observed on:",
+      "answerIndex": 0,
+      "options": [
+        "5 June",
+        "15 August",
+        "22 April",
+        "2 October"
+      ]
+    },
+    {
+      "ids": [
+        101,
+        1001
+      ],
+      "stem": "The man exclaimed that his wallet was stolen. Choose the direct form.",
+      "answerIndex": 2,
+      "options": [
+        "\"My wallet was stolen!\" the man said.",
+        "\"Somebody stole my wallet!\" exclaimed the man.",
+        "The man exclaimed, \"My wallet was stolen!\"",
+        "The man cried, \"My wallet was stolen.\""
+      ]
+    },
+    {
+      "ids": [
+        118,
+        169
+      ],
+      "stem": "A Money Bill can be introduced only in:",
+      "answerIndex": 1,
+      "options": [
+        "Rajya Sabha",
+        "Lok Sabha",
+        "Either House",
+        "State Assembly only"
+      ]
+    },
+    {
+      "ids": [
+        140,
+        199
+      ],
+      "stem": "One who looks at the bright side of things is an:",
+      "answerIndex": 0,
+      "options": [
+        "Optimist",
+        "Pessimist",
+        "Egoist",
+        "Atheist"
+      ]
+    },
+    {
+      "ids": [
+        184,
+        5088
+      ],
+      "stem": "Nokrek Biosphere Reserve is in:",
+      "answerIndex": 0,
+      "options": [
+        "Garo Hills",
+        "Khasi Hills",
+        "Jaintia Hills",
+        "Ri-Bhoi only"
+      ]
+    },
+    {
+      "ids": [
+        6137,
+        6206
+      ],
+      "stem": "The ratio of two numbers is 3:5 and their sum is 64. What is the smaller number?",
+      "answerIndex": 1,
+      "options": [
+        "18",
+        "24",
+        "32",
+        "40"
+      ]
+    },
+    {
+      "ids": [
+        6159,
+        6207
+      ],
+      "stem": "Find the simple interest on ₹5,000 at 8% per annum for 2 years.",
+      "answerIndex": 2,
+      "options": [
+        "₹400",
+        "₹600",
+        "₹800",
+        "₹1,000"
+      ]
+    },
+    {
+      "ids": [
+        6215,
+        7106
+      ],
+      "stem": "The Directive Principles of State Policy are contained in which Part of the Constitution?",
+      "answerIndex": 2,
+      "options": [
+        "Part II",
+        "Part III",
+        "Part IV",
+        "Part IVA"
+      ]
+    }
+  ],
+  "exactFingerprintDuplicateClusterCount": 11,
+  "duplicateRecordsInExactClusters": 22,
+  "scope": "Canonical embedded Q array only. No archive/PYQ corpus scan completed in this run; semantic comparisons against those sources are not claimed.",
+  "draftedCandidates": 0,
+  "validatedNewQuestions": 0,
+  "mergedNewQuestions": 0,
+  "activeUniqueAdditions": 0,
+  "rejectedCandidates": 0,
+  "unresolvedSemanticCollisions": "not assessed",
+  "archiveParityVerified": false,
+  "officialPyqComparisonCompleted": false,
+  "semanticComparisonCompleted": false,
+  "subjectsCovered": [],
+  "examTracksCovered": [],
+  "repositoryTests": "Not run; audit-only files proposed, no question content changed.",
+  "deploymentVerified": false,
+  "historicalClusters": "Prior audits recorded 35 active normalized-stem clusters, 158 PYQ clusters and 68 active-to-PYQ exact-stem clusters; those historical totals are not recalculated here."
+}

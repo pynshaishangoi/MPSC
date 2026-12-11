@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "campaign": "MPSC Smart Study Hub — original practice question ramp-up",
-  "updatedDate": "2026-12-03",
+  "updatedDate": "2026-12-11",
   "repository": "pynshaishangoi/MPSC",
   "repositoryVisibility": "public",
   "mainShaAtAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
@@ -2454,27 +2454,27 @@
     "blocker": "Cannot satisfy zero-repeat requirement without complete canonical index.html content and a regenerated active fingerprint set that also includes the 150-question Secretariat LDA paper."
   },
   "latestAuditRun": {
-    "date": "2026-12-03",
-    "status": "completed",
+    "date": "2026-12-11",
+    "status": "audit-only-no-production",
     "target": 150,
-    "startingActiveQuestions": 1406,
+    "startingActiveQuestions": 1413,
     "preReviewSameDayActiveQuestions": 1414,
     "draftedCandidates": 0,
-    "validatedQuestions": 7,
-    "mergedQuestions": 7,
+    "validatedQuestions": 0,
+    "mergedQuestions": 0,
     "mergedBeforeAudit": true,
-    "activeUniqueAdditions": 7,
+    "activeUniqueAdditions": 0,
     "projectedActiveUniqueCount": 1413,
-    "targetAchievementRate": 0.04666666666666667,
+    "targetAchievementRate": 0,
     "rejectedCandidates": 1,
     "rejectedCandidateIds": [
       9547
     ],
-    "qualityGatePassed": true,
-    "dedupGatePassed": true,
-    "sourceGatePassed": true,
-    "repositoryGatePassed": true,
-    "mergeGatePassed": true,
+    "qualityGatePassed": false,
+    "dedupGatePassed": false,
+    "sourceGatePassed": false,
+    "repositoryGatePassed": false,
+    "mergeGatePassed": false,
     "targetGatePassed": false,
     "gatePassed": false,
     "nextDailyTarget": 150,
@@ -2502,6 +2502,14 @@
     "validationConclusion": "success",
     "pagesWorkflowRunId": 47029529274,
     "pagesWorkflowStatus": "success",
-    "pagesWorkflowConclusion": "success"
+    "pagesWorkflowConclusion": "success",
+    "exactStemCollisionClusters": 35,
+    "exactFingerprintDuplicateClusters": 11,
+    "canonicalIndexBlobSha": "fee089cde3d173f9db80300f7b02e128c69c6d06",
+    "auditPath": "audit/dedup-audit-2026-12-11.json",
+    "blockers": [
+      "Full archive-to-canonical parity and official PYQ/semantic comparison not completed.",
+      "11 exact stem+option-set+answer duplicate clusters identified in canonical embedded bank; require reconciliation before any new production."
+    ]
   }
 }
