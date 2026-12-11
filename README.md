@@ -193,7 +193,7 @@ The service-worker cache version is advanced to `mpsc-smart-study-v5-62-20261203
 
 ## Meghalaya Monthly Current Affairs — September 2026
 
-Added a dedicated September 2026 monthly module to the Current Affairs tab, with structured archive data, official-source links, quick-revision figures and **15 new original practice questions (IDs 9551–9565)**. The questions are embedded in the canonical question bank and mirrored in `question-batches/2026-09-meghalaya.json`; they are Original Practice, not official PYQs. Fifteen structured explanations were added to `explanations/current-affairs.json`.
+Added a dedicated September 2026 monthly module to the Current Affairs tab, with structured archive data, official-source links, quick-revision figures and **15 new original practice questions (IDs 9551–9565)**. The quiz is embedded separately in the monthly Current Affairs module and archived in `current-affairs/2026-09.json`; it does not alter the audited canonical question-bank totals or PYQ counts. Each answer displays immediate feedback, an explanation and its official source. These are Original Practice, not official PYQs.
 
 The archive covers:
 - Tracing the Roots, including the 8 September clarification that the 75-person research pool was indicative and did not mean all 75 would travel abroad.
@@ -206,4 +206,4 @@ Editorial safeguards: the archive distinguishes foundation stones from completed
 
 Primary references: [Tracing the Roots launch](https://www.meghalaya.gov.in/meghalaya/index.php/press/content/51680), [8 September clarification](https://www.meghalaya.gov.in/meghalaya/index.php/press/content/51734), [Vice-President's five projects](https://meghalaya.gov.in/meghalaya/sites/default/files/press_release/Press_Release_DIPR_170.pdf), [FOCUS Plus and catchment MoUs](https://meghalaya.gov.in/press/content/51866), [Sports & Youth Affairs release](https://www.meghalaya.gov.in/press/content/51827), [Shillong Technology Park Phase II](https://meghalaya.gov.in/meghalaya/index.php/press/content/51872).
 
-The service-worker cache is advanced to `mpsc-smart-study-v5-64-20261211` and precaches the September monthly archive and question batch.
+The service-worker cache is advanced to `mpsc-smart-study-v5-64-20261211` and precaches the September monthly archive.
