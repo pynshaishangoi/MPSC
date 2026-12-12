@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "campaign": "MPSC Smart Study Hub — original practice question ramp-up",
-  "updatedDate": "2026-12-03",
+  "updatedDate": "2026-12-12",
   "repository": "pynshaishangoi/MPSC",
   "repositoryVisibility": "public",
   "mainShaAtAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
@@ -808,7 +808,7 @@
       "questionStemsOrAnswersChanged": false
     }
   },
-  "latestMainShaAtAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
+  "latestMainShaAtAudit": "c298e753fa0989493dd55f8d568bd723c554d38e",
   "previousRunTwoBack": {
     "date": "2026-11-19",
     "target": 50,
@@ -863,7 +863,7 @@
       "nextTarget": 150
     }
   ],
-  "currentMainShaAtAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
+  "currentMainShaAtAudit": "c298e753fa0989493dd55f8d568bd723c554d38e",
   "latestCompletedRun": {
     "date": "2026-11-24",
     "status": "completed",
@@ -2454,54 +2454,145 @@
     "blocker": "Cannot satisfy zero-repeat requirement without complete canonical index.html content and a regenerated active fingerprint set that also includes the 150-question Secretariat LDA paper."
   },
   "latestAuditRun": {
-    "date": "2026-12-03",
-    "status": "completed",
+    "date": "2026-12-12",
+    "status": "canonical_bank_rechecked_full_corpus_pending",
     "target": 150,
-    "startingActiveQuestions": 1406,
-    "preReviewSameDayActiveQuestions": 1414,
+    "startingActiveQuestions": 1413,
     "draftedCandidates": 0,
-    "validatedQuestions": 7,
-    "mergedQuestions": 7,
-    "mergedBeforeAudit": true,
-    "activeUniqueAdditions": 7,
-    "projectedActiveUniqueCount": 1413,
-    "targetAchievementRate": 0.04666666666666667,
-    "rejectedCandidates": 1,
-    "rejectedCandidateIds": [
-      9547
-    ],
-    "qualityGatePassed": true,
-    "dedupGatePassed": true,
-    "sourceGatePassed": true,
+    "validatedQuestions": 0,
+    "mergedQuestions": 0,
+    "activeUniqueAdditions": 0,
+    "postAuditActiveQuestions": 1413,
+    "cumulativeUniqueAdditionsSinceRampStart": 532,
+    "remainingTo10000": 8587,
+    "previousCompletedRun": {
+      "date": "2026-12-03",
+      "target": 150,
+      "validatedQuestions": 7,
+      "mergedQuestions": 7,
+      "targetAchievementRate": 0.04666666666666667,
+      "nextDailyTarget": 150
+    },
+    "qualityGatePassed": false,
+    "dedupGatePassed": false,
+    "sourceGatePassed": false,
     "repositoryGatePassed": true,
-    "mergeGatePassed": true,
+    "mergeGatePassed": false,
     "targetGatePassed": false,
     "gatePassed": false,
     "nextDailyTarget": 150,
-    "exactStemCollisions": 0,
-    "optionSetCollisions": 0,
-    "nearSemanticCollisionsDetected": 4,
-    "nearSemanticCollisionsRejected": 1,
-    "nearSemanticPairsRetainedAfterReview": 3,
-    "unresolvedSemanticCollisions": 0,
-    "activeAnswerTextMatchesReviewedAsFalsePositives": 2,
-    "pyqAnswerTextFalsePositiveReviewed": 1,
-    "baseMainSha": "7de046b4e4254d9a6bda6a0d02d24da302d57be4",
-    "pullRequest": 135,
-    "activeDedupIndex": "audit/dedup-index-2026-12-03.json",
-    "auditFile": "audit/dedup-audit-2026-12-03.json",
-    "liveDeploymentVerified": false,
-    "notes": "Eight same-day Original Practice records were found in main; post-merge semantic review retained seven and removed question 9547 as a same-skill duplicate of question 9544. No official PYQ was changed. The net daily addition is seven, 4.67% of the 150 target, so the next target remains 150.",
-    "mainSha": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
-    "mergedMainSha": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
-    "postMergeAudit": true,
-    "postMergeActiveQuestions": 1413,
-    "postMergeArchiveRecords": 821,
-    "postMergeParityVerified": true,
-    "validationWorkflowRunId": 47029530560,
-    "validationConclusion": "success",
-    "pagesWorkflowRunId": 47029529274,
-    "pagesWorkflowStatus": "success",
-    "pagesWorkflowConclusion": "success"
+    "canonicalFile": "index.html",
+    "canonicalBlobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
+    "canonicalBuildMarker": "2026-12-11-september-meghalaya-current-affairs",
+    "canonicalRecords": 1413,
+    "uniqueIds": 1413,
+    "invalidSchemaRecords": 0,
+    "exactDuplicateClusters": 11,
+    "exactDuplicateIds": [
+      [
+        52,
+        1004
+      ],
+      [
+        54,
+        109
+      ],
+      [
+        61,
+        107
+      ],
+      [
+        81,
+        106
+      ],
+      [
+        101,
+        1001
+      ],
+      [
+        118,
+        169
+      ],
+      [
+        140,
+        199
+      ],
+      [
+        184,
+        5088
+      ],
+      [
+        6137,
+        6206
+      ],
+      [
+        6159,
+        6207
+      ],
+      [
+        6215,
+        7106
+      ]
+    ],
+    "exactFingerprintMethod": "normalized question stem + sorted normalized four-option set + answer index",
+    "normalizedStemOnlyClusters": 35,
+    "normalizedStemClustersAreNotAllConfirmedExactDuplicates": true,
+    "archiveInventoryLastVerified": {
+      "date": "2026-12-05",
+      "files": 23,
+      "records": 821,
+      "parityWithCanonical": "not independently rechecked on 2026-12-12"
+    },
+    "pyqInventoryLastVerified": {
+      "date": "2026-12-03",
+      "files": 19,
+      "records": 2572,
+      "fullTextComparisonOn2026_12_12": false
+    },
+    "semanticComparisonCompleted": false,
+    "optionInsensitiveArchiveComparisonCompleted": false,
+    "unresolvedSemanticCollisions": "not assessed",
+    "subjects": {
+      "Polity": 131,
+      "Meghalaya GK": 102,
+      "English": 108,
+      "History": 86,
+      "Science": 88,
+      "Economy": 87,
+      "Geography": 86,
+      "Aptitude": 30,
+      "Environment": 67,
+      "Officer Technical": 17,
+      "English • PYQ": 81,
+      "Environment • PYQ": 2,
+      "Geography • PYQ": 7,
+      "Economy • PYQ": 3,
+      "History • PYQ": 7,
+      "Polity • PYQ": 2,
+      "Science • PYQ": 7,
+      "Aptitude • PYQ": 2,
+      "Arithmetic": 197,
+      "GST / Inspector of Taxes": 100,
+      "General Science": 11,
+      "Reasoning": 60,
+      "Computer": 63,
+      "Static GK": 3,
+      "Current Affairs": 63,
+      "Art & Culture": 1,
+      "International Organisations": 1,
+      "Books & Authors": 1
+    },
+    "examTracksCoveredToday": [],
+    "subjectsCoveredToday": [],
+    "blockers": [
+      "Full archive-to-canonical parity was not rechecked today.",
+      "Full 19-file/2,572-record official and partial PYQ semantic comparison was not rerun today.",
+      "Eleven exact duplicate clusters were found in the canonical bank; no source/archive reconciliation or cleanup was performed.",
+      "No candidates drafted or published."
+    ],
+    "deploymentVerified": false,
+    "deploymentStatus": "Live GitHub Pages URL was not independently fetched; deployment unverified.",
+    "repositoryTestsPassed": false,
+    "notes": "Rechecked the live default-branch source files through GitHub. Canonical index.html parses to 1,413 records with 1,413 unique IDs and zero schema defects. Exact fingerprint scan finds 11 clusters (22 records). No questions were drafted, removed, or published. The previous full archive/PYQ audits are historical and were not represented as freshly completed today."
   }
 }

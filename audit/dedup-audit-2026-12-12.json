@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-12",
+  "repository": "pynshaishangoi/MPSC",
+  "baseCommit": "c298e753fa0989493dd55f8d568bd723c554d38e",
+  "dailyTarget": 150,
+  "targetDecision": "Held. Previous completed production run delivered 7/150 (4.67%); no increase permitted.",
+  "canonical": {
+    "path": "index.html",
+    "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
+    "buildMarker": "2026-12-11-september-meghalaya-current-affairs",
+    "records": 1413,
+    "uniqueIds": 1413,
+    "invalidSchemaRecords": 0,
+    "offlineEmbeddedBankConfirmed": true
+  },
+  "exactDuplicateClusters": [
+    {
+      "ids": [
+        52,
+        1004
+      ],
+      "fingerprint": "normalized stem + sorted options + answer index"
+    },
+    {
+      "ids": [
+        54,
+        109
+      ],
+      "fingerprint": "normalized stem + sorted options + answer index"
+    },
+    {
+      "ids": [
+        61,
+        107
+      ],
+      "fingerprint": "normalized stem + sorted options + answer index"
+    },
+    {
+      "ids": [
+        81,
+        106
+      ],
+      "fingerprint": "normalized stem + sorted options + answer index"
+    },
+    {
+      "ids": [
+        101,
+        1001
+      ],
+      "fingerprint": "normalized stem + sorted options + answer index"
+    },
+    {
+      "ids": [
+        118,
+        169
+      ],
+      "fingerprint": "normalized stem + sorted options + answer index"
+    },
+    {
+      "ids": [
+        140,
+        199
+      ],
+      "fingerprint": "normalized stem + sorted options + answer index"
+    },
+    {
+      "ids": [
+        184,
+        5088
+      ],
+      "fingerprint": "normalized stem + sorted options + answer index"
+    },
+    {
+      "ids": [
+        6137,
+        6206
+      ],
+      "fingerprint": "normalized stem + sorted options + answer index"
+    },
+    {
+      "ids": [
+        6159,
+        6207
+      ],
+      "fingerprint": "normalized stem + sorted options + answer index"
+    },
+    {
+      "ids": [
+        6215,
+        7106
+      ],
+      "fingerprint": "normalized stem + sorted options + answer index"
+    }
+  ],
+  "exactDuplicateClusterCount": 11,
+  "recordsInExactDuplicateClusters": 22,
+  "normalizedStemOnlyClusters": 35,
+  "normalizedStemOnlyClustersRequireReview": true,
+  "historicalInventory": {
+    "archiveFiles": 23,
+    "archiveRecords": 821,
+    "lastRetrieved": "2026-12-05",
+    "reconciledToday": false,
+    "officialAndPartialPyqFiles": 19,
+    "pyqRecords": 2572,
+    "lastFullTextScan": "2026-12-03",
+    "rescannedToday": false
+  },
+  "production": {
+    "drafted": 0,
+    "validated": 0,
+    "rejected": 0,
+    "merged": 0,
+    "netNewActiveUniqueAdditions": 0
+  },
+  "collisionChecks": {
+    "canonicalExactFingerprint": "completed",
+    "canonicalNormalizedStem": "completed",
+    "archiveOptionInsensitive": "not completed",
+    "fullPyqSemantic": "not completed",
+    "withinBatch": "not applicable; no candidates",
+    "unresolvedSemanticCollisions": "not assessed"
+  },
+  "subjectsCovered": [],
+  "examTracksCovered": [],
+  "gates": {
+    "quality": false,
+    "dedup": false,
+    "source": false,
+    "repository": true,
+    "merge": false,
+    "target": false,
+    "overall": false
+  },
+  "cumulativeUniqueAdditions": 532,
+  "activeUniqueCount": 1413,
+  "remainingTo10000": 8587,
+  "nextDailyTarget": 150,
+  "deployment": {
+    "verified": false,
+    "reason": "Live GitHub Pages URL was not independently checked in this run."
+  },
+  "notes": "Audit-only. No canonical questions, official PYQs, archives, or repository visibility settings were changed. The 11 clusters are exact matches within the embedded canonical bank only; archive and PYQ scope must be refreshed before any new question drafting."
+}
