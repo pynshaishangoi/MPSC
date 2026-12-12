@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Questions 1–150 first-pass transcribed. Q25, Q61–62 and Q121–122, Q128–130, Q132, Q134, Q137, Q139, Q141 and Q150 require source image/logic review. No answer key supplied.",
+  "transcriptionNote": "Questions 1–150 first-pass transcribed. Q25, Q61–62 and Q121–122, Q128–130, Q132, Q134, Q137, Q139, Q141 and Q150 require source image/logic review. No answer key supplied. Practice metadata was checked against the original booklet cover/instructions: 300 full marks, 2 marks per question, 150 minutes, and no negative marking.",
   "questions": [
     {
       "number": 1,
@@ -1811,5 +1811,9 @@
       "answerIndex": null,
       "transcriptionStatus": "needs_visual_check"
     }
-  ]
+  ],
+  "marksPerQuestion": 2,
+  "fullMarks": 300,
+  "durationMinutes": 150,
+  "negativeMarking": false
 }
