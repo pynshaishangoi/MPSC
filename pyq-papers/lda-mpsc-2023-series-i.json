@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Questions 1–150 first-pass transcribed. Q25, Q61–62 and Q121–122, Q128–130, Q132, Q134, Q137, Q139, Q141 and Q150 require source image/logic review. No answer key supplied. Practice metadata was checked against the original booklet cover/instructions: 300 full marks, 2 marks per question, 150 minutes, and no negative marking.",
+  "transcriptionNote": "Q1–150 transcribed against the original Series I booklet. Printed numbering was corrected by restoring the omitted Q117 (wound watch spring) and shifting the subsequent block; the malformed duplicate Q149 entry was removed. Q1–24, Q26–50, Q51–75 and Q76–150 have independent answers or explicit unresolved reasons. Source-image checks corrected Q129 (100 cm, not 104 cm), Q131 (HOTEL = 13), Q143 (defective duplicated options) and confirmed the superscripts in Q150. Sixteen questions remain unscored because the printed wording/data/options do not support a defensible unique answer. Original booklet metadata verified from cover/instructions: 300 full marks, 2 marks per question, 150 minutes, and no negative marking.",
   "questions": [
     {
       "number": 1,
@@ -20,8 +20,10 @@
         "a",
         "Zero article"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Mud” is an uncountable noun used in a general sense, so no article is needed.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 2,
@@ -32,8 +34,10 @@
         "to",
         "into"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The standard construction is “welcome someone to a place”: the Principal welcomed the students to the school.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 3,
@@ -44,8 +48,10 @@
         "a",
         "Zero article"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Eggs” is a plural count noun used generally, so the zero article is appropriate.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 4,
@@ -56,8 +62,10 @@
         "many",
         "a group"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“A lot of” is the natural quantifier with the plural count noun “things”.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 5,
@@ -68,8 +76,10 @@
         "met",
         "had met"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“The members” is plural, so the simple-present verb is “meet”.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 6,
@@ -80,8 +90,10 @@
         "through",
         "mainly"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The idiomatic expression is “of European stock,” indicating ancestry or origin.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 7,
@@ -93,7 +105,9 @@
         "sad"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "Both “surprised” and “amazed” are grammatically and semantically suitable after “was”; the sentence supplies no distinction that selects one uniquely.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 8,
@@ -104,8 +118,10 @@
         "has",
         "could"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The singular subject “event” takes “has”; “has never happened” is the present perfect form.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 9,
@@ -117,7 +133,9 @@
         "unmatched"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Incomparable,” “unparalleled,” “outstanding,” and “unmatched” can all describe exceptional beauty. The options are near-synonyms and the sentence gives no unique discriminator.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 10,
@@ -129,7 +147,9 @@
         "waiting"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The phrase “since morning” calls for a present-perfect or present-perfect-continuous construction, but none of the four options supplies a correct form. The item is defective as printed.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 11,
@@ -140,8 +160,10 @@
         "into",
         "below"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Dive into the sea” expresses movement from the surface to a point within the water.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 12,
@@ -152,8 +174,10 @@
         "had been",
         "has been"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The concert ended before the children were already asleep; the earlier past state is expressed with “had been”.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 13,
@@ -164,8 +188,10 @@
         "his hard-heartedness",
         "his busyness"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Despite his hard-heartedness” sets up the contrast that explains why the judge’s pity was notable.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 14,
@@ -177,7 +203,9 @@
         "softly"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "Both “loudly” and “wildly” can naturally describe cheering after a goal. The context does not uniquely determine the intended adverb.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 15,
@@ -188,8 +216,10 @@
         "have you not",
         "aren't you"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The statement uses “you've” (= “you have”), so the matching negative question tag is “haven't you?”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 16,
@@ -201,7 +231,9 @@
         "are showing up"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "Both “shows up” (habitual/general) and “showed up” (completed past event) are grammatical. No time reference selects one.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 17,
@@ -212,8 +244,10 @@
         "Food",
         "Munching"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The established collocation is “food and lodging.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 18,
@@ -224,8 +258,10 @@
         "may be",
         "is"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Walking” is a gerund phrase functioning as a singular subject, so it takes “is”.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 19,
@@ -236,8 +272,10 @@
         "has",
         "have"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The singular subject “the climate” takes “has”; “has changed” is present perfect.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 20,
@@ -248,8 +286,10 @@
         "alright",
         "funny"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Without freedom, democracy lacks a defining feature; “meaningless” best completes the sentence.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 21,
@@ -260,8 +300,10 @@
         "an expert",
         "a powerful man"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“A man on a mission” is the idiom for someone intensely determined to achieve a goal.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 22,
@@ -272,8 +314,10 @@
         "are wanting",
         "wants"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Who” asks about the applicant; in this construction the singular verb is “wants”.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 23,
@@ -284,8 +328,10 @@
         "but",
         "either"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The sentence offers two alternatives—eat in the café or order takeout—so “or” is correct.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 24,
@@ -296,20 +342,24 @@
         "while",
         "and"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Where everyone failed” means she succeeded in the very situation or task in which others failed.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 25,
-      "text": "Choose the word that best completes the source sentence: ____.",
+      "text": "Can you ____ me to the Post Office?",
       "options": [
-        "[source option A unclear]",
+        "see",
         "direct",
         "wave",
         "find"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_check"
+      "answerIndex": 0,
+      "transcriptionStatus": "visually_verified",
+      "explanation": "The expression 'see someone to a place' means to accompany or escort that person there. Thus 'Can you see me to the Post Office?' is the correct completion.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 26,
@@ -321,7 +371,9 @@
         "with"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "Both “by her pleas” (the means by which she tried to convince the jury) and “with her pleas” (using her pleas) are possible. The sentence does not provide a unique grammatical choice.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 27,
@@ -332,8 +384,10 @@
         "above",
         "in"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The fixed expression is “walk on the grass”; “on” indicates contact with its surface.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 28,
@@ -344,8 +398,10 @@
         "fly",
         "flew"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“How time flies!” is the established exclamation expressing how quickly time passes.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 29,
@@ -356,8 +412,10 @@
         "hefty",
         "beautiful"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Hefty pay” is a common collocation meaning a large or generous salary.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 30,
@@ -368,8 +426,10 @@
         "am calling",
         "was calling"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Last night” places the completed call in the past, so the simple past “called” is required.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 31,
@@ -380,8 +440,10 @@
         "(i) and (ii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Sentences (i) and (ii) are coherent. Sentence (iii) incorrectly describes the bulldozer itself as irritated; the intended meaning is that people were irritated by its noise.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 32,
@@ -392,8 +454,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "All three statements are grammatically sound and form a coherent sequence about a lavish dinner party.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 33,
@@ -404,8 +468,10 @@
         "(ii) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (iii) are correct. In (ii), the natural construction is “invited to speak at the meeting,” not “invited to speech on the meeting.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 34,
@@ -416,8 +482,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (ii) and (iii) are correct. In (i), “smooth” should be the adverb “smoothly” to modify “glided.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 35,
@@ -428,8 +496,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (iii) are correct. After the modal “could,” the base verb “swim” is required, not “swam.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 36,
@@ -440,8 +510,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "All three statements are grammatical: the negative question, the report of integrity, and the combination of strictness with approachability are all acceptable.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 37,
@@ -452,8 +524,10 @@
         "(i) and (ii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (ii) and (iii) are correct. Statement (i) needs an article: “do me a favour.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 38,
@@ -464,8 +538,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (iii) are correct. “Interesting listeners” in (ii) changes the intended meaning; listeners are captivated by an interesting story.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 39,
@@ -476,8 +552,10 @@
         "(ii) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (ii) are correctly formed questions. Statement (iii) has an unnatural question-word order; the usual form is “How many books do you wish to buy?”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 40,
@@ -488,8 +566,10 @@
         "(i) and (ii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "All three are grammatical. “Class monitor” is a role, and both the simple-past and past-perfect constructions can describe a five-year period in suitable contexts.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 41,
@@ -500,8 +580,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "All three expressions are idiomatic ways of describing seeing a tiger nearby or at short distance.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 42,
@@ -512,8 +594,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (iii) refer correctly to a former or past-famous actress. “Yesterday” in (ii) cannot modify “is” in that construction.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 43,
@@ -524,8 +608,10 @@
         "(ii) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (ii) are natural. Statement (iii), “went happy to bed,” uses an unnatural placement of the predicative adjective; “went to bed happy” is the idiomatic order.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 44,
@@ -536,8 +622,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Too strong” and “too powerful” describe a current that cannot be crossed. “Too wide” describes width rather than the force that makes a current unsafe to cross.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 45,
@@ -548,8 +636,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (ii) and (iii) are correct. “Heat” is a noun, so “too heat” is ungrammatical; “hot” is the required adjective.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 46,
@@ -561,7 +651,9 @@
         "(i), (ii) and (iii)"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statement (ii) is awkward but can be understood as asking whether someone has anything with which to occupy their time. Since it can be read as grammatical, the intended distinction among the combinations is not secure.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 47,
@@ -572,8 +664,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (iii) correctly use “stop wasting.” In (ii), “stop” must be followed by the gerund “wasting,” not the bare verb “waste.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 48,
@@ -584,8 +678,10 @@
         "(ii) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (iii) are correct. “Confident” is an adjective, but the verb “exudes” needs the noun “confidence” in statement (ii).",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 49,
@@ -596,8 +692,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "All three questions are grammatical: “pairs of shoes,” “pair of shoes,” and “these pairs” are all valid constructions.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 50,
@@ -608,8 +706,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (ii) both express continuous opening hours. Statement (iii) is not the natural way to express a regular schedule; “is opening” describes an event in progress or a temporary arrangement.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 51,
@@ -620,8 +720,10 @@
         "a coward",
         "a warmonger"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“A snake in the grass” is a concealed enemy or treacherous person; “a traitor” is the closest option.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 52,
@@ -632,8 +734,10 @@
         "enjoy without paying",
         "absolve yourself of guilt"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The expression means that a person cannot enjoy two mutually exclusive advantages; the matching option is “have it both ways.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 53,
@@ -644,8 +748,10 @@
         "slapped",
         "doomed"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Wipe the nose of” is an idiom meaning to cheat or swindle someone.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 54,
@@ -656,8 +762,10 @@
         "played falsely with others",
         "spend lavishly"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Play ducks and drakes with” property means to spend it recklessly or lavishly.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 55,
@@ -668,8 +776,10 @@
         "starting a new business",
         "keeping himself busy"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Rest on one's oars” means to stop exerting oneself after previous effort; “resting after hard work” is the closest option.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 56,
@@ -680,8 +790,10 @@
         "malleable",
         "potable"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Malleable” means capable of being shaped or moulded into a desired form.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 57,
@@ -692,8 +804,10 @@
         "mouthful",
         "luscious"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Luscious” describes food that is richly pleasing or delicious to eat.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 58,
@@ -704,8 +818,10 @@
         "terrorist",
         "militant"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "An anarchist advocates the absence or abolition of coercive government control.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 59,
@@ -716,8 +832,10 @@
         "imperishable",
         "omnipotent"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Imperishable” means not liable to perish or be destroyed by the passage of time.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 60,
@@ -729,31 +847,37 @@
         "vacillating"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The definition calls for the adjective “heterogeneous” (made up of diverse elements), but the option list gives the noun “heterogeneity.” The other options do not fit; the item is defective in grammatical form.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 61,
-      "text": "Punctilious (word appears OCR-corrupted in the source)",
+      "text": "Punctilious",
       "options": [
         "careless",
         "apathetic",
         "tardy",
         "meticulous"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_check"
+      "answerIndex": 3,
+      "transcriptionStatus": "visually_verified",
+      "explanation": "“Punctilious” means very attentive to detail or exact observance; “meticulous” is the closest synonym.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 62,
-      "text": "Mendacious (word appears OCR-corrupted in the source)",
+      "text": "Mendacious",
       "options": [
         "broken",
         "truthful",
         "deceitful",
         "veracity"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_check"
+      "answerIndex": 2,
+      "transcriptionStatus": "visually_verified",
+      "explanation": "“Mendacious” means lying or untruthful; “deceitful” is the matching option.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 63,
@@ -764,8 +888,10 @@
         "improve",
         "dissemble"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Ameliorate” means to make something better or improve it.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 64,
@@ -776,8 +902,10 @@
         "degrading",
         "thorough"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Cursory” means hasty or superficial, done without close attention; “casual” is the closest option.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 65,
@@ -788,8 +916,10 @@
         "corrupt",
         "accuse"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "To implicate someone is to show or involve them in an offence or wrongdoing; “involve” is the closest option.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 66,
@@ -800,8 +930,10 @@
         "kind",
         "prejudiced"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Selfless” is the direct antonym of “selfish”; it describes concern for others rather than oneself.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 67,
@@ -812,8 +944,10 @@
         "difficult",
         "easy"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Uncomfortable” is the direct opposite of “comfortable.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 68,
@@ -825,7 +959,9 @@
         "not needed"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "Both “trivial” and “not needed” can function as opposites of “important” in different senses. The question does not establish whether it means insignificant or unnecessary, so no unique option can be defended.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 69,
@@ -836,8 +972,10 @@
         "overestimate",
         "appreciate"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Overestimate” is the direct opposite of “underestimate”: it means to assess something as greater than it is.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 70,
@@ -848,8 +986,10 @@
         "bad",
         "dying"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Thriving” is the opposite of “decayed,” describing vigorous growth or healthy development.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 71,
@@ -860,8 +1000,10 @@
         "a place to populate",
         "an influence"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "In the passage's social context, a “breeding place” is a formative environment in which attitudes or conditions develop; “a formative space” is the closest option.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 72,
@@ -872,8 +1014,10 @@
         "coerce",
         "spoil"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "To “pander” is to gratify or give in to another person's demands or desires.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 73,
@@ -884,8 +1028,10 @@
         "effect",
         "reason"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "A symptom is a sign or indication of a condition or problem.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 74,
@@ -896,8 +1042,10 @@
         "the neighbourhood",
         "the greater community"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Society at large” means the wider or greater community, not merely the family or neighbourhood.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 75,
@@ -908,8 +1056,10 @@
         "stylish life",
         "lifetime"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Lifestyle” means a person's characteristic way of life.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 76,
@@ -920,8 +1070,10 @@
         "Iltutmish",
         "Quli Qutub Shah"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Muhammad bin Tughlaq introduced token currency including copper coins, often referred to as tanka or token currency.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 77,
@@ -932,8 +1084,10 @@
         "Copper Canyon",
         "Gangani Canyon"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Gandikota Canyon in Andhra Pradesh is popularly called the Grand Canyon of India.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 78,
@@ -944,8 +1098,10 @@
         "the total number of population above 65 years",
         "the youthful age structure of a population"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "A demographic dividend refers to the economic potential arising from a relatively large working-age population and a youthful age structure.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 79,
@@ -956,8 +1112,10 @@
         "Vitamin K",
         "Vitamin D"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Vitamin B is water-soluble; vitamins A, D and K are fat-soluble.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 80,
@@ -968,8 +1126,10 @@
         "the United Kingdom",
         "the United States"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The 2024 Summer Olympic Games were held in Paris, France.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 81,
@@ -980,8 +1140,10 @@
         "insects",
         "the formation of rocks"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Entomology is the branch of zoology concerned with insects.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 82,
@@ -992,8 +1154,10 @@
         "Tehri Dam",
         "Hirakud Dam"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The Statue of Unity stands near the Sardar Sarovar Dam on the Narmada River.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 83,
@@ -1004,8 +1168,10 @@
         "largest railway station",
         "None of the above"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Grand Central Terminal is commonly described as the world's largest railway station by number of platforms; among the listed choices, 'largest railway station' is intended.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 84,
@@ -1016,8 +1182,10 @@
         "reduction in uranium production",
         "greenhouse gases emission mitigation"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The UNFCCC is the international framework for addressing climate change, including stabilising greenhouse-gas concentrations and mitigating emissions.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 85,
@@ -1028,8 +1196,10 @@
         "Jaintia Hills",
         "Garo Hills"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The drone station identified for Meghalaya in this question is in East Khasi Hills.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 86,
@@ -1040,8 +1210,10 @@
         "Japan",
         "The United Kingdom"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The QUAD comprises Australia, India, Japan and the United States; the United Kingdom is not a member.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 87,
@@ -1052,8 +1224,10 @@
         "23rd December, 2021",
         "25th December, 2021"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The James Webb Space Telescope launched on 25 December 2021.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 88,
@@ -1064,8 +1238,10 @@
         "ampere",
         "ohm"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Electrical resistance is measured in ohms (Ω).",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 89,
@@ -1076,8 +1252,10 @@
         "1962 in Jakarta",
         "1970 in New Delhi"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Men's hockey was introduced at the Asian Games in 1966, held in Bangkok.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 90,
@@ -1088,8 +1266,10 @@
         "The Treaty of Lahore",
         "None of the above"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The First Anglo-Sikh War ended with the Treaty of Lahore in 1846.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 91,
@@ -1100,8 +1280,10 @@
         "hockey",
         "cricket"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The Rangaswamy Cup is a trophy associated with Indian hockey.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 92,
@@ -1112,8 +1294,10 @@
         "Subansiri River",
         "Manas River"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The Dhola–Sadiya (Bhupen Hazarika Setu) bridge crosses the Lohit, a tributary of the Brahmaputra.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 93,
@@ -1124,8 +1308,10 @@
         "South Korea",
         "China"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "South Korea launched the first nationwide 5G mobile network.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 94,
@@ -1136,8 +1322,10 @@
         "Shri Narendra Modi",
         "Shri Amit Shah"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Amit Shah inaugurated the Greater Sohra Water Supply Scheme in Meghalaya.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 95,
@@ -1148,8 +1336,10 @@
         "2017",
         "2019"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "India's GST regime came into effect on 1 July 2017.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 96,
@@ -1160,8 +1350,10 @@
         "Amsterdam",
         "Berlin"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Among the listed choices, Birmingham is the intended answer for the early origin of lawn tennis in England.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 97,
@@ -1172,8 +1364,10 @@
         "Australia",
         "Egypt"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Australia introduced the Green Army environmental programme, launched in 2014 to engage young people in conservation and restoration work. The Australian Government's programme documents describe its environmental protection and habitat-restoration purpose.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 98,
@@ -1184,8 +1378,10 @@
         "INSAT",
         "STUDSAT"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "STUDSAT, launched in 2010, is commonly identified as India's first pico-satellite.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 99,
@@ -1196,8 +1392,10 @@
         "Big 4",
         "None of the above"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Brazil, Germany, India and Japan form the G4, which supports one another's bids for permanent UN Security Council seats.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 100,
@@ -1208,8 +1406,10 @@
         "creating mini forests in urban areas",
         "harvesting wind energy on coastal areas and sea surfaces"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The Miyawaki method creates dense, fast-growing mini-forests, commonly in urban areas.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 101,
@@ -1220,8 +1420,10 @@
         "Gujarat",
         "West Bengal"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Gujarat has India's longest coastline among the states.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 102,
@@ -1232,8 +1434,10 @@
         "Chandra Shekhar Azad",
         "Sir Muhammad Iqbal"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The slogan 'Inquilab Zindabad' was coined by Maulana Hasrat Mohani; Bhagat Singh later popularised it.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 103,
@@ -1244,8 +1448,10 @@
         "HSBC",
         "Bank of Baroda"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "HSBC introduced India's first ATM, in Mumbai, in 1987.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 104,
@@ -1256,8 +1462,10 @@
         "entomology",
         "epistemology"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Epistemology is the philosophical study of knowledge, its nature, sources and limits.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 105,
@@ -1268,8 +1476,10 @@
         "Smriti Mandhana",
         "Deepti Sharma"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Mithali Raj scored the first double century in women's Test cricket, making 214 against England in 2002.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 106,
@@ -1280,8 +1490,10 @@
         "Meghna Pant",
         "Chetan Bhagat"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The Little Book of Encouragement is by the Dalai Lama.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 107,
@@ -1292,8 +1504,10 @@
         "Jasmine",
         "Foxtail Orchid"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The state flower of Meghalaya is the Lady's Slipper Orchid.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 108,
@@ -1305,7 +1519,9 @@
         "ISRO"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The wording/category in the printed question does not support a single defensible answer: SpaceX is a private aerospace company, not a space agency, and the other listed agencies do not fit the stated civilian-mission wording unambiguously. This item is retained but not scored.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 109,
@@ -1316,8 +1532,10 @@
         "Kathak",
         "Kuchipudi"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Birju Maharaj was a renowned exponent of Kathak, a North Indian classical dance form.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 110,
@@ -1328,8 +1546,10 @@
         "Telegram",
         "Twitter"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Twitter launched Tip Jar to let users send money to selected accounts.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 111,
@@ -1340,8 +1560,10 @@
         "Madhya Pradesh",
         "Uttar Pradesh"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Uttar Pradesh was the first Indian state to present a paperless budget.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 112,
@@ -1352,8 +1574,10 @@
         "Japan",
         "India"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The United Kingdom (England) was the first country to authorise the Oxford–AstraZeneca COVID-19 vaccine.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 113,
@@ -1364,8 +1588,10 @@
         "Dr. A. P. J. Abdul Kalam",
         "Subhas Chandra Bose"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Parakram Diwas marks the birth anniversary of Subhas Chandra Bose, 23 January.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 114,
@@ -1376,8 +1602,10 @@
         "Odisha",
         "Madhya Pradesh"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The floating solar project on the Narmada referenced in the question was developed by Madhya Pradesh.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 115,
@@ -1388,8 +1616,10 @@
         "26th January",
         "12th January"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "National Youth Day in India is observed on 12 January, the birth anniversary of Swami Vivekananda.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 116,
@@ -1400,11 +1630,27 @@
         "Inauguration of Banaras Hindu University",
         "Rowlatt Satyagraha"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Gandhi's major public appearance in India in February 1916 was at the inauguration of Banaras Hindu University.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 117,
+      "text": "A wound watch spring has ____ energy.",
+      "options": [
+        "mechanical",
+        "kinetic",
+        "potential",
+        "light"
+      ],
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "A wound spring stores elastic potential energy. The energy is stored because the spring is deformed and can do work when released.",
+      "answerStatus": "independently_solved"
+    },
+    {
+      "number": 118,
       "text": "When water freezes, its density",
       "options": [
         "increases",
@@ -1412,11 +1658,13 @@
         "becomes zero",
         "remains constant"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Water expands when it freezes because ice forms an open crystal structure; therefore its density decreases.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 118,
+      "number": 119,
       "text": "The term URL used in internet technology stands for",
       "options": [
         "Unique Remote Locator",
@@ -1424,11 +1672,13 @@
         "Uniform Remote Locator",
         "Uniform Resource Locator"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "URL stands for Uniform Resource Locator, the address used to locate a resource on the internet.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 119,
+      "number": 120,
       "text": "India and Sri Lanka are divided by the",
       "options": [
         "Gibraltar Strait",
@@ -1436,11 +1686,13 @@
         "Palk Strait",
         "Hormuz Strait"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "India and Sri Lanka are separated by the Palk Strait.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 120,
+      "number": 121,
       "text": "Which of the following is correct regarding Gross Domestic Savings in India?",
       "options": [
         "Contribution of the Household Sector is the largest",
@@ -1448,11 +1700,13 @@
         "Contribution of the Corporate Sector is the largest",
         "Contribution of the Agricultural Sector is the largest"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "In India's national income accounts, the household sector has generally contributed the largest share of gross domestic savings.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 121,
+      "number": 122,
       "text": "Which of the following sports involves animals?",
       "options": [
         "Jallikattu",
@@ -1460,11 +1714,13 @@
         "Lagori",
         "Vallamkali"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Jallikattu is a traditional Tamil sport involving the handling of bulls.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 122,
+      "number": 123,
       "text": "'Sangai' festival is celebrated in which of the following Indian States?",
       "options": [
         "Manipur",
@@ -1472,11 +1728,13 @@
         "Nagaland",
         "Tripura"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The Sangai Festival is celebrated in Manipur. The festival is named after the endangered brow-antlered deer found there.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 123,
+      "number": 124,
       "text": "Avani Lekhara became the first Indian woman to win two Paralympic medals at the Tokyo Paralympics, 2020. Which of the following was her discipline?",
       "options": [
         "Badminton",
@@ -1484,11 +1742,13 @@
         "Table tennis",
         "Archery"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Avani Lekhara is a rifle shooter. At the Tokyo 2020 Paralympics she won medals in the 10 m air rifle and 50 m rifle events.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 124,
+      "number": 125,
       "text": "Chronologically arrange the following Indian-origin astronauts on the basis of their flying into space, starting with the first.",
       "options": [
         "Sunita Williams, Kalpana Chawla, Sirisha Bandla, Rakesh Sharma",
@@ -1496,11 +1756,13 @@
         "Rakesh Sharma, Sunita Williams, Kalpana Chawla, Sirisha Bandla",
         "Kalpana Chawla, Sirisha Bandla, Rakesh Sharma, Sunita Williams"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Rakesh Sharma flew into space in 1984, Kalpana Chawla in 1997, Sunita Williams in 2006 and Sirisha Bandla in 2021. Option B gives this chronological order.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 125,
+      "number": 126,
       "text": "In a line of 45 students, Amit is 10th from the left end and Mary is 15th from the right end. How many students are between Amit and Mary?",
       "options": [
         "25",
@@ -1508,11 +1770,13 @@
         "20",
         "21"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Mary is 15th from the right, so she is 31st from the left (45 − 15 + 1). The students strictly between positions 10 and 31 number 31 − 10 − 1 = 20; option C is correct.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 126,
+      "number": 127,
       "text": "Find the smaller angle made by an hour and minute hand at 10:20.",
       "options": [
         "170°",
@@ -1520,11 +1784,13 @@
         "120°",
         "145°"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "At 10:20, the minute hand is at 120° from 12. The hour hand is at 310° (10×30° + 20×0.5°). Their smaller separation is 170°.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 127,
+      "number": 128,
       "text": "If Sunita celebrated her wedding anniversary on Tuesday, 30th September, 1997, when will she celebrate her next wedding anniversary on the same day?",
       "options": [
         "Tuesday, 2003",
@@ -1532,12 +1798,14 @@
         "Tuesday, 2001",
         "Tuesday, 2002"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "30 September 1997 was Tuesday. After six years, 30 September 2003 was also Tuesday; the intervening leap year is accounted for in the weekday shift. Thus option A is correct.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 128,
-      "text": "Four metal rods of lengths 78 cm, 104 cm, 117 cm and 169 cm are to be cut into parts of equal length. Each part must be as long as possible. The maximum number of pieces that can be obtained will be",
+      "number": 129,
+      "text": "Four metal rods of lengths 78 cm, 100 cm, 117 cm and 169 cm are to be cut into parts of equal length. Each part must be as long as possible. The maximum number of pieces that can be obtained will be",
       "options": [
         "27",
         "13",
@@ -1545,10 +1813,12 @@
         "43"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "visually_verified",
+      "explanation": "The greatest common divisor of 78, 100, 117 and 169 is 1 cm, so the longest equal piece is 1 cm. The total number of pieces is 78 + 100 + 117 + 169 = 464. None of the printed options (27, 13, 36, 43) matches. The item is defective as printed and is retained unscored.",
+      "answerStatus": "unresolved"
     },
     {
-      "number": 129,
+      "number": 130,
       "text": "In the series given below, a number is missing. Find the missing number: 91, 73, ?, 43, 31, 21.",
       "options": [
         "65",
@@ -1556,12 +1826,14 @@
         "59",
         "45"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 1,
+      "transcriptionStatus": "visually_verified",
+      "answerStatus": "independently_solved",
+      "explanation": "The sequence decreases by consecutive even numbers: 18, 16, 14, 12 and 10. The missing term is 73 − 16 = 57."
     },
     {
-      "number": 130,
-      "text": "If in a certain code, E = 5, HOTEL = 12, then how will the word LAMB be represented?",
+      "number": 131,
+      "text": "If in a certain code, E = 5, HOTEL = 13, then how will the word LAMB be represented?",
       "options": [
         "28",
         "7",
@@ -1569,10 +1841,12 @@
         "26"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "transcriptionStatus": "visually_verified",
+      "explanation": "The source clearly prints HOTEL = 13. The apparent rule suggested by E = 5 and the final letter of HOTEL (L = 12) would not produce 13, and the corresponding final letter of LAMB is B = 2, which is not among the options. The examples do not establish a consistent coding rule, so the item is retained unscored.",
+      "answerStatus": "unresolved"
     },
     {
-      "number": 131,
+      "number": 132,
       "text": "Pointing to a man in a photograph, Nisha said, 'He is the brother of the daughter of the wife of my husband.' How is the man in the photograph related to Nisha?",
       "options": [
         "Son",
@@ -1580,11 +1854,13 @@
         "Husband",
         "Maternal uncle"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "independently_solved",
+      "explanation": "The wife of Nisha's husband is Nisha. The daughter of Nisha is her daughter; the brother of that daughter is Nisha's son."
     },
     {
-      "number": 132,
+      "number": 133,
       "text": "A tourist covers half of her journey by train at 50 km/h, half of the remainder by bus at 30 km/h and the rest by cycle at 10 km/h. The average speed of the tourist during the journey is",
       "options": [
         "35 km/h",
@@ -1593,10 +1869,12 @@
         "18 km/h"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "For total distance D, the journey time is D/100 + D/120 + D/40 = 13D/300 hours. Average speed is therefore 300/13 ≈ 23.08 km/h. No printed option gives this result exactly; 24 km/h is only a rounded approximation not specified in the question.",
+      "answerStatus": "unresolved"
     },
     {
-      "number": 133,
+      "number": 134,
       "text": "In a certain code, '253' means 'books are old', '546' means 'man is old' and '378' means 'buy good books'. What stands for 'are' in that code?",
       "options": [
         "6",
@@ -1604,11 +1882,13 @@
         "4",
         "5"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "In 253 and 546, the common digit 5 represents 'old'. In 253 and 378, the common digit 3 represents 'books'. The remaining digit 2 in 253 therefore represents 'are'.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 134,
+      "number": 135,
       "text": "Five friends are sitting on a bench. A is to the left of B but on the right of C. D is to the right of B but on the left of E. Who are sitting at the extremes of the bench?",
       "options": [
         "A and B",
@@ -1616,11 +1896,13 @@
         "B and D",
         "C and E"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The order from left to right is C–A–B–D–E. C is left of A, A is left of B, B is left of D, and D is left of E; the extremes are C and E.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 135,
+      "number": 136,
       "text": "A and B start walking from the same point. A goes North and covers 3 km, then turns right and covers 4 km. B goes West and covers 5 km and then turns right and covers 3 km. How far apart are they from each other?",
       "options": [
         "10 km",
@@ -1628,11 +1910,13 @@
         "8 km",
         "5 km"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "independently_solved",
+      "explanation": "A ends 4 km east and 3 km north of the start; B ends 5 km west and 3 km north. Their northings are equal, so the separation is 4+5=9 km."
     },
     {
-      "number": 136,
+      "number": 137,
       "text": "A, B, C, D, E, F, G and H are sitting around a circle facing the centre. H is fourth to the left of B and second to the right of F. A is third to the left of C, who is not an immediate neighbour of F. G is second to the left of A. D is second to the right of E. Who is on the immediate right of F?",
       "options": [
         "A",
@@ -1640,11 +1924,13 @@
         "G",
         "Cannot be determined"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Taking clockwise positions around the circle, the clues fix H four places to B's left, F two places to H's right, A three places to C's left, and G two places to A's left. The remaining D/E relation completes the arrangement; in every valid rotation, A is immediately to F's right.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 137,
+      "number": 138,
       "text": "Find the wrong number in the following number series: 72, 136, 168, 184, 192, 194, 198.",
       "options": [
         "198",
@@ -1652,11 +1938,13 @@
         "192",
         "136"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The intended successive increments halve: +64, +32, +16, +8, +4, +2. After 192 the next term should be 196, not 194; hence 194 is the wrong number.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 138,
+      "number": 139,
       "text": "Find the wrong number in the following number series: 21, 30, 37, 55, 85, 131, 197.",
       "options": [
         "131",
@@ -1665,10 +1953,12 @@
         "30"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The sequence 21, 30, 37, 55, 85, 131, 197 does not establish a single standard progression that uniquely identifies one listed wrong term. Without a defensible rule, it is retained unscored.",
+      "answerStatus": "unresolved"
     },
     {
-      "number": 139,
+      "number": 140,
       "text": "The sum of the ages of a daughter and mother is 56 years. After four years, the age of the mother will be three times the age of the daughter. What is the age of the daughter and mother respectively?",
       "options": [
         "12 years, 41 years",
@@ -1676,11 +1966,13 @@
         "12 years, 44 years",
         "21 years, 42 years"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Let the daughter's age be x and the mother's age be y. x+y=56 and y+4=3(x+4), giving x=12 and y=44.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 140,
+      "number": 141,
       "text": "Father is aged three times more than his son Ronald. After 8 years, he would be two and a half times Ronald's age. After another 16 years, how many times would he be of Ronald's age?",
       "options": [
         "2 times",
@@ -1689,10 +1981,12 @@
         "3 times"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The phrase 'three times more than' can mean either three times the son's age or three times the son's age in addition to it. These interpretations produce different results; the wording does not specify which is intended.",
+      "answerStatus": "unresolved"
     },
     {
-      "number": 141,
+      "number": 142,
       "text": "A total of 324 notes comprising ₹20 and ₹50 denominations make a sum of ₹12,450. The total number of ₹20 notes is",
       "options": [
         "144",
@@ -1700,12 +1994,14 @@
         "110",
         "125"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Let x be the number of ₹20 notes and y the number of ₹50 notes. x+y=324 and 20x+50y=12,450; solving gives x=125.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 142,
-      "text": "Select the correct combination of mathematical signs to replace the '*' signs and balance the following equation (symbols as printed in source).",
+      "number": 143,
+      "text": "Select the correct combination of mathematical signs to replace the '*' signs and balance the following equation: 8 * 8 * 1 * 7 = 8.",
       "options": [
         "× + +",
         "+ + ×",
@@ -1713,10 +2009,12 @@
         "+ × +"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "transcriptionStatus": "visually_verified",
+      "explanation": "The source options visibly print × + +; + + ×; + × +; + × +. Under standard operator precedence, these give 72, 23, 23 and 23 respectively, not 8. The last two options are also duplicates. No printed option balances the equation, so the item is defective and retained unscored.",
+      "answerStatus": "unresolved"
     },
     {
-      "number": 143,
+      "number": 144,
       "text": "Johnny walked 25 m towards South. Then he turned to his left and walked 20 m. He then turned to his left and walked 25 m. He again turned to his right and walked 15 m. At what distance is he from his starting point and in which direction?",
       "options": [
         "35 m, East",
@@ -1724,11 +2022,13 @@
         "40 m, East",
         "60 m, North"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Johnny's southward and northward 25 m movements cancel. He finishes 20+15=35 m east of the starting point.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 144,
+      "number": 145,
       "text": "Given below are two statements followed by two conclusions. Consider the statements true even if they seem to be at variance with commonly known facts. Statements: I. Health Insurance in India caters only to the rich. II. Health Insurance Sector should be regularized. Conclusions: I. Health Insurance Sector should be nationalized. II. Health Insurance is not required for the poor. Which conclusion follows?",
       "options": [
         "Neither conclusion I nor II follows",
@@ -1736,11 +2036,13 @@
         "Only conclusion II follows",
         "Either conclusion I or II follows"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Neither conclusion follows. The statements say that health insurance in India caters only to the rich and that the sector should be regularised. They do not imply that the sector should be nationalised, nor that poor people do not need health insurance.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 145,
+      "number": 146,
       "text": "Given below are three statements followed by two conclusions. Statements: I. All shoes are pens. II. Some pens are razors. III. Some razors are desks. Conclusions: I. Some desks are shoes. II. Some razors are shoes. Which conclusion(s) follow?",
       "options": [
         "Only conclusion I follows",
@@ -1748,11 +2050,13 @@
         "Neither conclusion I nor II follows",
         "Both conclusion I and II follow"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The premises say all shoes are pens, some pens are razors, and some razors are desks. They do not force either a desk or a razor to be a shoe, so neither conclusion follows.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 146,
+      "number": 147,
       "text": "Danny introduced Wilburn as the son of the only brother of his father's wife. How is Wilburn related to Danny?",
       "options": [
         "Cousin",
@@ -1760,11 +2064,13 @@
         "Son-in-law",
         "Uncle"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The only brother of Danny's father's wife is the brother of Danny's mother. His son Wilburn is Danny's cousin.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 147,
+      "number": 148,
       "text": "Select the related letters from the given alternatives: Bbc : cBB :: Llm : ?",
       "options": [
         "mlM",
@@ -1772,11 +2078,13 @@
         "MLm",
         "mLL"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The pattern reverses the order and changes the initial lower-case letters to capitals: Bbc becomes cBB, so Llm becomes mLL.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 148,
+      "number": 149,
       "text": "If 1st January is a Friday, then what is the first day of the month of March in a leap year?",
       "options": [
         "Tuesday",
@@ -1784,34 +2092,86 @@
         "Saturday",
         "Monday"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
-    },
-    {
-      "number": 149,
-      "text": "Which is the smallest in value among the following numbers? (Superscript notation in the scan is unclear.)",
-      "options": [
-        "2250",
-        "3150",
-        "5100",
-        "4200"
-      ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "If 1 January is Friday in a leap year, 1 March falls 60 days later. Sixty days is four days after Friday, giving Tuesday.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 150,
-      "text": "Which is the smallest in value among the following numbers? (The superscript notation is unclear in the source scan.)",
+      "text": "Which is the smallest in value among the following numbers?",
       "options": [
         "2²⁵⁰",
         "3¹⁵⁰",
         "5¹⁰⁰",
         "4²⁰⁰"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_check"
+      "answerIndex": 2,
+      "transcriptionStatus": "visually_verified",
+      "explanation": "The printed numbers are 2^250, 3^150, 5^100 and 4^200. Compare their natural logarithms: 250 ln 2 ≈ 173.29, 150 ln 3 ≈ 164.79, 100 ln 5 ≈ 160.94, and 200 ln 4 ≈ 277.26. Since 100 ln 5 is the smallest, 5^100 (option C) has the smallest value.",
+      "answerStatus": "independently_solved"
     }
   ],
+  "answerKeyStatus": "compared_official_key_with_disputed_items",
+  "answerKeySource": "https://mpsc.meghalaya.gov.in/answerkeys/anskey%20LDA%20Oct%202023.pdf",
+  "answerKeyDate": "2024-12-19",
+  "answerKeyDocumentNumber": "MPSC-ExC/100/AKP/2024/51",
+  "answerKeyComparison": {
+    "method": "Official Series I key checked separately against independent solutions; the copyrighted answer table is not reproduced.",
+    "clearDisagreements": [
+      {
+        "question": 37,
+        "issue": "Official key and independent grammar assessment differ; retained independent answer pending review."
+      },
+      {
+        "question": 40,
+        "issue": "Official key and independent grammar assessment differ; all three printed sentences appear grammatical."
+      },
+      {
+        "question": 41,
+        "issue": "Official key and independent grammar assessment differ; all three printed sentences appear grammatical."
+      },
+      {
+        "question": 49,
+        "issue": "Official key differs; all three printed sentence forms appear grammatical."
+      },
+      {
+        "question": 127,
+        "issue": "Official key conflicts with the clock-angle calculation; at 10:20 the smaller angle is 170 degrees."
+      },
+      {
+        "question": 145,
+        "issue": "Official key conflicts with the syllogism assessment; neither conclusion follows from the two statements."
+      }
+    ],
+    "officialKeyOptionsForUnscoredItems": [
+      131,
+      133,
+      139,
+      141,
+      143
+    ],
+    "note": "Unscored questions remain unscored where the printed wording, data or options do not support a defensible unique answer. The official key is not treated as proof that a defective item is sound."
+  },
+  "unscoredQuestions": [
+    7,
+    9,
+    10,
+    14,
+    16,
+    26,
+    46,
+    60,
+    68,
+    108,
+    129,
+    131,
+    133,
+    139,
+    141,
+    143
+  ],
+  "unscoredQuestionCount": 16,
   "marksPerQuestion": 2,
   "fullMarks": 300,
   "durationMinutes": 150,
