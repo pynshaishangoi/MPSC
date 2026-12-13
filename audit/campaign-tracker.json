@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "campaign": "MPSC Smart Study Hub — original practice question ramp-up",
-  "updatedDate": "2026-12-03",
+  "updatedDate": "2026-12-13",
   "repository": "pynshaishangoi/MPSC",
   "repositoryVisibility": "public",
   "mainShaAtAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
@@ -2503,5 +2503,80 @@
     "pagesWorkflowRunId": 47029529274,
     "pagesWorkflowStatus": "success",
     "pagesWorkflowConclusion": "success"
+  },
+  "latestPreflight": {
+    "date": "2026-12-13",
+    "status": "blocked-no-production",
+    "target": 150,
+    "startingActiveQuestions": 1413,
+    "draftedCandidates": 0,
+    "validatedQuestions": 0,
+    "mergedQuestions": 0,
+    "activeUniqueAdditions": 0,
+    "rejectedCandidates": 0,
+    "targetAchievementRate": 0,
+    "exactFingerprintDuplicateClusters": 11,
+    "exactFingerprintDuplicateRecords": 22,
+    "duplicateGroups": [
+      [
+        52,
+        1004
+      ],
+      [
+        54,
+        109
+      ],
+      [
+        61,
+        107
+      ],
+      [
+        81,
+        106
+      ],
+      [
+        101,
+        1001
+      ],
+      [
+        118,
+        169
+      ],
+      [
+        140,
+        199
+      ],
+      [
+        184,
+        5088
+      ],
+      [
+        6137,
+        6206
+      ],
+      [
+        6159,
+        6207
+      ],
+      [
+        6215,
+        7106
+      ]
+    ],
+    "normalizedStemOnlyClustersForReview": 35,
+    "archiveFilesRetrieved": 0,
+    "archiveFilesExpected": 23,
+    "archiveParityVerified": false,
+    "officialPyqCorpusReconciled": false,
+    "fullSemanticComparisonCompleted": false,
+    "dedupGatePassed": false,
+    "sourceGatePassed": false,
+    "repositoryGatePassed": true,
+    "mergeGatePassed": false,
+    "targetGatePassed": false,
+    "nextDailyTarget": 150,
+    "activeBankBlobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
+    "buildMarker": "2026-12-11-september-meghalaya-current-affairs",
+    "notes": "Re-parsed the complete embedded Q array from main index.html. Confirmed 1,413 records, 1,413 unique IDs, and zero schema defects for non-empty stems, four options and valid answer indices. Independently recomputed exact fingerprints from normalized stem, sorted normalized options and answer index; found 11 exact duplicate clusters (22 records). Also identified 35 normalized-stem-only clusters for further manual review; these are not all asserted to be duplicates. No candidates drafted because the full 23-file archive and 19-file PYQ corpus were not retrieved/reconciled in this run. No question content changed. Live Pages content not independently verified."
   }
 }
