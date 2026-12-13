@@ -23,7 +23,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "The conventional expression is “wallow in the mud”; the definite article is used with the familiar substance in this expression.",
-      "answerStatus": "independently_solved"
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 2,
@@ -34,10 +35,11 @@
         "to",
         "into"
       ],
-      "answerIndex": 3,
+      "answerIndex": null,
       "transcriptionStatus": "visually_checked_against_source",
-      "explanation": "“Welcome someone into a place” means receive or admit them inside; “into” is the natural preposition here.",
-      "answerStatus": "independently_solved"
+      "explanation": "Both “welcome the students to the school” and “welcome the students into the school” are grammatical constructions with slightly different emphasis. The sentence supplies no context to select one uniquely.",
+      "answerStatus": "unscored_ambiguous_or_defective",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 3,
@@ -51,7 +53,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "“Eggs” is an uncountable/general food reference in this context; the zero article expresses eating eggs generally.",
-      "answerStatus": "independently_solved"
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 4,
@@ -65,7 +68,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "“A lot of” is the correct quantifier with the plural count noun “things.”",
-      "answerStatus": "independently_solved"
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 5,
@@ -79,7 +83,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "“Members” is plural, so the simple-present verb takes the base form “meet.”",
-      "answerStatus": "independently_solved"
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 6,
@@ -93,7 +98,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "The idiom is “of … stock,” meaning belonging to a particular ancestry or origin.",
-      "answerStatus": "independently_solved"
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 7,
@@ -107,7 +113,8 @@
       "answerIndex": null,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "Both “surprised” and “amazed” are grammatically and semantically suitable after “was”; the sentence gives no context that distinguishes them, so the item has no unique answer.",
-      "answerStatus": "unscored_ambiguous_or_defective"
+      "answerStatus": "unscored_ambiguous_or_defective",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 8,
@@ -121,7 +128,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "The singular subject “event” takes “has”; the present perfect is appropriate with “never … before.”",
-      "answerStatus": "independently_solved"
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 9,
@@ -135,7 +143,8 @@
       "answerIndex": null,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "“Incomparable,” “unparalleled,” “outstanding,” and “unmatched” can all describe exceptional beauty. The wording does not establish one uniquely correct option.",
-      "answerStatus": "unscored_ambiguous_or_defective"
+      "answerStatus": "unscored_ambiguous_or_defective",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 10,
@@ -149,7 +158,8 @@
       "answerIndex": null,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "“Since morning” calls for a continuing perfect construction such as “have been waiting.” That form is absent; none of the four printed options completes the sentence correctly.",
-      "answerStatus": "unscored_ambiguous_or_defective"
+      "answerStatus": "unscored_ambiguous_or_defective",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 11,
@@ -163,7 +173,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "“Dive into the sea” is the standard construction when describing movement from the surface to within the water.",
-      "answerStatus": "independently_solved"
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 12,
@@ -177,7 +188,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "The concert ended before the children were already asleep; past perfect “had been” marks the earlier state.",
-      "answerStatus": "independently_solved"
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 13,
@@ -191,7 +203,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "The contrast is that the judge felt pity despite being hard-hearted; option C supplies the required contrasting circumstance.",
-      "answerStatus": "independently_solved"
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 14,
@@ -205,7 +218,8 @@
       "answerIndex": null,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "Both “loudly” and “wildly” can naturally describe cheering after a goal. Without a more specific context, the item permits more than one answer.",
-      "answerStatus": "unscored_ambiguous_or_defective"
+      "answerStatus": "unscored_ambiguous_or_defective",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 15,
@@ -219,7 +233,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "A positive statement with “have” takes the negative question tag “haven’t you?”",
-      "answerStatus": "independently_solved"
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 16,
@@ -230,10 +245,11 @@
         "have shown up",
         "are showing up"
       ],
-      "answerIndex": 1,
+      "answerIndex": null,
       "transcriptionStatus": "visually_checked_against_source",
-      "explanation": "“Neither of the candidates” is singular in formal agreement, but the past-tense “showed up” is the only option that fits a completed event without adding context.",
-      "answerStatus": "independently_solved"
+      "explanation": "The sentence has no time marker. “Shows up” is possible for a general statement and “showed up” is possible for a completed past event; the printed wording does not establish the intended tense.",
+      "answerStatus": "unscored_ambiguous_or_defective",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 17,
@@ -247,7 +263,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "The conventional phrase is “food and lodging”; “fooding” and the other options are not standard in this expression.",
-      "answerStatus": "independently_solved"
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 18,
@@ -261,7 +278,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "The sentence states a general fact, so the simple present “is” is the best choice.",
-      "answerStatus": "independently_solved"
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 19,
@@ -275,7 +293,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "“Climate” is singular and the change is relevant to the present; the present perfect “has changed” is required.",
-      "answerStatus": "independently_solved"
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 20,
@@ -289,7 +308,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "Without freedom, democracy loses its essential meaning; “meaningless” completes the statement.",
-      "answerStatus": "independently_solved"
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 21,
@@ -303,7 +323,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "“A man on a mission” describes someone intensely committed to a task, matching the stated passion.",
-      "answerStatus": "independently_solved"
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 22,
@@ -317,7 +338,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "“Who” is singular here and asks about a person’s willingness; the correct form is “wants.”",
-      "answerStatus": "independently_solved"
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 23,
@@ -331,7 +353,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "The sentence presents two alternatives: eat at the café or order takeout.",
-      "answerStatus": "independently_solved"
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 24,
@@ -345,7 +368,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "visually_checked_against_source",
       "explanation": "“Where everyone failed” identifies the situation or place in which she succeeded; “where” completes the contrast idiomatically.",
-      "answerStatus": "independently_solved"
+      "answerStatus": "independently_solved",
+      "explanationStatus": "independently_written"
     },
     {
       "number": 25,
