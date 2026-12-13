@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-13",
+  "repository": "pynshaishangoi/MPSC",
+  "visibility": "public",
+  "source": {
+    "path": "index.html",
+    "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
+    "buildMarker": "2026-12-11-september-meghalaya-current-affairs",
+    "canonicalEmbeddedBank": true
+  },
+  "counts": {
+    "activeRecords": 1413,
+    "uniqueIds": 1413,
+    "schemaDefects": 0,
+    "categoryDistribution": {
+      "Polity": 131,
+      "Meghalaya GK": 102,
+      "English": 108,
+      "History": 86,
+      "Science": 88,
+      "Economy": 87,
+      "Geography": 86,
+      "Aptitude": 30,
+      "Environment": 67,
+      "Officer Technical": 17,
+      "English • PYQ": 81,
+      "Environment • PYQ": 2,
+      "Geography • PYQ": 7,
+      "Economy • PYQ": 3,
+      "History • PYQ": 7,
+      "Polity • PYQ": 2,
+      "Science • PYQ": 7,
+      "Aptitude • PYQ": 2,
+      "Arithmetic": 197,
+      "GST / Inspector of Taxes": 100,
+      "General Science": 11,
+      "Reasoning": 60,
+      "Computer": 63,
+      "Static GK": 3,
+      "Current Affairs": 63,
+      "Art & Culture": 1,
+      "International Organisations": 1,
+      "Books & Authors": 1
+    }
+  },
+  "exactFingerprintMethod": "Unicode NFKD; lowercase; strip diacritics; replace non-alphanumeric runs with spaces; compare normalized stem, sorted normalized four-option set and answer index.",
+  "exactDuplicateClusters": [
+    [
+      52,
+      1004
+    ],
+    [
+      54,
+      109
+    ],
+    [
+      61,
+      107
+    ],
+    [
+      81,
+      106
+    ],
+    [
+      101,
+      1001
+    ],
+    [
+      118,
+      169
+    ],
+    [
+      140,
+      199
+    ],
+    [
+      184,
+      5088
+    ],
+    [
+      6137,
+      6206
+    ],
+    [
+      6159,
+      6207
+    ],
+    [
+      6215,
+      7106
+    ]
+  ],
+  "exactDuplicateClusterCount": 11,
+  "recordsInExactDuplicateClusters": 22,
+  "normalizedStemOnlyClustersForReview": 35,
+  "archiveScope": {
+    "expectedFiles": 23,
+    "retrievedFiles": 0,
+    "recordsPreviouslyReported": 821,
+    "parityVerified": false
+  },
+  "officialPyqScope": {
+    "expectedFiles": 19,
+    "retrievedFiles": 0,
+    "recordsPreviouslyReported": 2572,
+    "reconciled": false
+  },
+  "semanticComparison": {
+    "completed": false,
+    "unresolved": "not assessed"
+  },
+  "production": {
+    "target": 150,
+    "drafted": 0,
+    "validated": 0,
+    "rejected": 0,
+    "merged": 0,
+    "netNewAdditions": 0
+  },
+  "ramp": {
+    "previousCompletedTarget": 150,
+    "previousCompletedResult": 7,
+    "previousAchievementRate": 0.0466666667,
+    "nextTarget": 150,
+    "reason": "Previous completed run achieved 7/150 (4.67%); current full dedup/source gates also remain incomplete."
+  },
+  "examTracksCovered": [],
+  "subjectsAdded": [],
+  "repositoryTests": {
+    "run": false,
+    "reason": "Audit-only change; no question content changed."
+  },
+  "pullRequest": {
+    "status": "to be created",
+    "branch": "audit/2026-12-13-daily-preflight"
+  },
+  "liveDeployment": {
+    "verified": false,
+    "reason": "Live GitHub Pages URL/build marker not independently verified."
+  },
+  "historicalClusters": {
+    "activeNormalizedStemClusters": 35,
+    "pyqNormalizedStemClusters": 158,
+    "activeToPyqExactStemClusters": 68,
+    "note": "Historical counts carried forward from the last recorded full audit; not recomputed today."
+  }
+}
