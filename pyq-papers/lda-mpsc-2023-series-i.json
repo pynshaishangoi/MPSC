@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Q1–150 first-pass transcription retained. Q25 has now been visually verified against the original Library PDF. Q21–50 independently solved with explanations in this revision; remaining questions are still pending review.",
+  "transcriptionNote": "Q1–150 first-pass transcription retained. Q25 verified from original PDF; Q21–50 and Q51–75 now have independent answers and explanations. Q60 is explicitly unscored because the correct adjective is absent from the options.",
   "questions": [
     {
       "number": 1,
@@ -680,8 +680,10 @@
         "a coward",
         "a warmonger"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "A “snake in the grass” is a concealed enemy or treacherous person who appears trustworthy. “A hidden enemy” is the closest option.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 52,
@@ -692,8 +694,10 @@
         "enjoy without paying",
         "absolve yourself of guilt"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The proverb means that one cannot enjoy two mutually incompatible advantages; the closest paraphrase is “have it both ways.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 53,
@@ -704,8 +708,10 @@
         "slapped",
         "doomed"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "To “wipe the nose” of someone in this idiom means to cheat or deceive that person.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 54,
@@ -716,8 +722,10 @@
         "played falsely with others",
         "spend lavishly"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Play ducks and drakes with” property means to squander or spend it recklessly.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 55,
@@ -728,8 +736,10 @@
         "starting a new business",
         "keeping himself busy"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Rest on one's oars” means to stop making an effort after work or achievement; “resting after hard work” is the closest option.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 56,
@@ -740,8 +750,10 @@
         "malleable",
         "potable"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Malleable” means capable of being shaped or moulded into a desired form.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 57,
@@ -752,8 +764,10 @@
         "mouthful",
         "luscious"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Luscious” describes food that is richly pleasant or appetising to taste.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 58,
@@ -764,8 +778,10 @@
         "terrorist",
         "militant"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "An anarchist opposes imposed authority or government control, which best matches the definition given.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 59,
@@ -776,8 +792,10 @@
         "imperishable",
         "omnipotent"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Imperishable” means not liable to perish or be destroyed by the passage of time.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 60,
@@ -789,31 +807,37 @@
         "vacillating"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "verified_from_source",
+      "explanation": "The definition describes something heterogeneous, but the only related printed option is the noun “heterogeneity.” The required adjective is absent, so none of the four options correctly completes the definition.",
+      "answerStatus": "unscored_defective_options"
     },
     {
       "number": 61,
-      "text": "Punctilious (word appears OCR-corrupted in the source)",
+      "text": "Punctilious",
       "options": [
         "careless",
         "apathetic",
         "tardy",
         "meticulous"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_check"
+      "answerIndex": 3,
+      "transcriptionStatus": "verified_from_source",
+      "explanation": "“Punctilious” means very careful about detail and correct conduct; “meticulous” is its closest synonym.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 62,
-      "text": "Mendacious (word appears OCR-corrupted in the source)",
+      "text": "Mendacious",
       "options": [
         "broken",
         "truthful",
         "deceitful",
         "veracity"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_check"
+      "answerIndex": 2,
+      "transcriptionStatus": "verified_from_source",
+      "explanation": "“Mendacious” means lying or untruthful; “deceitful” is the closest synonym.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 63,
@@ -824,8 +848,10 @@
         "improve",
         "dissemble"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Ameliorate” means to make something better or improve it.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 64,
@@ -836,8 +862,10 @@
         "degrading",
         "thorough"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Cursory” means quick and not thorough; “casual” is the closest option among those supplied.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 65,
@@ -848,8 +876,10 @@
         "corrupt",
         "accuse"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "To “implicate” someone is to involve that person in an act or matter, especially one that may be wrongful.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 66,
@@ -860,8 +890,10 @@
         "kind",
         "prejudiced"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Selfless” is the direct antonym of “selfish”: it describes concern for others rather than oneself.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 67,
@@ -872,8 +904,10 @@
         "difficult",
         "easy"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Uncomfortable” is the direct opposite of “comfortable.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 68,
@@ -884,8 +918,10 @@
         "trivial",
         "not needed"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Trivial” means insignificant or unimportant, so it is the antonym of “important.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 69,
@@ -896,8 +932,10 @@
         "overestimate",
         "appreciate"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "To “overestimate” is to judge something as greater than it is; it is the opposite of “underestimate.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 70,
@@ -908,8 +946,10 @@
         "bad",
         "dying"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Thriving” means flourishing or prospering, the opposite of “decayed.”",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 71,
@@ -920,8 +960,10 @@
         "a place to populate",
         "an influence"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "In the passage, the home is described as the place where values and character are formed. “A formative space” best conveys “breeding place” in this context.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 72,
@@ -932,8 +974,10 @@
         "coerce",
         "spoil"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "To “pander” to someone's whims is to give in to or indulge that person's demands.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 73,
@@ -944,8 +988,10 @@
         "effect",
         "reason"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "A “symptom” is an observable sign or indication of a condition.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 74,
@@ -956,8 +1002,10 @@
         "the neighbourhood",
         "the greater community"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Society at large” means the wider or greater community, not just one family or neighbourhood.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 75,
@@ -968,8 +1016,10 @@
         "stylish life",
         "lifetime"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Lifestyle” means a person's characteristic way of living; “way of life” is the direct equivalent.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 76,
