@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-15",
+  "repository": "pynshaishangoi/MPSC",
+  "visibility": "public",
+  "mainSha": "c298e753fa0989493dd55f8d568bd723c554d38e",
+  "canonical": {
+    "path": "index.html",
+    "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
+    "buildMarker": "2026-12-11-september-meghalaya-current-affairs",
+    "embeddedQuestionCount": 1413,
+    "uniqueIds": 1413,
+    "duplicateIds": 0,
+    "schemaDefects": 0,
+    "dashboardCountUsesQLength": true
+  },
+  "inventory": {
+    "questionBatchFilesListed": 23,
+    "questionBatchFilesContentRetrieved": 23,
+    "archiveRecordsPreviouslyReported": 821,
+    "archiveParityVerified": false,
+    "pyqDirectoryEntries": 21,
+    "pyqQuestionDataFilesListed": 19,
+    "pyqFilesContentRetrieved": 19,
+    "pyqRecordsPreviouslyReported": 2572,
+    "pyqReconciled": false,
+    "archiveRecordsFetched": 821,
+    "archiveStemAndOptionMatchesToCanonical": 821,
+    "archiveFullFieldParityVerified": false,
+    "archiveIdParityAcrossAllFilesVerified": false,
+    "archiveInternalStemOptionDuplicateKeysObservedInFirst11Files": 4,
+    "pyqRecordsFetched": 2572,
+    "pyqRecordsWithAnswerIndex": 413,
+    "pyqRecordsWithoutAnswerIndex": 2159,
+    "pyqStemOptionDuplicateClusters": 151,
+    "pyqDuplicateExtraRecords": 153,
+    "pyqStemOptionMatchesToActiveBank": 68,
+    "note": "All 23 archive files and all 19 PYQ question-data files were fetched and parsed. Archive records matched active records by normalized stem plus unordered option set (821/821); full field/ID parity and cross-file archive ID intersection were not completed. PYQ comparison found 151 repeated normalized stem+option clusters (153 extra records), including expected partial/full transcription overlaps; semantic classification is still pending."
+  },
+  "duplicateAudit": {
+    "exactActiveDuplicateClusters": 17,
+    "recordsInExactClusters": 35,
+    "normalizedStemOnlyClustersForReview": 35,
+    "semanticComparisonCompleted": false,
+    "exactClusterPairs": [
+      [
+        11,
+        4007
+      ],
+      [
+        27,
+        5082
+      ],
+      [
+        32,
+        110
+      ],
+      [
+        52,
+        1004
+      ],
+      [
+        54,
+        109
+      ],
+      [
+        61,
+        107
+      ],
+      [
+        81,
+        106
+      ],
+      [
+        101,
+        1001
+      ],
+      [
+        118,
+        169
+      ],
+      [
+        140,
+        199
+      ],
+      [
+        184,
+        5088
+      ],
+      [
+        4006,
+        6102
+      ],
+      [
+        4018,
+        5030,
+        5076
+      ],
+      [
+        6137,
+        6206
+      ],
+      [
+        6151,
+        6224
+      ],
+      [
+        6159,
+        6207
+      ],
+      [
+        6215,
+        7106
+      ]
+    ],
+    "note": "Fresh re-run on the current main index found 17 exact stem/option/answer clusters (35 records), not the 11 clusters carried forward from 13 December. Six additional clusters were missed by the prior carried-forward report. No questions were deleted or changed.",
+    "pyqStemOptionDuplicateClusters": 151,
+    "pyqDuplicateExtraRecords": 153,
+    "activeToPyqStemOptionMatches": 68,
+    "exactMethod": "Fresh 15 December comparison: NFKD, lowercase, strip diacritics, normalize non-alphanumeric runs; exact key = normalized stem + sorted normalized four-option set + normalized correct-answer text. This is stricter than ID uniqueness.",
+    "previousAuditClustersCarriedForward": 11,
+    "newlyDetectedClusters": 6
+  },
+  "production": {
+    "target": 150,
+    "startingActiveQuestions": 1413,
+    "draftedCandidates": 0,
+    "validatedQuestions": 0,
+    "rejectedCandidates": 0,
+    "mergedQuestions": 0,
+    "activeUniqueAdditions": 0,
+    "endingActiveQuestions": 1413,
+    "subjectsCovered": [],
+    "examTracksCovered": [],
+    "exactCandidateCollisions": 0,
+    "nearSemanticCandidateCollisions": 0,
+    "candidateCollisionChecksPerformed": false,
+    "sourceCorpusRetrieved": true,
+    "sourceCorpusRecords": {
+      "active": 1413,
+      "archives": 821,
+      "pyq": 2572
+    }
+  },
+  "ramp": {
+    "previousCompletedRun": {
+      "date": "2026-11-24",
+      "target": 130,
+      "validated": 118,
+      "merged": 118,
+      "achievementRate": 0.9076923076923077,
+      "qualityGatePassed": true,
+      "dedupGatePassed": true,
+      "sourceGatePassed": true,
+      "repositoryGatePassed": true,
+      "mergeGatePassed": true,
+      "nextTarget": 150,
+      "pullRequest": 121,
+      "mergeCommitSha": "b4b0f6701b5b9f8782aaa62aee8d0455b3a742ab"
+    },
+    "currentRunAchievement": 0,
+    "nextTarget": 150,
+    "reason": "The last completed production run was 24 November: 118/130 (90.77%) with all recorded gates passed, so the target advanced to 150. Today's target remains 150. All archive and PYQ files were fetched, but full record parity and semantic review of 151 PYQ stem+option collision clusters remain incomplete; no candidates were drafted."
+  },
+  "repositoryValidation": {
+    "pullRequest": 143,
+    "branch": "audit/2026-12-13-daily-preflight",
+    "workflowRun": 49061921296,
+    "workflowConclusion": "success",
+    "auditOnly": true,
+    "merged": false
+  },
+  "liveDeployment": {
+    "verified": false,
+    "reason": "GitHub Pages URL could not be fetched by the available public web client; live build marker is unverified."
+  },
+  "blockers": [
+    "All 23 archive files were fetched (821 records), but only normalized stem plus unordered-option parity against the canonical bank was checked; full record/ID parity remains unverified.",
+    "All 19 PYQ files were fetched (2,572 records); 151 repeated stem+option clusters (153 extra records) require classification, including expected partial/full overlaps.",
+    "Semantic comparison and manual review of the complete source corpus remain incomplete.",
+    "No candidates were drafted or published.",
+    "Fresh active-bank fingerprinting found 17 exact duplicate clusters (35 records), six more clusters than the 13 December carried-forward count; all require source review before any cleanup."
+  ],
+  "cumulativeUniqueAdditionsSinceRampStart": 532,
+  "remainingTo10000": 8587
+}
