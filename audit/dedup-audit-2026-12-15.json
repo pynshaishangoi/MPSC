@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-15",
+  "repository": "pynshaishangoi/MPSC",
+  "visibility": "public",
+  "mainSha": "c298e753fa0989493dd55f8d568bd723c554d38e",
+  "canonical": {
+    "path": "index.html",
+    "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
+    "buildMarker": "2026-12-11-september-meghalaya-current-affairs",
+    "embeddedQuestionCount": 1413,
+    "uniqueIds": 1413,
+    "duplicateIds": 0,
+    "schemaDefects": 0,
+    "dashboardCountUsesQLength": true
+  },
+  "inventory": {
+    "questionBatchFilesListed": 23,
+    "questionBatchFilesContentRetrieved": 0,
+    "archiveRecordsPreviouslyReported": 821,
+    "archiveParityVerified": false,
+    "pyqDirectoryEntries": 21,
+    "pyqQuestionDataFilesListed": 19,
+    "pyqFilesContentRetrieved": 0,
+    "pyqRecordsPreviouslyReported": 2572,
+    "pyqReconciled": false
+  },
+  "duplicateAudit": {
+    "exactActiveDuplicateClusters": 11,
+    "recordsInExactClusters": 22,
+    "normalizedStemOnlyClustersForReview": 35,
+    "semanticComparisonCompleted": false,
+    "exactClusterPairs": [
+      [
+        52,
+        1004
+      ],
+      [
+        54,
+        109
+      ],
+      [
+        61,
+        107
+      ],
+      [
+        81,
+        106
+      ],
+      [
+        101,
+        1001
+      ],
+      [
+        118,
+        169
+      ],
+      [
+        140,
+        199
+      ],
+      [
+        184,
+        5088
+      ],
+      [
+        6137,
+        6206
+      ],
+      [
+        6159,
+        6207
+      ],
+      [
+        6215,
+        7106
+      ]
+    ],
+    "note": "The 11 exact clusters and 35 normalized-stem-only clusters are carried forward from the 13 December audit; not independently recalculated in this run."
+  },
+  "production": {
+    "target": 150,
+    "startingActiveQuestions": 1413,
+    "draftedCandidates": 0,
+    "validatedQuestions": 0,
+    "rejectedCandidates": 0,
+    "mergedQuestions": 0,
+    "activeUniqueAdditions": 0,
+    "endingActiveQuestions": 1413,
+    "subjectsCovered": [],
+    "examTracksCovered": [],
+    "exactCandidateCollisions": 0,
+    "nearSemanticCandidateCollisions": 0,
+    "candidateCollisionChecksPerformed": false
+  },
+  "ramp": {
+    "previousCompletedRun": {
+      "date": "2026-11-24",
+      "target": 130,
+      "validated": 118,
+      "merged": 118,
+      "achievementRate": 0.9076923076923077,
+      "qualityGatePassed": true,
+      "dedupGatePassed": true,
+      "sourceGatePassed": true,
+      "repositoryGatePassed": true,
+      "mergeGatePassed": true,
+      "nextTarget": 150,
+      "pullRequest": 121,
+      "mergeCommitSha": "b4b0f6701b5b9f8782aaa62aee8d0455b3a742ab"
+    },
+    "currentRunAchievement": 0,
+    "nextTarget": 150,
+    "reason": "The previous completed 24 November run achieved 118/130 (90.77%) and all recorded gates passed, so its persisted next target is 150. Today's run produced no questions and did not complete archive/PYQ reconciliation; hold 150."
+  },
+  "repositoryValidation": {
+    "pullRequest": 143,
+    "branch": "audit/2026-12-13-daily-preflight",
+    "workflowRun": 49061921296,
+    "workflowConclusion": "success",
+    "auditOnly": true,
+    "merged": false
+  },
+  "liveDeployment": {
+    "verified": false,
+    "reason": "GitHub Pages URL could not be fetched by the available public web client; live build marker is unverified."
+  },
+  "blockers": [
+    "Question-batch contents were not retrieved; archive-to-canonical parity is unverified.",
+    "The 19 PYQ question-data files were listed but their contents were not retrieved or reconciled.",
+    "Full semantic comparison across active, archive and PYQ corpora is incomplete.",
+    "No candidates were drafted or published."
+  ],
+  "cumulativeUniqueAdditionsSinceRampStart": 532,
+  "remainingTo10000": 8587
+}
