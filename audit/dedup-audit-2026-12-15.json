@@ -15,14 +15,26 @@
   },
   "inventory": {
     "questionBatchFilesListed": 23,
-    "questionBatchFilesContentRetrieved": 0,
+    "questionBatchFilesContentRetrieved": 23,
     "archiveRecordsPreviouslyReported": 821,
     "archiveParityVerified": false,
     "pyqDirectoryEntries": 21,
     "pyqQuestionDataFilesListed": 19,
-    "pyqFilesContentRetrieved": 0,
+    "pyqFilesContentRetrieved": 19,
     "pyqRecordsPreviouslyReported": 2572,
-    "pyqReconciled": false
+    "pyqReconciled": false,
+    "archiveRecordsFetched": 821,
+    "archiveStemAndOptionMatchesToCanonical": 821,
+    "archiveFullFieldParityVerified": false,
+    "archiveIdParityAcrossAllFilesVerified": false,
+    "archiveInternalStemOptionDuplicateKeysObservedInFirst11Files": 4,
+    "pyqRecordsFetched": 2572,
+    "pyqRecordsWithAnswerIndex": 413,
+    "pyqRecordsWithoutAnswerIndex": 2159,
+    "pyqStemOptionDuplicateClusters": 151,
+    "pyqDuplicateExtraRecords": 153,
+    "pyqStemOptionMatchesToActiveBank": 68,
+    "note": "All 23 archive files and all 19 PYQ question-data files were fetched and parsed. Archive records matched active records by normalized stem plus unordered option set (821/821); full field/ID parity and cross-file archive ID intersection were not completed. PYQ comparison found 151 repeated normalized stem+option clusters (153 extra records), including expected partial/full transcription overlaps; semantic classification is still pending."
   },
   "duplicateAudit": {
     "exactActiveDuplicateClusters": 11,
@@ -75,7 +87,10 @@
         7106
       ]
     ],
-    "note": "The 11 exact clusters and 35 normalized-stem-only clusters are carried forward from the 13 December audit; not independently recalculated in this run."
+    "note": "The 11 exact clusters and 35 normalized-stem-only clusters are carried forward from the 13 December audit; not independently recalculated in this run.",
+    "pyqStemOptionDuplicateClusters": 151,
+    "pyqDuplicateExtraRecords": 153,
+    "activeToPyqStemOptionMatches": 68
   },
   "production": {
     "target": 150,
@@ -90,7 +105,13 @@
     "examTracksCovered": [],
     "exactCandidateCollisions": 0,
     "nearSemanticCandidateCollisions": 0,
-    "candidateCollisionChecksPerformed": false
+    "candidateCollisionChecksPerformed": false,
+    "sourceCorpusRetrieved": true,
+    "sourceCorpusRecords": {
+      "active": 1413,
+      "archives": 821,
+      "pyq": 2572
+    }
   },
   "ramp": {
     "previousCompletedRun": {
@@ -110,7 +131,7 @@
     },
     "currentRunAchievement": 0,
     "nextTarget": 150,
-    "reason": "The previous completed 24 November run achieved 118/130 (90.77%) and all recorded gates passed, so its persisted next target is 150. Today's run produced no questions and did not complete archive/PYQ reconciliation; hold 150."
+    "reason": "The last completed production run was 24 November: 118/130 (90.77%) with all recorded gates passed, so the target advanced to 150. Today's target remains 150. All archive and PYQ files were fetched, but full record parity and semantic review of 151 PYQ stem+option collision clusters remain incomplete; no candidates were drafted."
   },
   "repositoryValidation": {
     "pullRequest": 143,
@@ -125,9 +146,9 @@
     "reason": "GitHub Pages URL could not be fetched by the available public web client; live build marker is unverified."
   },
   "blockers": [
-    "Question-batch contents were not retrieved; archive-to-canonical parity is unverified.",
-    "The 19 PYQ question-data files were listed but their contents were not retrieved or reconciled.",
-    "Full semantic comparison across active, archive and PYQ corpora is incomplete.",
+    "All 23 archive files were fetched (821 records), but only normalized stem plus unordered-option parity against the canonical bank was checked; full record/ID parity remains unverified.",
+    "All 19 PYQ files were fetched (2,572 records); 151 repeated stem+option clusters (153 extra records) require classification, including expected partial/full overlaps.",
+    "Semantic comparison and manual review of the complete source corpus remain incomplete.",
     "No candidates were drafted or published."
   ],
   "cumulativeUniqueAdditionsSinceRampStart": 532,
