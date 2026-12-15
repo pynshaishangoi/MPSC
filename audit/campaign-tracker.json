@@ -93,7 +93,8 @@
       "All 23 archive files were fetched (821 records), but only normalized stem plus unordered-option parity against the canonical bank was checked; full record/ID parity remains unverified.",
       "All 19 PYQ files were fetched (2,572 records); 151 repeated stem+option clusters (153 extra records) require classification, including expected partial/full overlaps.",
       "Semantic comparison and manual review of the complete source corpus remain incomplete.",
-      "No candidates were drafted or published."
+      "No candidates were drafted or published.",
+      "Fresh active-bank fingerprinting found 17 exact duplicate clusters (35 records), six more clusters than the 13 December carried-forward count; all require source review before any cleanup."
     ],
     "archiveRecordsFetched": 821,
     "archiveStemAndOptionMatchesToCanonical": 821,
@@ -105,7 +106,82 @@
     "pyqRecordsWithoutAnswerIndex": 2159,
     "pyqStemOptionDuplicateClusters": 151,
     "pyqDuplicateExtraRecords": 153,
-    "pyqStemOptionMatchesToActiveBank": 68
+    "pyqStemOptionMatchesToActiveBank": 68,
+    "exactDuplicateClusters": 17,
+    "recordsInExactDuplicateClusters": 35,
+    "exactDuplicateClusterPairs": [
+      [
+        11,
+        4007
+      ],
+      [
+        27,
+        5082
+      ],
+      [
+        32,
+        110
+      ],
+      [
+        52,
+        1004
+      ],
+      [
+        54,
+        109
+      ],
+      [
+        61,
+        107
+      ],
+      [
+        81,
+        106
+      ],
+      [
+        101,
+        1001
+      ],
+      [
+        118,
+        169
+      ],
+      [
+        140,
+        199
+      ],
+      [
+        184,
+        5088
+      ],
+      [
+        4006,
+        6102
+      ],
+      [
+        4018,
+        5030,
+        5076
+      ],
+      [
+        6137,
+        6206
+      ],
+      [
+        6151,
+        6224
+      ],
+      [
+        6159,
+        6207
+      ],
+      [
+        6215,
+        7106
+      ]
+    ],
+    "previousCarriedForwardExactDuplicateClusters": 11,
+    "newlyDetectedExactDuplicateClusters": 6
   },
   "nextDailyTarget": 150,
   "cumulativeUniqueAdditionsSinceRampStart": 532,
