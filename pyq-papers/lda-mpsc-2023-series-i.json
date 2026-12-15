@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Questions 1–150 first-pass transcribed. Q25, Q61–62 and Q121–122, Q128–130, Q132, Q134, Q137, Q139, Q141 and Q150 require source image/logic review. No answer key supplied.",
+  "transcriptionNote": "Questions 1–150 are first-pass transcribed. Q76–100 have now been checked against the exact uploaded source PDF and independently solved with explanations. Remaining question-level answer and source verification is pending.",
   "questions": [
     {
       "number": 1,
@@ -913,15 +913,17 @@
     },
     {
       "number": 76,
-      "text": "Which of the following rulers issued copper coins named 'Uital'?",
+      "text": "Which of the following rulers issued copper coins named ‘Jital’?",
       "options": [
         "Muhammad bin Tughlaq",
         "Firoz Shah Tughlaq",
         "Iltutmish",
         "Quli Qutub Shah"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "Iltutmish introduced the silver tanka and copper jital as standard coin denominations in the Delhi Sultanate. The source spelling is Jital; it is not the token-currency experiment associated with Muhammad bin Tughlaq."
     },
     {
       "number": 77,
@@ -932,8 +934,10 @@
         "Copper Canyon",
         "Gangani Canyon"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "Gandikota Canyon in Andhra Pradesh is popularly called the Grand Canyon of India because of its dramatic gorge carved by the Pennar River."
     },
     {
       "number": 78,
@@ -944,8 +948,10 @@
         "the total number of population above 65 years",
         "the youthful age structure of a population"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "A population dividend refers to the economic opportunity created when the working-age share of a population is relatively large compared with dependent age groups. Option D expresses this youthful age structure."
     },
     {
       "number": 79,
@@ -956,8 +962,10 @@
         "Vitamin K",
         "Vitamin D"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "Vitamin B refers to the water-soluble B-complex vitamins. Vitamins A, D and K are fat-soluble."
     },
     {
       "number": 80,
@@ -968,8 +976,10 @@
         "the United Kingdom",
         "the United States"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "The 2024 Summer Olympic Games were hosted by France, principally in Paris. The 2020 Games were held in Japan in 2021."
     },
     {
       "number": 81,
@@ -980,8 +990,10 @@
         "insects",
         "the formation of rocks"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "Entomology is the branch of zoology concerned with insects."
     },
     {
       "number": 82,
@@ -992,8 +1004,10 @@
         "Tehri Dam",
         "Hirakud Dam"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "The Statue of Unity stands near the Sardar Sarovar Dam on the Narmada River in Gujarat."
     },
     {
       "number": 83,
@@ -1004,8 +1018,10 @@
         "largest railway station",
         "None of the above"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "Grand Central Terminal in New York is commonly described as the world's largest railway station by number of platforms. The question's intended comparison is station size, not track length."
     },
     {
       "number": 84,
@@ -1016,8 +1032,10 @@
         "reduction in uranium production",
         "greenhouse gases emission mitigation"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "The UN Framework Convention on Climate Change is directed at stabilising greenhouse-gas concentrations in the atmosphere. Among the listed choices, greenhouse-gas emission mitigation is the best match."
     },
     {
       "number": 85,
@@ -1028,8 +1046,10 @@
         "Jaintia Hills",
         "Garo Hills"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "The drone-delivery hub is at Jengjal Sub-Divisional Hospital in West Garo Hills. The Government of Meghalaya identifies this as the state's first drone station; West Garo Hills is therefore the matching option."
     },
     {
       "number": 86,
@@ -1040,8 +1060,10 @@
         "Japan",
         "The United Kingdom"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "The Quad consists of Australia, India, Japan and the United States. The United Kingdom is not a member."
     },
     {
       "number": 87,
@@ -1052,8 +1074,10 @@
         "23rd December, 2021",
         "25th December, 2021"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "NASA's James Webb Space Telescope launched on 25 December 2021, so option D is correct."
     },
     {
       "number": 88,
@@ -1064,8 +1088,10 @@
         "ampere",
         "ohm"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "Electrical resistance is measured in ohms (Ω). Farad measures capacitance, volt measures potential difference, and ampere measures current."
     },
     {
       "number": 89,
@@ -1076,8 +1102,10 @@
         "1962 in Jakarta",
         "1970 in New Delhi"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "Men's field hockey was included in the Asian Games at the 1958 Games in Tokyo. The correct year and host city are given in option B."
     },
     {
       "number": 90,
@@ -1088,8 +1116,10 @@
         "The Treaty of Lahore",
         "None of the above"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "The First Anglo-Sikh War ended with the Treaty of Lahore, signed in March 1846."
     },
     {
       "number": 91,
@@ -1100,8 +1130,10 @@
         "hockey",
         "cricket"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "The Rangaswamy Cup is a major Indian men's national championship trophy in field hockey."
     },
     {
       "number": 92,
@@ -1112,8 +1144,10 @@
         "Subansiri River",
         "Manas River"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "The Dhola–Sadiya Bridge crosses the Lohit River, a major tributary of the Brahmaputra, in Assam."
     },
     {
       "number": 93,
@@ -1124,8 +1158,10 @@
         "South Korea",
         "China"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "South Korea launched the world's first nationwide 5G mobile network in April 2019."
     },
     {
       "number": 94,
@@ -1136,8 +1172,10 @@
         "Shri Narendra Modi",
         "Shri Amit Shah"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "The Greater Sohra Water Supply Scheme was inaugurated by Union Jal Shakti Minister Gajendra Singh Shekhawat; option A names him."
     },
     {
       "number": 95,
@@ -1148,8 +1186,10 @@
         "2017",
         "2019"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "India's Goods and Services Tax came into effect on 1 July 2017, following the 101st Constitutional Amendment and related legislation."
     },
     {
       "number": 96,
@@ -1160,8 +1200,10 @@
         "Amsterdam",
         "Berlin"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "The intended answer is Birmingham. Harry Gem and Augurio Perera developed an early form of lawn tennis there in the nineteenth century; the question uses the conventional quiz attribution to Birmingham."
     },
     {
       "number": 97,
@@ -1172,8 +1214,10 @@
         "Australia",
         "Egypt"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "Australia introduced the Green Army programme, which engaged young people in environmental and conservation projects."
     },
     {
       "number": 98,
@@ -1184,8 +1228,10 @@
         "INSAT",
         "STUDSAT"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "STUDSAT, built by students from Indian engineering colleges and launched in 2010, is identified as India's first pico-satellite. ANUSAT was an earlier university-built microsatellite, not the pico-satellite asked for."
     },
     {
       "number": 99,
@@ -1196,8 +1242,10 @@
         "Big 4",
         "None of the above"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "The grouping of Brazil, Germany, India and Japan that supports one another's bids for permanent UN Security Council membership is the G4."
     },
     {
       "number": 100,
@@ -1208,8 +1256,10 @@
         "creating mini forests in urban areas",
         "harvesting wind energy on coastal areas and sea surfaces"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "source_checked",
+      "answerStatus": "independently_solved",
+      "explanation": "The Miyawaki method is a dense native-plant afforestation technique used to establish compact, fast-growing urban mini-forests."
     },
     {
       "number": 101,
