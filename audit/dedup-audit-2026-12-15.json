@@ -37,11 +37,23 @@
     "note": "All 23 archive files and all 19 PYQ question-data files were fetched and parsed. Archive records matched active records by normalized stem plus unordered option set (821/821); full field/ID parity and cross-file archive ID intersection were not completed. PYQ comparison found 151 repeated normalized stem+option clusters (153 extra records), including expected partial/full transcription overlaps; semantic classification is still pending."
   },
   "duplicateAudit": {
-    "exactActiveDuplicateClusters": 11,
-    "recordsInExactClusters": 22,
+    "exactActiveDuplicateClusters": 17,
+    "recordsInExactClusters": 35,
     "normalizedStemOnlyClustersForReview": 35,
     "semanticComparisonCompleted": false,
     "exactClusterPairs": [
+      [
+        11,
+        4007
+      ],
+      [
+        27,
+        5082
+      ],
+      [
+        32,
+        110
+      ],
       [
         52,
         1004
@@ -75,8 +87,21 @@
         5088
       ],
       [
+        4006,
+        6102
+      ],
+      [
+        4018,
+        5030,
+        5076
+      ],
+      [
         6137,
         6206
+      ],
+      [
+        6151,
+        6224
       ],
       [
         6159,
@@ -87,10 +112,13 @@
         7106
       ]
     ],
-    "note": "The 11 exact clusters and 35 normalized-stem-only clusters are carried forward from the 13 December audit; not independently recalculated in this run.",
+    "note": "Fresh re-run on the current main index found 17 exact stem/option/answer clusters (35 records), not the 11 clusters carried forward from 13 December. Six additional clusters were missed by the prior carried-forward report. No questions were deleted or changed.",
     "pyqStemOptionDuplicateClusters": 151,
     "pyqDuplicateExtraRecords": 153,
-    "activeToPyqStemOptionMatches": 68
+    "activeToPyqStemOptionMatches": 68,
+    "exactMethod": "Fresh 15 December comparison: NFKD, lowercase, strip diacritics, normalize non-alphanumeric runs; exact key = normalized stem + sorted normalized four-option set + normalized correct-answer text. This is stricter than ID uniqueness.",
+    "previousAuditClustersCarriedForward": 11,
+    "newlyDetectedClusters": 6
   },
   "production": {
     "target": 150,
@@ -149,7 +177,8 @@
     "All 23 archive files were fetched (821 records), but only normalized stem plus unordered-option parity against the canonical bank was checked; full record/ID parity remains unverified.",
     "All 19 PYQ files were fetched (2,572 records); 151 repeated stem+option clusters (153 extra records) require classification, including expected partial/full overlaps.",
     "Semantic comparison and manual review of the complete source corpus remain incomplete.",
-    "No candidates were drafted or published."
+    "No candidates were drafted or published.",
+    "Fresh active-bank fingerprinting found 17 exact duplicate clusters (35 records), six more clusters than the 13 December carried-forward count; all require source review before any cleanup."
   ],
   "cumulativeUniqueAdditionsSinceRampStart": 532,
   "remainingTo10000": 8587
