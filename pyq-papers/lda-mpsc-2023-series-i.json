@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Questions 1–150 first-pass transcribed. Q25, Q61–62 and Q121–122, Q128–130, Q132, Q134, Q137, Q139, Q141 and Q150 require source image/logic review. No answer key supplied.",
+  "transcriptionNote": "Q1–150 first-pass transcription. Q101–116 source text visually checked against the uploaded PDF and independently solved (Q108 retained as unscored because its wording misidentifies SpaceX as a space agency). The source PDF also shows a missing Q117, 'A wound watch spring has ____ energy'; the current JSON sequence from Q117 onward is therefore under source-order reconciliation and has not been marked complete. Remaining source/logic checks are pending.",
   "questions": [
     {
       "number": 1,
@@ -1220,8 +1220,10 @@
         "Gujarat",
         "West Bengal"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Gujarat has the longest coastline among Indian States in the standard state-wise coastline comparison used in this examination. Gujarat's coastline is about 1,600 km, longer than the other listed states. Therefore, option C is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 102,
@@ -1232,8 +1234,10 @@
         "Chandra Shekhar Azad",
         "Sir Muhammad Iqbal"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The slogan “Inquilab Zindabad” was coined by Maulana Hasrat Mohani in 1921 and later popularised by Bhagat Singh and other revolutionaries. The question asks who coined it, so option A is the historically precise answer.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 103,
@@ -1244,8 +1248,10 @@
         "HSBC",
         "Bank of Baroda"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "HSBC introduced India's first automated teller machine in Mumbai in 1987. HDFC, SBI and Bank of Baroda introduced ATMs later. Therefore, option C is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 104,
@@ -1256,8 +1262,10 @@
         "entomology",
         "epistemology"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Epistemology is the branch of philosophy that studies knowledge, its nature, sources, limits and justification. Etymology studies word origins; ontology studies being and existence; entomology is the study of insects. Therefore, option D is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 105,
@@ -1268,8 +1276,10 @@
         "Smriti Mandhana",
         "Deepti Sharma"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Mithali Raj scored 214 against England in a women's Test at Taunton in 2002, becoming the first woman to score a double century in Test cricket. Therefore, option B is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 106,
@@ -1280,8 +1290,10 @@
         "Meghna Pant",
         "Chetan Bhagat"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The Little Book of Encouragement is attributed to the Dalai Lama. The other listed people are not the author of this title. Therefore, option A is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 107,
@@ -1292,8 +1304,10 @@
         "Jasmine",
         "Foxtail Orchid"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The Lady's Slipper Orchid (Paphiopedilum insigne) is the State Flower of Meghalaya. Cherry blossom, jasmine and foxtail orchid are not the notified State Flower. Therefore, option B is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 108,
@@ -1305,7 +1319,9 @@
         "ISRO"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The item is defective as worded: SpaceX is a private aerospace company, not a space agency. It operated Inspiration4, the first all-civilian orbital mission, but none of the choices is accurately described as a space agency for that mission. Preserve the printed options and exclude this item from scoring.",
+      "answerStatus": "unscored_defective_question"
     },
     {
       "number": 109,
@@ -1316,8 +1332,10 @@
         "Kathak",
         "Kuchipudi"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Pandit Birju Maharaj was a leading exponent of Kathak, one of the major Indian classical dance forms. Kathakali, Bharatanatyam and Kuchipudi are distinct classical dance traditions. Therefore, option C is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 110,
@@ -1328,8 +1346,10 @@
         "Telegram",
         "Twitter"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Twitter introduced Tip Jar in 2021 to let users send money to selected accounts from their profiles. The feature was announced by Twitter, not Facebook, Signal or Telegram. Therefore, option D is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 111,
@@ -1340,8 +1360,10 @@
         "Madhya Pradesh",
         "Uttar Pradesh"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Meghalaya was the first Indian State to present a paperless budget, adopting the digital system for its budget presentation. Therefore, option A is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 112,
@@ -1352,8 +1374,10 @@
         "Japan",
         "India"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The United Kingdom was the first country to authorise the Oxford–AstraZeneca COVID-19 vaccine, in December 2020. In the option wording, “England” is the intended choice. Therefore, option B is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 113,
@@ -1364,8 +1388,10 @@
         "Dr. A. P. J. Abdul Kalam",
         "Subhas Chandra Bose"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Parakram Diwas is observed on 23 January to mark the birth anniversary of Netaji Subhas Chandra Bose. Therefore, option D is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 114,
@@ -1376,8 +1402,10 @@
         "Odisha",
         "Madhya Pradesh"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The floating solar project on the Narmada was developed by the Madhya Pradesh Government. The project is associated with the Omkareshwar reservoir. Therefore, option D is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 115,
@@ -1388,8 +1416,10 @@
         "26th January",
         "12th January"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "National Youth Day is observed in India on 12 January, the birth anniversary of Swami Vivekananda. Therefore, option D is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 116,
@@ -1400,8 +1430,10 @@
         "Inauguration of Banaras Hindu University",
         "Rowlatt Satyagraha"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Gandhi's first major public appearance in India after returning from South Africa was at the inauguration of Banaras Hindu University in February 1916. Champaran and Kheda were later satyagrahas; the Rowlatt Satyagraha occurred in 1919. Therefore, option C is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 117,
