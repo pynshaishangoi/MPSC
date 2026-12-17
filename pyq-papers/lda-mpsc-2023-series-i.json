@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Questions 1–150 first-pass transcribed. Q25, Q61–62 and Q121–122, Q128–130, Q132, Q134, Q137, Q139, Q141 and Q150 require source image/logic review. No answer key supplied.",
+  "transcriptionNote": "Printed numbering corrected after visual comparison: the original booklet contains Q117 (wound watch spring), omitted from the prior JSON and causing subsequent questions to be numbered one too low. Q117–Q128 now match the printed source and have independent explanations. Q129 is preserved with the corrected rod length 100 cm and marked unscored because the computed 464 pieces is absent from all four options. The duplicated placeholder final-value record was removed; source Q150 retained with verified superscripts. Other items remain in progress.",
   "questions": [
     {
       "number": 1,
@@ -1405,6 +1405,20 @@
     },
     {
       "number": 117,
+      "text": "A wound watch spring has ____ energy.",
+      "options": [
+        "mechanical",
+        "kinetic",
+        "potential",
+        "light"
+      ],
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed_verified_from_source_scan",
+      "explanation": "A wound spring stores energy because it is elastically deformed. This stored energy is elastic potential energy, not kinetic energy because the spring is not moving.",
+      "answerStatus": "independently_solved_not_official_key"
+    },
+    {
+      "number": 118,
       "text": "When water freezes, its density",
       "options": [
         "increases",
@@ -1412,11 +1426,13 @@
         "becomes zero",
         "remains constant"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed_verified_from_source_scan",
+      "explanation": "When ordinary water freezes, its crystalline structure occupies more volume for the same mass. Its density decreases.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
-      "number": 118,
+      "number": 119,
       "text": "The term URL used in internet technology stands for",
       "options": [
         "Unique Remote Locator",
@@ -1424,11 +1440,13 @@
         "Uniform Remote Locator",
         "Uniform Resource Locator"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed_verified_from_source_scan",
+      "explanation": "URL stands for Uniform Resource Locator, the address identifying a resource on the internet.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
-      "number": 119,
+      "number": 120,
       "text": "India and Sri Lanka are divided by the",
       "options": [
         "Gibraltar Strait",
@@ -1436,11 +1454,13 @@
         "Palk Strait",
         "Hormuz Strait"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed_verified_from_source_scan",
+      "explanation": "The Palk Strait lies between southeastern India and northern Sri Lanka.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
-      "number": 120,
+      "number": 121,
       "text": "Which of the following is correct regarding Gross Domestic Savings in India?",
       "options": [
         "Contribution of the Household Sector is the largest",
@@ -1448,11 +1468,13 @@
         "Contribution of the Corporate Sector is the largest",
         "Contribution of the Agricultural Sector is the largest"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed_verified_from_source_scan",
+      "explanation": "In India's conventional sectoral breakdown of gross domestic savings, the household sector has historically contributed the largest share.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
-      "number": 121,
+      "number": 122,
       "text": "Which of the following sports involves animals?",
       "options": [
         "Jallikattu",
@@ -1460,11 +1482,13 @@
         "Lagori",
         "Vallamkali"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed_verified_from_source_scan",
+      "explanation": "Jallikattu is a traditional Tamil sport involving bulls; the other listed activities do not involve animals.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
-      "number": 122,
+      "number": 123,
       "text": "'Sangai' festival is celebrated in which of the following Indian States?",
       "options": [
         "Manipur",
@@ -1472,11 +1496,13 @@
         "Nagaland",
         "Tripura"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed_verified_from_source_scan",
+      "explanation": "The Sangai Festival is Manipur's annual tourism festival, named after the Sangai deer.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
-      "number": 123,
+      "number": 124,
       "text": "Avani Lekhara became the first Indian woman to win two Paralympic medals at the Tokyo Paralympics, 2020. Which of the following was her discipline?",
       "options": [
         "Badminton",
@@ -1484,11 +1510,13 @@
         "Table tennis",
         "Archery"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed_verified_from_source_scan",
+      "explanation": "Avani Lekhara won medals in 10-metre air-rifle events at the Tokyo Paralympics; her discipline is rifle shooting.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
-      "number": 124,
+      "number": 125,
       "text": "Chronologically arrange the following Indian-origin astronauts on the basis of their flying into space, starting with the first.",
       "options": [
         "Sunita Williams, Kalpana Chawla, Sirisha Bandla, Rakesh Sharma",
@@ -1496,11 +1524,13 @@
         "Rakesh Sharma, Sunita Williams, Kalpana Chawla, Sirisha Bandla",
         "Kalpana Chawla, Sirisha Bandla, Rakesh Sharma, Sunita Williams"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed_verified_from_source_scan",
+      "explanation": "Rakesh Sharma flew in 1984, Kalpana Chawla in 1997, Sunita Williams in 2006 and Sirisha Bandla in 2021. This sequence is option B.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
-      "number": 125,
+      "number": 126,
       "text": "In a line of 45 students, Amit is 10th from the left end and Mary is 15th from the right end. How many students are between Amit and Mary?",
       "options": [
         "25",
@@ -1508,11 +1538,13 @@
         "20",
         "21"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed_verified_from_source_scan",
+      "explanation": "Mary is 45−15+1 = 31st from the left. Students between positions 10 and 31 are 31−10−1 = 20.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
-      "number": 126,
+      "number": 127,
       "text": "Find the smaller angle made by an hour and minute hand at 10:20.",
       "options": [
         "170°",
@@ -1520,11 +1552,13 @@
         "120°",
         "145°"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed_verified_from_source_scan",
+      "explanation": "At 10:20 the minute hand is at 120° and the hour hand at 310°. The smaller angle is 360°−190° = 170°.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
-      "number": 127,
+      "number": 128,
       "text": "If Sunita celebrated her wedding anniversary on Tuesday, 30th September, 1997, when will she celebrate her next wedding anniversary on the same day?",
       "options": [
         "Tuesday, 2003",
@@ -1532,12 +1566,14 @@
         "Tuesday, 2001",
         "Tuesday, 2002"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed_verified_from_source_scan",
+      "explanation": "Accounting for the intervening leap years, 30 September next falls on a Tuesday in 2003.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
-      "number": 128,
-      "text": "Four metal rods of lengths 78 cm, 104 cm, 117 cm and 169 cm are to be cut into parts of equal length. Each part must be as long as possible. The maximum number of pieces that can be obtained will be",
+      "number": 129,
+      "text": "Four metal rods of lengths 78 cm, 100 cm, 117 cm and 169 cm are to be cut into parts of equal length. Each part must be as long as possible. The maximum number of pieces that can be obtained will be",
       "options": [
         "27",
         "13",
@@ -1545,10 +1581,12 @@
         "43"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed_verified_from_source_scan",
+      "explanation": "The HCF of 78, 100, 117 and 169 is 1 cm. The total number of pieces is 78+100+117+169 = 464. None of the printed options equals 464, so this defective item cannot be scored.",
+      "answerStatus": "unscored_defective_options"
     },
     {
-      "number": 129,
+      "number": 130,
       "text": "In the series given below, a number is missing. Find the missing number: 91, 73, ?, 43, 31, 21.",
       "options": [
         "65",
@@ -1560,7 +1598,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 130,
+      "number": 131,
       "text": "If in a certain code, E = 5, HOTEL = 12, then how will the word LAMB be represented?",
       "options": [
         "28",
@@ -1572,7 +1610,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 131,
+      "number": 132,
       "text": "Pointing to a man in a photograph, Nisha said, 'He is the brother of the daughter of the wife of my husband.' How is the man in the photograph related to Nisha?",
       "options": [
         "Son",
@@ -1584,7 +1622,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 132,
+      "number": 133,
       "text": "A tourist covers half of her journey by train at 50 km/h, half of the remainder by bus at 30 km/h and the rest by cycle at 10 km/h. The average speed of the tourist during the journey is",
       "options": [
         "35 km/h",
@@ -1596,7 +1634,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 133,
+      "number": 134,
       "text": "In a certain code, '253' means 'books are old', '546' means 'man is old' and '378' means 'buy good books'. What stands for 'are' in that code?",
       "options": [
         "6",
@@ -1608,7 +1646,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 134,
+      "number": 135,
       "text": "Five friends are sitting on a bench. A is to the left of B but on the right of C. D is to the right of B but on the left of E. Who are sitting at the extremes of the bench?",
       "options": [
         "A and B",
@@ -1620,7 +1658,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 135,
+      "number": 136,
       "text": "A and B start walking from the same point. A goes North and covers 3 km, then turns right and covers 4 km. B goes West and covers 5 km and then turns right and covers 3 km. How far apart are they from each other?",
       "options": [
         "10 km",
@@ -1632,7 +1670,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 136,
+      "number": 137,
       "text": "A, B, C, D, E, F, G and H are sitting around a circle facing the centre. H is fourth to the left of B and second to the right of F. A is third to the left of C, who is not an immediate neighbour of F. G is second to the left of A. D is second to the right of E. Who is on the immediate right of F?",
       "options": [
         "A",
@@ -1644,7 +1682,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 137,
+      "number": 138,
       "text": "Find the wrong number in the following number series: 72, 136, 168, 184, 192, 194, 198.",
       "options": [
         "198",
@@ -1656,7 +1694,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 138,
+      "number": 139,
       "text": "Find the wrong number in the following number series: 21, 30, 37, 55, 85, 131, 197.",
       "options": [
         "131",
@@ -1668,7 +1706,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 139,
+      "number": 140,
       "text": "The sum of the ages of a daughter and mother is 56 years. After four years, the age of the mother will be three times the age of the daughter. What is the age of the daughter and mother respectively?",
       "options": [
         "12 years, 41 years",
@@ -1680,7 +1718,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 140,
+      "number": 141,
       "text": "Father is aged three times more than his son Ronald. After 8 years, he would be two and a half times Ronald's age. After another 16 years, how many times would he be of Ronald's age?",
       "options": [
         "2 times",
@@ -1692,7 +1730,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 141,
+      "number": 142,
       "text": "A total of 324 notes comprising ₹20 and ₹50 denominations make a sum of ₹12,450. The total number of ₹20 notes is",
       "options": [
         "144",
@@ -1704,7 +1742,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 142,
+      "number": 143,
       "text": "Select the correct combination of mathematical signs to replace the '*' signs and balance the following equation (symbols as printed in source).",
       "options": [
         "× + +",
@@ -1716,7 +1754,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 143,
+      "number": 144,
       "text": "Johnny walked 25 m towards South. Then he turned to his left and walked 20 m. He then turned to his left and walked 25 m. He again turned to his right and walked 15 m. At what distance is he from his starting point and in which direction?",
       "options": [
         "35 m, East",
@@ -1728,7 +1766,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 144,
+      "number": 145,
       "text": "Given below are two statements followed by two conclusions. Consider the statements true even if they seem to be at variance with commonly known facts. Statements: I. Health Insurance in India caters only to the rich. II. Health Insurance Sector should be regularized. Conclusions: I. Health Insurance Sector should be nationalized. II. Health Insurance is not required for the poor. Which conclusion follows?",
       "options": [
         "Neither conclusion I nor II follows",
@@ -1740,7 +1778,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 145,
+      "number": 146,
       "text": "Given below are three statements followed by two conclusions. Statements: I. All shoes are pens. II. Some pens are razors. III. Some razors are desks. Conclusions: I. Some desks are shoes. II. Some razors are shoes. Which conclusion(s) follow?",
       "options": [
         "Only conclusion I follows",
@@ -1752,7 +1790,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 146,
+      "number": 147,
       "text": "Danny introduced Wilburn as the son of the only brother of his father's wife. How is Wilburn related to Danny?",
       "options": [
         "Cousin",
@@ -1764,7 +1802,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 147,
+      "number": 148,
       "text": "Select the related letters from the given alternatives: Bbc : cBB :: Llm : ?",
       "options": [
         "mlM",
@@ -1776,7 +1814,7 @@
       "transcriptionStatus": "needs_visual_or_logic_review"
     },
     {
-      "number": 148,
+      "number": 149,
       "text": "If 1st January is a Friday, then what is the first day of the month of March in a leap year?",
       "options": [
         "Tuesday",
@@ -1788,28 +1826,18 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 149,
-      "text": "Which is the smallest in value among the following numbers? (Superscript notation in the scan is unclear.)",
-      "options": [
-        "2250",
-        "3150",
-        "5100",
-        "4200"
-      ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
-    },
-    {
       "number": 150,
-      "text": "Which is the smallest in value among the following numbers? (The superscript notation is unclear in the source scan.)",
+      "text": "Which is the smallest in value among the following numbers?",
       "options": [
         "2²⁵⁰",
         "3¹⁵⁰",
         "5¹⁰⁰",
         "4²⁰⁰"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_check"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed_verified_from_source_scan",
+      "explanation": "Take the 50th root of each positive number to compare them: 2⁵=32, 3³=27, 5²=25 and 4⁴=256. The smallest is 5¹⁰⁰, option C.",
+      "answerStatus": "independently_solved_not_official_key"
     }
   ]
 }
