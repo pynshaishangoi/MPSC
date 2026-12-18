@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-18",
+  "repository": "pynshaishangoi/MPSC",
+  "visibility": "public",
+  "mainSha": "edd1eee23255a2009f12e80b46a734db07ae2536",
+  "canonical": {
+    "path": "index.html",
+    "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
+    "buildMarker": "2026-12-11-september-meghalaya-current-affairs",
+    "embeddedQuestionCount": 1413,
+    "uniqueIds": 1413,
+    "schemaDefects": 0,
+    "dashboardCountUsesQLength": true
+  },
+  "activeDuplicateAudit": {
+    "method": "NFKD normalization, lowercase, diacritic removal, non-alphanumeric normalization; exact key = normalized stem + sorted normalized options + normalized correct-answer text.",
+    "exactClusters": 17,
+    "recordsInClusters": 35,
+    "normalizedStemOnlyClustersForReview": 35,
+    "ids": [
+      [
+        11,
+        4007
+      ],
+      [
+        27,
+        5082
+      ],
+      [
+        32,
+        110
+      ],
+      [
+        52,
+        1004
+      ],
+      [
+        54,
+        109
+      ],
+      [
+        61,
+        107
+      ],
+      [
+        81,
+        106
+      ],
+      [
+        101,
+        1001
+      ],
+      [
+        118,
+        169
+      ],
+      [
+        140,
+        199
+      ],
+      [
+        184,
+        5088
+      ],
+      [
+        4006,
+        6102
+      ],
+      [
+        4018,
+        5030,
+        5076
+      ],
+      [
+        6137,
+        6206
+      ],
+      [
+        6151,
+        6224
+      ],
+      [
+        6159,
+        6207
+      ],
+      [
+        6215,
+        7106
+      ]
+    ],
+    "semanticReviewCompleted": false,
+    "questionsDeleted": 0,
+    "questionsRewritten": 0
+  },
+  "sourceRetrieval": {
+    "date": "2026-12-18",
+    "archiveFilesRetrieved": 23,
+    "archiveRecords": 821,
+    "archiveRecordCounts": [
+      33,
+      30,
+      32,
+      35,
+      10,
+      20,
+      8,
+      24,
+      3,
+      16,
+      12,
+      6,
+      12,
+      15,
+      33,
+      42,
+      50,
+      70,
+      54,
+      90,
+      101,
+      118,
+      7
+    ],
+    "archiveFullFieldParityVerified": false,
+    "archiveIdParityVerified": false,
+    "pyqFilesRetrieved": 19,
+    "pyqRecords": 2572,
+    "pyqRecordCounts": [
+      150,
+      150,
+      175,
+      150,
+      300,
+      139,
+      150,
+      150,
+      150,
+      150,
+      125,
+      150,
+      28,
+      100,
+      80,
+      150,
+      150,
+      50,
+      75
+    ],
+    "pyqSemanticClassificationCompleted": false,
+    "historicalPyqStemOptionDuplicateClusters": 151,
+    "historicalPyqExtraRecordsInClusters": 153,
+    "note": "All listed source files were fetched from the current main tree in this run. The prior 151 PYQ collision clusters are carried-forward findings; no fresh corpus-wide semantic classification was completed."
+  },
+  "subjectDistribution": {
+    "Polity": 131,
+    "Meghalaya GK": 102,
+    "English": 108,
+    "History": 86,
+    "Science": 88,
+    "Economy": 87,
+    "Geography": 86,
+    "Aptitude": 30,
+    "Environment": 67,
+    "Officer Technical": 17,
+    "English • PYQ": 81,
+    "Environment • PYQ": 2,
+    "Geography • PYQ": 7,
+    "Economy • PYQ": 3,
+    "History • PYQ": 7,
+    "Polity • PYQ": 2,
+    "Science • PYQ": 7,
+    "Aptitude • PYQ": 2,
+    "Arithmetic": 197,
+    "GST / Inspector of Taxes": 100,
+    "General Science": 11,
+    "Reasoning": 60,
+    "Computer": 63,
+    "Static GK": 3,
+    "Current Affairs": 63,
+    "Art & Culture": 1,
+    "International Organisations": 1,
+    "Books & Authors": 1
+  },
+  "production": {
+    "target": 150,
+    "startingActiveQuestions": 1413,
+    "drafted": 0,
+    "validated": 0,
+    "rejected": 0,
+    "merged": 0,
+    "netNewActiveUnique": 0,
+    "endingActiveQuestions": 1413,
+    "subjectsCovered": [],
+    "examTracksCovered": []
+  },
+  "ramp": {
+    "previousCompletedRun": {
+      "date": "2026-11-24",
+      "target": 130,
+      "validated": 118,
+      "merged": 118,
+      "achievementRate": 0.9076923076923077,
+      "allGatesPassed": true
+    },
+    "latestPreflight": {
+      "date": "2026-12-16",
+      "target": 150,
+      "validated": 0,
+      "merged": 0,
+      "allGatesPassed": false
+    },
+    "nextTarget": 150
+  },
+  "repositoryValidation": {
+    "priorPr144WorkflowRun": 49710897481,
+    "priorConclusion": "success",
+    "newCommitWorkflowPending": true
+  },
+  "deployment": {
+    "verified": false,
+    "expectedBuildMarker": "2026-12-11-september-meghalaya-current-affairs",
+    "liveContentConfirmed": false
+  },
+  "blockers": [
+    "Review 17 exact duplicate clusters involving 35 active records; preserve original records pending source reconciliation.",
+    "Classify 35 normalized-stem-only clusters.",
+    "Verify full field and ID parity for all 821 archive records against canonical Q.",
+    "Classify historical 151 PYQ stem-option clusters involving 153 extra records.",
+    "Complete semantic comparison across active, archive and PYQ corpus before drafting."
+  ]
+}
