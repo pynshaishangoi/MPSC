@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Questions 1–150 first-pass transcribed. Q25, Q61–62 and Q121–122, Q128–130, Q132, Q134, Q137, Q139, Q141 and Q150 require source image/logic review. No answer key supplied.",
+  "transcriptionNote": "Source-aligned numbering restored against the original Library PDF: inserted Q117 (wound watch spring), shifted subsequent records to printed numbering, and removed the duplicate OCR-only exponent record. Q129 and Q133 have no matching option and are unscored. Q137, Q139, Q141 and Q143 are explicitly unscored with reasons. Q130–Q150 independently reviewed; official key comparison remains separate.",
   "questions": [
     {
       "number": 1,
@@ -1405,6 +1405,19 @@
     },
     {
       "number": 117,
+      "text": "A wound watch spring has ______ energy.",
+      "options": [
+        "mechanical",
+        "kinetic",
+        "potential",
+        "light"
+      ],
+      "answerIndex": 2,
+      "explanation": "A wound spring stores elastic potential energy because work is done to deform it. On release, that stored energy can be converted into kinetic energy.",
+      "transcriptionStatus": "visually_verified"
+    },
+    {
+      "number": 118,
       "text": "When water freezes, its density",
       "options": [
         "increases",
@@ -1416,7 +1429,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 118,
+      "number": 119,
       "text": "The term URL used in internet technology stands for",
       "options": [
         "Unique Remote Locator",
@@ -1428,7 +1441,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 119,
+      "number": 120,
       "text": "India and Sri Lanka are divided by the",
       "options": [
         "Gibraltar Strait",
@@ -1440,7 +1453,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 120,
+      "number": 121,
       "text": "Which of the following is correct regarding Gross Domestic Savings in India?",
       "options": [
         "Contribution of the Household Sector is the largest",
@@ -1452,7 +1465,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 121,
+      "number": 122,
       "text": "Which of the following sports involves animals?",
       "options": [
         "Jallikattu",
@@ -1464,7 +1477,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 122,
+      "number": 123,
       "text": "'Sangai' festival is celebrated in which of the following Indian States?",
       "options": [
         "Manipur",
@@ -1476,7 +1489,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 123,
+      "number": 124,
       "text": "Avani Lekhara became the first Indian woman to win two Paralympic medals at the Tokyo Paralympics, 2020. Which of the following was her discipline?",
       "options": [
         "Badminton",
@@ -1488,7 +1501,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 124,
+      "number": 125,
       "text": "Chronologically arrange the following Indian-origin astronauts on the basis of their flying into space, starting with the first.",
       "options": [
         "Sunita Williams, Kalpana Chawla, Sirisha Bandla, Rakesh Sharma",
@@ -1500,7 +1513,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 125,
+      "number": 126,
       "text": "In a line of 45 students, Amit is 10th from the left end and Mary is 15th from the right end. How many students are between Amit and Mary?",
       "options": [
         "25",
@@ -1512,7 +1525,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 126,
+      "number": 127,
       "text": "Find the smaller angle made by an hour and minute hand at 10:20.",
       "options": [
         "170°",
@@ -1524,7 +1537,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 127,
+      "number": 128,
       "text": "If Sunita celebrated her wedding anniversary on Tuesday, 30th September, 1997, when will she celebrate her next wedding anniversary on the same day?",
       "options": [
         "Tuesday, 2003",
@@ -1536,7 +1549,7 @@
       "transcriptionStatus": "transcribed"
     },
     {
-      "number": 128,
+      "number": 129,
       "text": "Four metal rods of lengths 78 cm, 104 cm, 117 cm and 169 cm are to be cut into parts of equal length. Each part must be as long as possible. The maximum number of pieces that can be obtained will be",
       "options": [
         "27",
@@ -1545,10 +1558,12 @@
         "43"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The source gives 78, 104, 117 and 169 cm. Their greatest common divisor is 1 cm, so the total is 468 pieces. None of the four printed options matches; exclude from scoring.",
+      "answerStatus": "unscored_defective_options"
     },
     {
-      "number": 129,
+      "number": 130,
       "text": "In the series given below, a number is missing. Find the missing number: 91, 73, ?, 43, 31, 21.",
       "options": [
         "65",
@@ -1556,11 +1571,13 @@
         "59",
         "45"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 1,
+      "transcriptionStatus": "visually_verified_or_reviewed",
+      "explanation": "The sequence decreases by 18, 16, 14, 12 and 10: 91, 73, 57, 43, 31, 21. The missing number is 57 (B).",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 130,
+      "number": 131,
       "text": "If in a certain code, E = 5, HOTEL = 12, then how will the word LAMB be represented?",
       "options": [
         "28",
@@ -1568,11 +1585,13 @@
         "10",
         "26"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 1,
+      "transcriptionStatus": "visually_verified_or_reviewed",
+      "explanation": "The example HOTEL = 12 is the average of alphabetical positions. LAMB has positions 12, 1, 13 and 2; their average is 7 (B).",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 131,
+      "number": 132,
       "text": "Pointing to a man in a photograph, Nisha said, 'He is the brother of the daughter of the wife of my husband.' How is the man in the photograph related to Nisha?",
       "options": [
         "Son",
@@ -1580,11 +1599,13 @@
         "Husband",
         "Maternal uncle"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The wife of Nisha's husband is Nisha herself. The brother of Nisha's daughter is Nisha's son (A).",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 132,
+      "number": 133,
       "text": "A tourist covers half of her journey by train at 50 km/h, half of the remainder by bus at 30 km/h and the rest by cycle at 10 km/h. The average speed of the tourist during the journey is",
       "options": [
         "35 km/h",
@@ -1593,10 +1614,12 @@
         "18 km/h"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The journey covers half the distance at 50 km/h, one quarter at 30 km/h and one quarter at 10 km/h. The weighted-distance average is 300/13 ≈ 23.08 km/h, which is not among the options. The printed item has no correct option; exclude from scoring.",
+      "answerStatus": "unscored_defective_options"
     },
     {
-      "number": 133,
+      "number": 134,
       "text": "In a certain code, '253' means 'books are old', '546' means 'man is old' and '378' means 'buy good books'. What stands for 'are' in that code?",
       "options": [
         "6",
@@ -1604,11 +1627,13 @@
         "4",
         "5"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Codes 253 and 378 share 'books', represented by 3. Codes 253 and 546 share 'old', represented by 5. The remaining digit 2 in 253 represents 'are' (B).",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 134,
+      "number": 135,
       "text": "Five friends are sitting on a bench. A is to the left of B but on the right of C. D is to the right of B but on the left of E. Who are sitting at the extremes of the bench?",
       "options": [
         "A and B",
@@ -1616,11 +1641,13 @@
         "B and D",
         "C and E"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The order is C–A–B–D–E, so C and E sit at the extremes (D).",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 135,
+      "number": 136,
       "text": "A and B start walking from the same point. A goes North and covers 3 km, then turns right and covers 4 km. B goes West and covers 5 km and then turns right and covers 3 km. How far apart are they from each other?",
       "options": [
         "10 km",
@@ -1628,11 +1655,13 @@
         "8 km",
         "5 km"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "A ends 4 km east and 3 km north; B ends 5 km west and 3 km north. Their northings match and the east–west separation is 9 km (B).",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 136,
+      "number": 137,
       "text": "A, B, C, D, E, F, G and H are sitting around a circle facing the centre. H is fourth to the left of B and second to the right of F. A is third to the left of C, who is not an immediate neighbour of F. G is second to the left of A. D is second to the right of E. Who is on the immediate right of F?",
       "options": [
         "A",
@@ -1641,10 +1670,12 @@
         "Cannot be determined"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "transcriptionStatus": "visually_verified_or_reviewed",
+      "explanation": "The circular-seating clues do not establish a unique arrangement confidently; the immediate right of F cannot be determined reliably. Exclude from scoring.",
+      "answerStatus": "unscored_ambiguous_conditions"
     },
     {
-      "number": 137,
+      "number": 138,
       "text": "Find the wrong number in the following number series: 72, 136, 168, 184, 192, 194, 198.",
       "options": [
         "198",
@@ -1652,11 +1683,13 @@
         "192",
         "136"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 1,
+      "transcriptionStatus": "visually_verified_or_reviewed",
+      "explanation": "The intended successive differences halve: 64, 32, 16, 8, 4, 2. After 192 the next term should be 196, not 194; option B is the wrong term.",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 138,
+      "number": 139,
       "text": "Find the wrong number in the following number series: 21, 30, 37, 55, 85, 131, 197.",
       "options": [
         "131",
@@ -1665,10 +1698,12 @@
         "30"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "transcriptionStatus": "visually_verified_or_reviewed",
+      "explanation": "The printed series does not establish a unique, defensible progression identifying one listed term as wrong. Do not guess a pattern; exclude from scoring.",
+      "answerStatus": "unscored_ambiguous_series"
     },
     {
-      "number": 139,
+      "number": 140,
       "text": "The sum of the ages of a daughter and mother is 56 years. After four years, the age of the mother will be three times the age of the daughter. What is the age of the daughter and mother respectively?",
       "options": [
         "12 years, 41 years",
@@ -1676,11 +1711,13 @@
         "12 years, 44 years",
         "21 years, 42 years"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Let daughter=d and mother=m. d+m=56; m+4=3(d+4), hence m=3d+8 and 4d=48. Their ages are 12 and 44 years (C).",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 140,
+      "number": 141,
       "text": "Father is aged three times more than his son Ronald. After 8 years, he would be two and a half times Ronald's age. After another 16 years, how many times would he be of Ronald's age?",
       "options": [
         "2 times",
@@ -1689,10 +1726,12 @@
         "3 times"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "transcriptionStatus": "visually_verified_or_reviewed",
+      "explanation": "'Three times more than' can mean three times as old or four times as old, producing different results. Preserve the wording and exclude this ambiguous item from scoring.",
+      "answerStatus": "unscored_ambiguous_wording"
     },
     {
-      "number": 141,
+      "number": 142,
       "text": "A total of 324 notes comprising ₹20 and ₹50 denominations make a sum of ₹12,450. The total number of ₹20 notes is",
       "options": [
         "144",
@@ -1700,11 +1739,13 @@
         "110",
         "125"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Let x be ₹20 notes and y be ₹50 notes. x+y=324; 20x+50y=12,450. Subtracting gives 30y=5,970, y=199 and x=125 (D).",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 142,
+      "number": 143,
       "text": "Select the correct combination of mathematical signs to replace the '*' signs and balance the following equation (symbols as printed in source).",
       "options": [
         "× + +",
@@ -1713,10 +1754,12 @@
         "+ × +"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "transcriptionStatus": "visually_verified_or_reviewed",
+      "explanation": "The scan's equation is damaged and options C and D are identical (+ × +). No unique answer can be established; exclude from scoring.",
+      "answerStatus": "unscored_defective_source"
     },
     {
-      "number": 143,
+      "number": 144,
       "text": "Johnny walked 25 m towards South. Then he turned to his left and walked 20 m. He then turned to his left and walked 25 m. He again turned to his right and walked 15 m. At what distance is he from his starting point and in which direction?",
       "options": [
         "35 m, East",
@@ -1724,11 +1767,13 @@
         "40 m, East",
         "60 m, North"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The 25 m south and 25 m north cancel. Eastward travel is 20+15=35 m, so he is 35 m east (A).",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 144,
+      "number": 145,
       "text": "Given below are two statements followed by two conclusions. Consider the statements true even if they seem to be at variance with commonly known facts. Statements: I. Health Insurance in India caters only to the rich. II. Health Insurance Sector should be regularized. Conclusions: I. Health Insurance Sector should be nationalized. II. Health Insurance is not required for the poor. Which conclusion follows?",
       "options": [
         "Neither conclusion I nor II follows",
@@ -1736,11 +1781,13 @@
         "Only conclusion II follows",
         "Either conclusion I or II follows"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Neither conclusion follows. The statements do not logically entail nationalisation or that poor people do not need insurance (A).",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 145,
+      "number": 146,
       "text": "Given below are three statements followed by two conclusions. Statements: I. All shoes are pens. II. Some pens are razors. III. Some razors are desks. Conclusions: I. Some desks are shoes. II. Some razors are shoes. Which conclusion(s) follow?",
       "options": [
         "Only conclusion I follows",
@@ -1748,11 +1795,13 @@
         "Neither conclusion I nor II follows",
         "Both conclusion I and II follow"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 2,
+      "transcriptionStatus": "visually_verified_or_reviewed",
+      "explanation": "The premises do not establish overlap between shoes and razors or between shoes and desks. Neither conclusion follows (C).",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 146,
+      "number": 147,
       "text": "Danny introduced Wilburn as the son of the only brother of his father's wife. How is Wilburn related to Danny?",
       "options": [
         "Cousin",
@@ -1760,11 +1809,13 @@
         "Son-in-law",
         "Uncle"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "His father's wife is his mother; her brother is his maternal uncle. The uncle's son is his cousin (A).",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 147,
+      "number": 148,
       "text": "Select the related letters from the given alternatives: Bbc : cBB :: Llm : ?",
       "options": [
         "mlM",
@@ -1772,11 +1823,13 @@
         "MLm",
         "mLL"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 3,
+      "transcriptionStatus": "visually_verified_or_reviewed",
+      "explanation": "The example reverses the order and changes the case pattern to lowercase first, uppercase second and third: Bbc→cBB; Llm→mLL (D).",
+      "answerStatus": "independently_solved"
     },
     {
-      "number": 148,
+      "number": 149,
       "text": "If 1st January is a Friday, then what is the first day of the month of March in a leap year?",
       "options": [
         "Tuesday",
@@ -1784,20 +1837,10 @@
         "Saturday",
         "Monday"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
-    },
-    {
-      "number": 149,
-      "text": "Which is the smallest in value among the following numbers? (Superscript notation in the scan is unclear.)",
-      "options": [
-        "2250",
-        "3150",
-        "5100",
-        "4200"
-      ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_or_logic_review"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "In a leap year, January has 31 days and February 29. From Friday 1 January, 1 February is Monday and 1 March is Tuesday (A).",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 150,
@@ -1808,8 +1851,10 @@
         "5¹⁰⁰",
         "4²⁰⁰"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_check"
+      "answerIndex": 2,
+      "transcriptionStatus": "visually_verified_or_reviewed",
+      "explanation": "Compare logarithms: log10(2^250)≈75.26, log10(3^150)≈71.57, log10(5^100)≈69.90 and log10(4^200)≈120.41. The smallest is 5^100 (C).",
+      "answerStatus": "independently_solved"
     }
   ]
 }
