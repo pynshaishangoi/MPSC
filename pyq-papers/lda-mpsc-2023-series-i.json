@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Questions 1–150 first-pass transcribed. Q25, Q61–62 and Q121–122, Q128–130, Q132, Q134, Q137, Q139, Q141 and Q150 require source image/logic review. No answer key supplied.",
+  "transcriptionNote": "Q1–Q20 now independently reviewed against the exact Library source pages 2–4. Questions with multiple defensible choices or missing required tense forms are explicitly unscored; remaining questions still require answer and explanation work.",
   "questions": [
     {
       "number": 1,
@@ -20,8 +20,10 @@
         "a",
         "Zero article"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "No article is normally used with an uncountable substance such as mud when speaking generally.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 2,
@@ -32,8 +34,10 @@
         "to",
         "into"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The usual construction is “welcome someone to a place”; “to the school” completes the sentence.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 3,
@@ -44,8 +48,10 @@
         "a",
         "Zero article"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Eggs” is a plural count noun used generally, so it takes no article here.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 4,
@@ -56,8 +62,10 @@
         "many",
         "a group"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“A lot of” is the idiomatic quantifier used with the plural count noun “things”.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 5,
@@ -68,8 +76,10 @@
         "met",
         "had met"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Members” is plural, so the plural verb “meet” agrees with the subject.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 6,
@@ -80,8 +90,10 @@
         "through",
         "mainly"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The expression is “of European stock”, meaning belonging to that ancestry or origin.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 7,
@@ -93,7 +105,9 @@
         "sad"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "Both “surprised” and “amazed” are grammatical and convey the intended reaction; the options do not establish a unique best answer.",
+      "answerStatus": "unscored_ambiguous_or_defective"
     },
     {
       "number": 8,
@@ -104,8 +118,10 @@
         "has",
         "could"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Such an event has never happened” uses the present perfect to describe an experience up to the present.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 9,
@@ -117,7 +133,9 @@
         "unmatched"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Incomparable”, “unparalleled” and “unmatched” can all describe exceptional beauty; the sentence does not distinguish one uniquely.",
+      "answerStatus": "unscored_ambiguous_or_defective"
     },
     {
       "number": 10,
@@ -129,7 +147,9 @@
         "waiting"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The natural construction is “have been waiting since morning”, which is absent. “Were waiting since morning” is not the standard completion.",
+      "answerStatus": "unscored_ambiguous_or_defective"
     },
     {
       "number": 11,
@@ -140,8 +160,10 @@
         "into",
         "below"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Dive into the sea” describes movement from the surface to within the water.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 12,
@@ -152,8 +174,10 @@
         "had been",
         "has been"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The concert ended before the children were already asleep; the past perfect “had been” marks the earlier state.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 13,
@@ -164,8 +188,10 @@
         "his hard-heartedness",
         "his busyness"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Despite his hard-heartedness” gives the contrast that makes the judge’s pity surprising.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 14,
@@ -177,7 +203,9 @@
         "softly"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "Both “loudly” and “wildly” can naturally modify “cheered”; the sentence supplies no basis for choosing uniquely.",
+      "answerStatus": "unscored_ambiguous_or_defective"
     },
     {
       "number": 15,
@@ -188,8 +216,10 @@
         "have you not",
         "aren't you"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "A positive statement with “you’ve” takes the negative question tag “haven’t you?”.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 16,
@@ -201,7 +231,9 @@
         "are showing up"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "Both “shows up” (habitual present) and “showed up” (past) are grammatical with “neither”; no time context selects one.",
+      "answerStatus": "unscored_ambiguous_or_defective"
     },
     {
       "number": 17,
@@ -212,8 +244,10 @@
         "Food",
         "Munching"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The conventional paired expression is “food and lodging”.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 18,
@@ -224,8 +258,10 @@
         "may be",
         "is"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Walking is the best way” is a complete present-tense statement with subject “Walking”.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 19,
@@ -236,8 +272,10 @@
         "has",
         "have"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“The climate has changed” is present perfect; the singular subject “climate” takes “has”.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 20,
@@ -248,8 +286,10 @@
         "alright",
         "funny"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The sentence means that democracy lacking freedom has no real meaning; “meaningless” expresses this.",
+      "answerStatus": "independently_solved"
     },
     {
       "number": 21,
