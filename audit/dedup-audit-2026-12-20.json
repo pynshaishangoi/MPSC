@@ -8,10 +8,21 @@
     "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
     "embeddedQuestionCount": 1413,
     "uniqueIds": 1413,
-    "structuralCheck": "The complete embedded Q array was not re-parsed in this run; values are carried forward from the 19 December independent audit.",
+    "structuralCheck": "Freshly re-parsed the complete 1,439,258-character index.html on 2026-12-20; 1,413 records, 1,413 unique IDs, zero schema defects.",
     "dashboardCountUsesQLength": true,
     "buildMarker": "2026-12-11-september-meghalaya-current-affairs",
-    "serviceWorkerCache": "mpsc-smart-study-v5-64-20261211"
+    "serviceWorkerCache": "mpsc-smart-study-v5-64-20261211",
+    "questionFields": {
+      "id": "id",
+      "category": "cat",
+      "stem": "q",
+      "options": "o",
+      "answerIndex": "a",
+      "explanation": "e",
+      "source": "source",
+      "difficulty": "difficulty",
+      "exam": "exam"
+    }
   },
   "priorAuditCarryForward": {
     "date": "2026-12-19",
@@ -183,5 +194,113 @@
     "151 historical PYQ stem-option clusters involving 153 extra records require classification.",
     "Full semantic comparison across active, archive and PYQ corpus remains incomplete.",
     "No candidates drafted or published."
-  ]
+  ],
+  "subjectDistribution": {
+    "Polity": 131,
+    "Meghalaya GK": 102,
+    "English": 108,
+    "History": 86,
+    "Science": 88,
+    "Economy": 87,
+    "Geography": 86,
+    "Aptitude": 30,
+    "Environment": 67,
+    "Officer Technical": 17,
+    "English • PYQ": 81,
+    "Environment • PYQ": 2,
+    "Geography • PYQ": 7,
+    "Economy • PYQ": 3,
+    "History • PYQ": 7,
+    "Polity • PYQ": 2,
+    "Science • PYQ": 7,
+    "Aptitude • PYQ": 2,
+    "Arithmetic": 197,
+    "GST / Inspector of Taxes": 100,
+    "General Science": 11,
+    "Reasoning": 60,
+    "Computer": 63,
+    "Static GK": 3,
+    "Current Affairs": 63,
+    "Art & Culture": 1,
+    "International Organisations": 1,
+    "Books & Authors": 1
+  },
+  "duplicateAuditFreshToday": {
+    "method": "NFKD/lowercase/diacritic and punctuation normalization; exact key = normalized stem + sorted normalized options + normalized correct-answer option text.",
+    "exactClusters": 17,
+    "recordsInExactClusters": 35,
+    "normalizedStemOnlyClustersForReview": 35,
+    "semanticReviewCompleted": false,
+    "ids": [
+      [
+        11,
+        4007
+      ],
+      [
+        27,
+        5082
+      ],
+      [
+        32,
+        110
+      ],
+      [
+        52,
+        1004
+      ],
+      [
+        54,
+        109
+      ],
+      [
+        61,
+        107
+      ],
+      [
+        81,
+        106
+      ],
+      [
+        101,
+        1001
+      ],
+      [
+        118,
+        169
+      ],
+      [
+        140,
+        199
+      ],
+      [
+        184,
+        5088
+      ],
+      [
+        4006,
+        6102
+      ],
+      [
+        4018,
+        5030,
+        5076
+      ],
+      [
+        6137,
+        6206
+      ],
+      [
+        6151,
+        6224
+      ],
+      [
+        6159,
+        6207
+      ],
+      [
+        6215,
+        7106
+      ]
+    ]
+  }
 }
