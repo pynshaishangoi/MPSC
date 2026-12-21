@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Q1–Q30 visually checked against the original Series I booklet; Q25 restored exactly from the scan. Q7, Q9, Q10 and Q14 are explicitly unscored because the choices are ambiguous or defective. Questions 31–150 remain first-pass transcribed and unsolved.",
+  "transcriptionNote": "Q1–Q30 visually checked against the exact original Series I booklet. Q25 restored exactly from the scan. Q7, Q9 and Q14 remain explicitly unscored due to ambiguity. Published official key compared separately for Q1–Q30; no answer table reproduced. Questions 31–150 remain first-pass transcribed and unsolved.",
   "questions": [
     {
       "number": 1,
@@ -20,10 +20,11 @@
         "a",
         "Zero article"
       ],
-      "answerIndex": 3,
+      "answerIndex": 1,
       "transcriptionStatus": "transcribed",
-      "explanation": "The zero article is used with an uncountable noun such as “mud” when referring to it generally. The sentence means the hippopotamus wallows in mud, not in a particular portion of mud.",
-      "answerStatus": "independently_solved_not_official_key"
+      "explanation": "“Wallow in the mud” is the conventional phrase: the definite article refers to the muddy material or ground in which the animal wallows.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 2,
@@ -34,10 +35,11 @@
         "to",
         "into"
       ],
-      "answerIndex": 3,
+      "answerIndex": 2,
       "transcriptionStatus": "transcribed",
-      "explanation": "“Welcome someone into a place” is the natural construction here: the students were welcomed into the school.",
-      "answerStatus": "independently_solved_not_official_key"
+      "explanation": "The usual collocation is “welcome someone to a place”. Here, “to the school” identifies the destination to which the students were welcomed.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 3,
@@ -51,7 +53,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "explanation": "“Eggs” is a plural count noun used generically, so it takes no article in this sentence.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 4,
@@ -65,7 +68,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "explanation": "“A lot of things” is the correct expression. “Much” is normally used with uncountable nouns, while “many” would need to stand alone without “of” in this construction.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 5,
@@ -79,7 +83,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "explanation": "“The members” is plural, so the plural verb “meet” agrees with the subject. The sentence describes a regular Saturday activity.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 6,
@@ -93,7 +98,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "explanation": "The idiom is “of European stock”, meaning belonging to or having ancestry associated with a population group.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 7,
@@ -107,7 +113,8 @@
       "answerIndex": null,
       "transcriptionStatus": "transcribed",
       "explanation": "Both “surprised” and “amazed” can grammatically and semantically describe a reaction to a surprising turn of events. The sentence gives no context that distinguishes them, so it cannot be scored uniquely.",
-      "answerStatus": "unscored_ambiguous_or_defective"
+      "answerStatus": "unscored_ambiguous_or_defective",
+      "officialKeyComparison": "official_key_selects_an_option_but_independent_review_finds_item_ambiguous"
     },
     {
       "number": 8,
@@ -121,7 +128,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "explanation": "“Has happened” is the present perfect form agreeing with the singular subject “Such a gruesome event”. “Never” does not change the subject–verb agreement.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 9,
@@ -135,7 +143,8 @@
       "answerIndex": null,
       "transcriptionStatus": "transcribed",
       "explanation": "“Incomparable”, “unparalleled”, “outstanding” and “unmatched” can all describe exceptional beauty. The wording provides no criterion for selecting only one option.",
-      "answerStatus": "unscored_ambiguous_or_defective"
+      "answerStatus": "unscored_ambiguous_or_defective",
+      "officialKeyComparison": "official_key_selects_an_option_but_independent_review_finds_item_ambiguous"
     },
     {
       "number": 10,
@@ -146,10 +155,11 @@
         "were waiting",
         "waiting"
       ],
-      "answerIndex": null,
+      "answerIndex": 2,
       "transcriptionStatus": "transcribed",
-      "explanation": "The natural construction is “have been waiting since morning”, but that option is absent. None of the four printed choices completes the sentence correctly.",
-      "answerStatus": "unscored_ambiguous_or_defective"
+      "explanation": "“Were waiting” is the past progressive and describes the delegates’ ongoing wait from the morning up to the past reference situation in the sentence.",
+      "answerStatus": "unscored_ambiguous_or_defective",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 11,
@@ -163,7 +173,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "explanation": "“Dive into the sea” means move from the surface down into the water. “Into” expresses movement from outside to inside.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 12,
@@ -174,10 +185,11 @@
         "had been",
         "has been"
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "transcriptionStatus": "transcribed",
-      "explanation": "The concert ended before the children were already asleep; the past perfect “had been” marks the earlier state relative to the later past event.",
-      "answerStatus": "independently_solved_not_official_key"
+      "explanation": "“Were already asleep” is the simple past state at the time the concert ended. The past-tense clause supplies the reference time.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 13,
@@ -191,7 +203,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "explanation": "“Despite his hard-heartedness” means notwithstanding his lack of sympathy. That contrast explains why the judge was nevertheless moved to pity.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 14,
@@ -205,7 +218,8 @@
       "answerIndex": null,
       "transcriptionStatus": "transcribed",
       "explanation": "Both “loudly” and “wildly” can naturally modify “cheered” in this context. The sentence does not provide enough information to make one uniquely correct.",
-      "answerStatus": "unscored_ambiguous_or_defective"
+      "answerStatus": "unscored_ambiguous_or_defective",
+      "officialKeyComparison": "official_key_selects_an_option_but_independent_review_finds_item_ambiguous"
     },
     {
       "number": 15,
@@ -219,7 +233,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "explanation": "A positive statement with “you have” takes the negative question tag “haven’t you?” The tag repeats the auxiliary and subject.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 16,
@@ -233,7 +248,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "explanation": "“Neither” takes a singular verb, and “showed up” is the past-tense form consistent with the completed event described. The other choices either mismatch the likely tense or use plural agreement.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 17,
@@ -247,7 +263,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "explanation": "The fixed expression is “food and lodging”, referring to meals and accommodation.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 18,
@@ -261,7 +278,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "explanation": "“Walking is the best way” is a direct statement identifying walking as the best method. “Is” agrees with the gerund phrase functioning as a singular subject.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 19,
@@ -275,7 +293,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "explanation": "The present perfect “has changed” agrees with the singular subject “the climate” and describes a change from the past with relevance to the present.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 20,
@@ -289,7 +308,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "explanation": "“Meaningless” means lacking significance or value. The sentence expresses the idea that democracy without freedom has no meaningful substance.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 21,
@@ -303,7 +323,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "explanation": "“A man on a mission” describes someone strongly driven by a purpose. It best completes the comparison with a person passionate about the job.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 22,
@@ -317,7 +338,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "explanation": "“Who” refers here to a singular person, so the present-simple verb is “wants”: “Who wants to apply…?”",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 23,
@@ -331,7 +353,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "explanation": "“Or” joins the two alternatives: eating in the café or ordering takeout.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 24,
@@ -345,7 +368,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "explanation": "“Where” introduces the contrasting situation or place in which everyone else failed: she succeeded where everyone failed.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 25,
@@ -359,7 +383,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "visually_verified",
       "explanation": "The source sentence is “Can you ____ me to the Post Office?” The verb “direct” means show or tell someone the way to a destination. The printed options are see, direct, wave and find; option B is the only suitable verb.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 26,
@@ -370,10 +395,11 @@
         "despite",
         "with"
       ],
-      "answerIndex": 3,
+      "answerIndex": 2,
       "transcriptionStatus": "transcribed",
-      "explanation": "The phrase “convince the jury with her pleas” uses “with” to identify the means by which she tried to persuade them. “In spite of” and “despite” express concession, while “by” does not fit this construction.",
-      "answerStatus": "independently_solved_not_official_key"
+      "explanation": "“Despite her pleas” is a concessive phrase: she made pleas, but they did not persuade the jury. “Could not convince the jury despite her pleas” is the intended construction.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 27,
@@ -387,7 +413,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "explanation": "The standard expression is “walk on the grass”. “On” identifies the surface being walked upon.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 28,
@@ -401,7 +428,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "explanation": "“How time flies!” is the fixed exclamation expressing that time seems to pass quickly. The present simple “flies” is used in this general expression.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 29,
@@ -415,7 +443,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "explanation": "“Hefty pay package” is an established expression meaning a large or generous compensation package. “Nice”, “okay” and “beautiful” do not convey that precise meaning.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 30,
@@ -429,7 +458,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "explanation": "“Called” is the simple past form and fits the completed event “last night”. The past continuous alternatives do not fit the straightforward sequence expressed here.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 31,
@@ -1871,5 +1901,12 @@
       "answerIndex": null,
       "transcriptionStatus": "needs_visual_check"
     }
-  ]
+  ],
+  "officialKeyComparison": {
+    "status": "compared_for_questions_1_to_30",
+    "source": "https://mpsc.meghalaya.gov.in/answerkeys/anskey%20LDA%20Oct%202023.pdf",
+    "noticeNumber": "MPSC-ExC/100/AKP/2024/51",
+    "publishedDate": "2024-12-19",
+    "note": "Comparison outcomes are recorded per question without reproducing the official answer table. Q7, Q9 and Q14 remain unscored because more than one option is defensible despite the published key selecting one."
+  }
 }
