@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Q1–Q30 visually checked against the exact original Series I booklet. Q25 restored exactly from the scan. Q7, Q9 and Q14 remain explicitly unscored due to ambiguity. Published official key compared separately for Q1–Q30; no answer table reproduced. Questions 31–150 remain first-pass transcribed and unsolved.",
+  "transcriptionNote": "Q1–Q50 visually checked against the original Series I booklet. Q25 and Q37, Q38 option order, and Q48 wording corrected against the scan. Q7, Q9, Q14, Q37, Q38, Q40, Q41, Q48 and Q49 are explicitly unscored after independent review. Published official key compared separately for Q1–Q50; key values are not reproduced. Questions 51–150 remain first-pass transcribed and unsolved.",
   "questions": [
     {
       "number": 1,
@@ -470,8 +470,11 @@
         "(i) and (ii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (ii) are correctly formed: the bulldozer made a humming noise, and that noise irritated nearby people. Statement (iii) wrongly says the bulldozer itself was irritated; the intended object of the complaint is the noise.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 32,
@@ -482,8 +485,11 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "All three statements form a coherent and grammatically correct sequence: the guests received a lavish meal, ate until full, and the dinner party remained a topic of conversation.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 33,
@@ -494,8 +500,11 @@
         "(ii) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (iii) are correct. “Known for his eloquence” is idiomatic, and a person can cancel a programme at the last minute. Statement (ii) is defective: the usual expression is “invited to give a speech at the meeting”.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 34,
@@ -506,8 +515,11 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (ii) and (iii) are correct. In (i), “smooth” is an adjective but the verb “glided” needs the adverb “smoothly”.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 35,
@@ -518,8 +530,11 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (iii) are correct. After the modal “could”, the base verb “swim” is required, not “swam”, so statement (ii) is incorrect.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 36,
@@ -530,12 +545,15 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "All three statements are grammatically sound: the question about the principal, the report of his integrity, and the description of his balance of strictness and approachability.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 37,
-      "text": "Choose the correct sentences: (i) Can you do me favor? (ii) Can you favor me? (iii) Can you do me this favor please?",
+      "text": "Choose the correct sentences: (i) Can you do me a favor? (ii) Can you favor me? (iii) Can you do me this favor please?",
       "options": [
         "(ii) and (iii)",
         "(i) and (iii)",
@@ -543,19 +561,25 @@
         "(i), (ii) and (iii)"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The item is not uniquely scoreable. “Can you do me a favor?” and “Can you do me this favor, please?” are both acceptable requests; “Can you favor me?” is also grammatical, though less idiomatic in this context. The options do not isolate a single defensible combination.",
+      "answerStatus": "unscored_ambiguous_or_defective",
+      "officialKeyComparison": "official_key_compared_but_independent_review_flags_ambiguity_or_disagreement"
     },
     {
       "number": 38,
       "text": "Choose the correct sentences: (i) He told us a very interesting story. (ii) The interesting listeners were captivated. (iii) Nobody wanted the story to end.",
       "options": [
         "(i) and (ii)",
-        "(ii) and (iii)",
         "(i) and (iii)",
+        "(ii) and (iii)",
         "(i), (ii) and (iii)"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The item is ambiguous. Statements (i) and (iii) are clearly correct. Statement (ii), “The interesting listeners were captivated”, is grammatically possible if the listeners themselves are interesting, though “interested listeners” is likely intended. The printed options and official selection do not remove that ambiguity.",
+      "answerStatus": "unscored_ambiguous_or_defective",
+      "officialKeyComparison": "official_key_compared_but_independent_review_flags_ambiguity_or_disagreement"
     },
     {
       "number": 39,
@@ -566,8 +590,11 @@
         "(ii) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (ii) are correctly formed questions using “how many” with the plural count noun “books”. Statement (iii) has an unnatural and incorrect word order.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 40,
@@ -579,7 +606,10 @@
         "(i), (ii) and (iii)"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The item is ambiguous. “Jim was the monitor in class for five years” and “Jim was the class monitor for five years” are both grammatical ways of describing his role; statement (iii) is also grammatical. The printed options do not support a clear unique judgement.",
+      "answerStatus": "unscored_ambiguous_or_defective",
+      "officialKeyComparison": "official_key_compared_but_independent_review_flags_ambiguity_or_disagreement"
     },
     {
       "number": 41,
@@ -591,7 +621,10 @@
         "(i), (ii) and (iii)"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "All three constructions can be used in standard English: “at close range”, “this close”, and “close up”. Since the options treat only selected pairs as correct, the question has no defensible unique combination.",
+      "answerStatus": "unscored_ambiguous_or_defective",
+      "officialKeyComparison": "official_key_compared_but_independent_review_flags_ambiguity_or_disagreement"
     },
     {
       "number": 42,
@@ -602,8 +635,11 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (iii) are the defensible choices. “Of yesteryears” refers to earlier times, and “was once a famous actress” is grammatical. Statement (ii), “a famous actress yesterday”, does not express the intended meaning.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 43,
@@ -614,8 +650,11 @@
         "(ii) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (ii) are natural and grammatical. In (iii), “went happy to bed” is an awkward placement; the normal construction is “went to bed happy”.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 44,
@@ -626,8 +665,11 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (iii) are correct: a current may be too strong or too powerful to cross. Statement (ii) incorrectly describes the current itself as too wide; width would describe the watercourse.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 45,
@@ -638,8 +680,11 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (ii) and (iii) are correct. “Hot” and “so hot” are adjective constructions after “is”; “heat” is a noun and cannot be used as the complement in statement (i).",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 46,
@@ -650,8 +695,11 @@
         "(i) and (ii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "All three are grammatical questions. They ask whether the listener has a better activity, something to occupy their time, or something useful to do.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 47,
@@ -662,12 +710,15 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (iii) correctly use “stop” followed by the gerund “wasting”. Statement (ii) incorrectly uses the bare verb “waste” after “stop” in this meaning.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 48,
-      "text": "Choose the correct sentences: (i) She's a strong, confident woman. (ii) She exudes confident. (iii) Her confidence is admired by many.",
+      "text": "Choose the correct sentences: (i) She's a strong, confident woman. (ii) She exudes confidence. (iii) Her confidence is admired by many.",
       "options": [
         "(i) and (ii)",
         "(i) and (iii)",
@@ -675,7 +726,10 @@
         "(i), (ii) and (iii)"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "visually_verified",
+      "explanation": "The source wording in statement (ii) is “She exudes confidence.” All three statements are grammatically correct and convey plausible descriptions of the woman. The available pair-only options do not offer the uniquely correct combination.",
+      "answerStatus": "unscored_ambiguous_or_defective",
+      "officialKeyComparison": "official_key_compared_but_independent_review_flags_ambiguity_or_disagreement"
     },
     {
       "number": 49,
@@ -687,7 +741,10 @@
         "(i), (ii) and (iii)"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "All three questions are grammatically possible: “which pairs” can ask about multiple pairs, “which pair” about one pair, and “which of these pairs” about a specified set. Without context, the item cannot distinguish a single correct combination.",
+      "answerStatus": "unscored_ambiguous_or_defective",
+      "officialKeyComparison": "official_key_compared_but_independent_review_flags_ambiguity_or_disagreement"
     },
     {
       "number": 50,
@@ -698,8 +755,11 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Statements (i) and (ii) describe a restaurant that is open at all hours or 24×7. Statement (iii), “is opening at all times”, uses the progressive form unnaturally for a general opening-hours fact.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "agrees_with_published_official_key"
     },
     {
       "number": 51,
