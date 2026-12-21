@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Q1–Q50 visually checked against the original Series I booklet. Q25 and Q37, Q38 option order, and Q48 wording corrected against the scan. Q7, Q9, Q14, Q37, Q38, Q40, Q41, Q48 and Q49 are explicitly unscored after independent review. Published official key compared separately for Q1–Q50; key values are not reproduced. Questions 51–150 remain first-pass transcribed and unsolved.",
+  "transcriptionNote": "Q1–Q50 visually checked against the original Series I booklet. Q25, Q37 and Q48 wording and Q38 option order were corrected to match the official booklet text. Q7, Q9, Q14 and Q38 are explicitly unscored after independent review. The published official key was compared separately for Q1–Q50; disagreements are flagged without reproducing the answer table. Questions 51–150 remain first-pass transcribed and unsolved.",
   "questions": [
     {
       "number": 1,
@@ -553,33 +553,33 @@
     },
     {
       "number": 37,
-      "text": "Choose the correct sentences: (i) Can you do me a favor? (ii) Can you favor me? (iii) Can you do me this favor please?",
+      "text": "Choose the correct sentences: (i) Can you do me favor? (ii) Can you favor me? (iii) Can you do me this favor please?",
       "options": [
         "(ii) and (iii)",
         "(i) and (iii)",
         "(i) and (ii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
+      "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "explanation": "The item is not uniquely scoreable. “Can you do me a favor?” and “Can you do me this favor, please?” are both acceptable requests; “Can you favor me?” is also grammatical, though less idiomatic in this context. The options do not isolate a single defensible combination.",
-      "answerStatus": "unscored_ambiguous_or_defective",
-      "officialKeyComparison": "official_key_compared_but_independent_review_flags_ambiguity_or_disagreement"
+      "explanation": "Statement (i) omits the article required in “do me a favor”, so it is defective as printed. Statements (ii) and (iii) are grammatical: “favor me” is a valid verb construction, and “do me this favor” is also correct. Therefore, option A (ii) and (iii) is the defensible combination.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "differs_from_published_key_independent_answer_A_official_key_disagrees"
     },
     {
       "number": 38,
       "text": "Choose the correct sentences: (i) He told us a very interesting story. (ii) The interesting listeners were captivated. (iii) Nobody wanted the story to end.",
       "options": [
         "(i) and (ii)",
-        "(i) and (iii)",
         "(ii) and (iii)",
+        "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
       "answerIndex": null,
       "transcriptionStatus": "transcribed",
-      "explanation": "The item is ambiguous. Statements (i) and (iii) are clearly correct. Statement (ii), “The interesting listeners were captivated”, is grammatically possible if the listeners themselves are interesting, though “interested listeners” is likely intended. The printed options and official selection do not remove that ambiguity.",
+      "explanation": "The source says “The interesting listeners were captivated.” This is grammatically possible if the listeners themselves are interesting, but the likely intended meaning would use “interested”. Because the item depends on whether that wording is treated as a semantic error, a unique combination cannot be defended.",
       "answerStatus": "unscored_ambiguous_or_defective",
-      "officialKeyComparison": "official_key_compared_but_independent_review_flags_ambiguity_or_disagreement"
+      "officialKeyComparison": "official_key_selects_an_option_but_independent_review_flags_ambiguity"
     },
     {
       "number": 39,
@@ -605,11 +605,11 @@
         "(i) and (ii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
+      "answerIndex": 3,
       "transcriptionStatus": "transcribed",
-      "explanation": "The item is ambiguous. “Jim was the monitor in class for five years” and “Jim was the class monitor for five years” are both grammatical ways of describing his role; statement (iii) is also grammatical. The printed options do not support a clear unique judgement.",
-      "answerStatus": "unscored_ambiguous_or_defective",
-      "officialKeyComparison": "official_key_compared_but_independent_review_flags_ambiguity_or_disagreement"
+      "explanation": "All three sentences are grammatical. “The monitor in class” and “the class monitor” are both understandable descriptions of the role, while “had been a class monitor for five years” is also a valid past-perfect construction. The key's exclusion of statement (i) is not supported by a clear grammatical rule.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "differs_from_published_key_independent_answer_D_official_key_disagrees"
     },
     {
       "number": 41,
@@ -620,11 +620,11 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
+      "answerIndex": 3,
       "transcriptionStatus": "transcribed",
-      "explanation": "All three constructions can be used in standard English: “at close range”, “this close”, and “close up”. Since the options treat only selected pairs as correct, the question has no defensible unique combination.",
-      "answerStatus": "unscored_ambiguous_or_defective",
-      "officialKeyComparison": "official_key_compared_but_independent_review_flags_ambiguity_or_disagreement"
+      "explanation": "All three expressions are standard: “at close range”, “this close”, and “close up” can each describe seeing a tiger from a short distance. Option D is therefore defensible; the published key selects only a pair.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "differs_from_published_key_independent_answer_D_official_key_disagrees"
     },
     {
       "number": 42,
@@ -718,18 +718,18 @@
     },
     {
       "number": 48,
-      "text": "Choose the correct sentences: (i) She's a strong, confident woman. (ii) She exudes confidence. (iii) Her confidence is admired by many.",
+      "text": "Choose the correct sentences: (i) She's a strong, confident woman. (ii) She exudes confident. (iii) Her confidence is admired by many.",
       "options": [
         "(i) and (ii)",
         "(i) and (iii)",
         "(ii) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
+      "answerIndex": 1,
       "transcriptionStatus": "visually_verified",
-      "explanation": "The source wording in statement (ii) is “She exudes confidence.” All three statements are grammatically correct and convey plausible descriptions of the woman. The available pair-only options do not offer the uniquely correct combination.",
-      "answerStatus": "unscored_ambiguous_or_defective",
-      "officialKeyComparison": "official_key_compared_but_independent_review_flags_ambiguity_or_disagreement"
+      "explanation": "Statement (ii) is grammatically incorrect because “exudes” requires the noun “confidence”, not the adjective “confident”. Statements (i) and (iii) are correct, so option B (i) and (iii) is the defensible answer. The published key differs.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "differs_from_published_key_independent_answer_B_official_key_disagrees"
     },
     {
       "number": 49,
@@ -740,11 +740,11 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
+      "answerIndex": 3,
       "transcriptionStatus": "transcribed",
-      "explanation": "All three questions are grammatically possible: “which pairs” can ask about multiple pairs, “which pair” about one pair, and “which of these pairs” about a specified set. Without context, the item cannot distinguish a single correct combination.",
-      "answerStatus": "unscored_ambiguous_or_defective",
-      "officialKeyComparison": "official_key_compared_but_independent_review_flags_ambiguity_or_disagreement"
+      "explanation": "All three questions are grammatical. “Which pairs” can ask about multiple pairs; “which pair” asks for one pair; and “which of these pairs” refers to a specified group. Without further context, all three are valid, so option D is defensible.",
+      "answerStatus": "independently_solved_not_official_key",
+      "officialKeyComparison": "differs_from_published_key_independent_answer_D_official_key_disagrees"
     },
     {
       "number": 50,
