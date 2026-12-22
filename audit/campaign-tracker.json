@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "campaign": "MPSC Smart Study Hub — original practice question ramp-up",
-  "updatedDate": "2026-12-21",
+  "updatedDate": "2026-12-22",
   "repository": "pynshaishangoi/MPSC",
   "repositoryVisibility": "public",
   "mainShaAtAudit": "c298e753fa0989493dd55f8d568bd723c554d38e",
@@ -809,7 +809,7 @@
       "questionStemsOrAnswersChanged": false
     }
   },
-  "latestMainShaAtAudit": "c298e753fa0989493dd55f8d568bd723c554d38e",
+  "latestMainShaAtAudit": "edd1eee23255a2009f12e80b46a734db07ae2536",
   "previousRunTwoBack": {
     "date": "2026-11-19",
     "target": 50,
@@ -864,7 +864,7 @@
       "nextTarget": 150
     }
   ],
-  "currentMainShaAtAudit": "c298e753fa0989493dd55f8d568bd723c554d38e",
+  "currentMainShaAtAudit": "edd1eee23255a2009f12e80b46a734db07ae2536",
   "latestCompletedRun": {
     "date": "2026-11-24",
     "status": "completed",
@@ -3264,325 +3264,28 @@
     }
   },
   "latestDailyAudit": {
-    "date": "2026-12-21",
-    "repository": "pynshaishangoi/MPSC",
-    "visibility": "public",
-    "mainSha": "c298e753fa0989493dd55f8d568bd723c554d38e",
-    "canonical": {
-      "path": "index.html",
-      "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
-      "embeddedQuestionCount": 1413,
-      "uniqueIds": 1413,
-      "structuralCheck": "Freshly re-parsed the complete 1,439,258-character index.html on 2026-12-20; 1,413 records, 1,413 unique IDs, zero schema defects.",
-      "dashboardCountUsesQLength": true,
-      "buildMarker": "2026-12-11-september-meghalaya-current-affairs",
-      "serviceWorkerCache": "mpsc-smart-study-v5-64-20261211",
-      "questionFields": {
-        "id": "id",
-        "category": "cat",
-        "stem": "q",
-        "options": "o",
-        "answerIndex": "a",
-        "explanation": "e",
-        "source": "source",
-        "difficulty": "difficulty",
-        "exam": "exam"
-      }
-    },
-    "priorAuditCarryForward": {
-      "date": "2026-12-19",
-      "exactDuplicateClusters": 17,
-      "recordsInExactClusters": 35,
-      "normalizedStemOnlyClustersForReview": 35,
-      "semanticReviewCompleted": false,
-      "exactClusterIds": [
-        [
-          11,
-          4007
-        ],
-        [
-          27,
-          5082
-        ],
-        [
-          32,
-          110
-        ],
-        [
-          52,
-          1004
-        ],
-        [
-          54,
-          109
-        ],
-        [
-          61,
-          107
-        ],
-        [
-          81,
-          106
-        ],
-        [
-          101,
-          1001
-        ],
-        [
-          118,
-          169
-        ],
-        [
-          140,
-          199
-        ],
-        [
-          184,
-          5088
-        ],
-        [
-          4006,
-          6102
-        ],
-        [
-          4018,
-          5030,
-          5076
-        ],
-        [
-          6137,
-          6206
-        ],
-        [
-          6151,
-          6224
-        ],
-        [
-          6159,
-          6207
-        ],
-        [
-          6215,
-          7106
-        ]
-      ]
-    },
-    "sourceInventory": {
-      "lastFullRetrieval": "2026-12-18",
-      "archiveFiles": 23,
-      "archiveRecords": 821,
-      "archiveFullFieldParityVerified": false,
-      "archiveIdParityVerified": false,
-      "pyqFiles": 19,
-      "pyqRecords": 2572,
-      "pyqSemanticClassificationCompleted": false,
-      "historicalPyqStemOptionDuplicateClusters": 151,
-      "historicalPyqExtraRecords": 153,
-      "status": "Carried forward. All 42 source files were not re-downloaded or re-compared on 20 December."
-    },
-    "currentPublicSourceReview": {
-      "source": "Meghalaya Public Service Commission official website",
-      "checkedDate": "2026-12-20",
-      "findings": [
-        {
-          "notice": "MPSC/EX-C/37/2026/20",
-          "issueDate": "2026-12-15",
-          "subject": "Programme of Personal Interview — Lower Division Assistant under Heads of Department [July 2025]",
-          "officialIndexUrl": "https://www.mpsc.meghalaya.gov.in/programmes-actual.html",
-          "verification": "Official programme index confirms notice number, subject and issue date. Detailed interview schedule not transcribed into question bank."
-        },
-        {
-          "notice": "Advertisement No. 02/2026-2027",
-          "issueDate": "2026-11-26",
-          "subject": "Stenographer Grade III under Heads of Department and Meghalaya Secretariat",
-          "officialUrl": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf",
-          "verification": "Official advertisement states online applications close 26 December 2026 at 17:00."
-        },
-        {
-          "notice": "MPSC/ADVT/2026-2027/85",
-          "issueDate": "2026-12-09",
-          "subject": "Extension for Assistant Research Officer in Finance (Economic Affairs)",
-          "officialIndexUrl": "https://mpsc.meghalaya.gov.in/advertisements.html",
-          "verification": "Official MPSC advertisement index states revised application deadline 12 January 2027."
-        }
-      ],
-      "note": "These are source-monitoring findings only; no new questions were authored or published from them."
-    },
-    "production": {
-      "target": 150,
-      "startingActiveQuestions": 1413,
-      "drafted": 0,
-      "validated": 0,
-      "rejected": 0,
-      "merged": 0,
-      "netNewActiveUnique": 0,
-      "endingActiveQuestions": 1413,
-      "subjectsCovered": [],
-      "examTracksCovered": [],
-      "candidateCollisionChecksPerformed": false,
-      "reason": "Full archive/PYQ parity and semantic reconciliation remain incomplete; no candidates were drafted."
-    },
-    "ramp": {
-      "previousCompletedProductionRun": {
-        "date": "2026-11-24",
-        "target": 130,
-        "validated": 118,
-        "merged": 118,
-        "targetAchievementRate": 0.9076923076923077,
-        "allGatesPassed": true
-      },
-      "currentRun": {
-        "date": "2026-12-20",
-        "target": 150,
-        "validated": 0,
-        "merged": 0,
-        "allGatesPassed": false
-      },
-      "nextTarget": 150,
-      "reason": "Hold target because the latest run produced no validated additions and source/semantic gates remain incomplete."
-    },
-    "repositoryValidation": {
-      "pr": 144,
-      "latestPreviouslyVerifiedWorkflow": 50437579238,
-      "latestPreviouslyVerifiedConclusion": "success",
-      "currentAuditWorkflow": "pending"
-    },
-    "deployment": {
-      "verified": false,
-      "expectedBuildMarker": "2026-12-11-september-meghalaya-current-affairs",
-      "liveContentConfirmed": false
-    },
-    "blockers": [
-      "17 exact active-bank duplicate clusters involving 35 records require source review.",
-      "35 normalized-stem-only clusters require semantic/manual classification.",
-      "Archive full-field and ID parity for 821 records remains incomplete.",
-      "151 historical PYQ stem-option clusters involving 153 extra records require classification.",
-      "Full semantic comparison across active, archive and PYQ corpus remains incomplete.",
-      "No candidates drafted or published."
-    ],
-    "subjectDistribution": {
-      "Polity": 131,
-      "Meghalaya GK": 102,
-      "English": 108,
-      "History": 86,
-      "Science": 88,
-      "Economy": 87,
-      "Geography": 86,
-      "Aptitude": 30,
-      "Environment": 67,
-      "Officer Technical": 17,
-      "English • PYQ": 81,
-      "Environment • PYQ": 2,
-      "Geography • PYQ": 7,
-      "Economy • PYQ": 3,
-      "History • PYQ": 7,
-      "Polity • PYQ": 2,
-      "Science • PYQ": 7,
-      "Aptitude • PYQ": 2,
-      "Arithmetic": 197,
-      "GST / Inspector of Taxes": 100,
-      "General Science": 11,
-      "Reasoning": 60,
-      "Computer": 63,
-      "Static GK": 3,
-      "Current Affairs": 63,
-      "Art & Culture": 1,
-      "International Organisations": 1,
-      "Books & Authors": 1
-    },
-    "duplicateAuditFreshToday": {
-      "method": "NFKD/lowercase/diacritic and punctuation normalization; exact key = normalized stem + sorted normalized options + normalized correct-answer option text.",
-      "exactClusters": 17,
-      "recordsInExactClusters": 35,
-      "normalizedStemOnlyClustersForReview": 35,
-      "semanticReviewCompleted": false,
-      "ids": [
-        [
-          11,
-          4007
-        ],
-        [
-          27,
-          5082
-        ],
-        [
-          32,
-          110
-        ],
-        [
-          52,
-          1004
-        ],
-        [
-          54,
-          109
-        ],
-        [
-          61,
-          107
-        ],
-        [
-          81,
-          106
-        ],
-        [
-          101,
-          1001
-        ],
-        [
-          118,
-          169
-        ],
-        [
-          140,
-          199
-        ],
-        [
-          184,
-          5088
-        ],
-        [
-          4006,
-          6102
-        ],
-        [
-          4018,
-          5030,
-          5076
-        ],
-        [
-          6137,
-          6206
-        ],
-        [
-          6151,
-          6224
-        ],
-        [
-          6159,
-          6207
-        ],
-        [
-          6215,
-          7106
-        ]
-      ]
-    },
-    "sourceMonitoring": {
-      "checkedDate": "2026-12-21",
-      "officialMeghalayaSources": [
-        {
-          "date": "2026-12-17",
-          "title": "Meghalaya Constitutes State Village Defence Organisation Board",
-          "url": "https://www.meghalaya.gov.in/meghalaya/index.php/whats-new/press-releases"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "PHE Minister Calls for Integrated Action Plan and Stronger Departmental Convergence for Water Source Sustainability",
-          "url": "https://www.meghalaya.gov.in/meghalaya/index.php/whats-new/press-releases"
-        }
-      ],
-      "note": "Fresh public-source scan completed 2026-12-21. MPSC search returned no newer indexed notice than the 15 December LDA interview programme and previously recorded recruitment listings."
-    }
+    "date": "2026-12-22",
+    "mainSha": "edd1eee23255a2009f12e80b46a734db07ae2536",
+    "activeQuestions": 1413,
+    "uniqueIds": 1413,
+    "target": 150,
+    "drafted": 0,
+    "validated": 0,
+    "merged": 0,
+    "netNewActiveUnique": 0,
+    "allGatesPassed": false,
+    "nextTarget": 150,
+    "auditFile": "audit/dedup-audit-2026-12-22.json",
+    "pr": 144,
+    "prStatus": "open-draft-not-merged",
+    "sourceScanDate": "2026-12-22",
+    "officialMpscNoticesReviewed": 4,
+    "officialMeghalayaPressReleaseTopicsReviewed": 3,
+    "fullCrossSourceDedupRefreshCompleted": false,
+    "exactDuplicateClustersCarriedForward": 17,
+    "normalizedStemClustersCarriedForward": 35,
+    "sourceInventoryLastFullRetrieved": "2026-12-18",
+    "deploymentVerified": false,
+    "note": "Fresh official-source lookup completed. No candidates drafted because full archive/PYQ parity and semantic reconciliation remain incomplete. Target held at 150."
   }
 }
