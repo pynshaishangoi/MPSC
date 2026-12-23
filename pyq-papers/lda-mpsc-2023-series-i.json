@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Questions 1–150 first-pass transcribed. Q25, Q61–62 and Q121–122, Q128–130, Q132, Q134, Q137, Q139, Q141 and Q150 require source image/logic review. Questions 76–90 now have independent answer explanations; Q76 is retained as explicitly unscored because the printed term “Uital” could not be verified. No official answer key reproduced.",
+  "transcriptionNote": "Questions 1–150 first-pass transcribed. Q25, Q61–62 and Q121–122, Q128–130, Q132, Q134, Q137, Q139, Q141 and Q150 require source image/logic review. Questions 76–90 have independent explanations and were compared with the official Series I key dated 19 December 2024; all published choices agree. Q83 explanation notes that “largest” is interpreted by number of platforms.",
   "questions": [
     {
       "number": 1,
@@ -923,7 +923,7 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "explanation": "The printed coin name is “Jital” (visually checked against the original booklet). Iltutmish standardised the Delhi Sultanate currency system and introduced the copper jital alongside gold and silver tankas. The Reserve Bank of India describes jittals as the smaller-value coins in the Sultanate monetary system; the IGNOU history material specifically credits Iltutmish with introducing the copper jital. Therefore option C is correct.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "official_answer_key"
     },
     {
       "number": 77,
@@ -937,7 +937,7 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "explanation": "Gandikota Gorge in Andhra Pradesh is widely called the “Grand Canyon of India” because the Penna River has cut a deep gorge through the rock formations. The other options are canyons outside India or do not match the description.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "official_answer_key"
     },
     {
       "number": 78,
@@ -951,7 +951,7 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "explanation": "A population dividend (more commonly called the demographic dividend) is the potential economic benefit that can arise when the working-age share of a population is relatively large compared with dependants. Among the options, the youthful age structure is the intended description.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "official_answer_key"
     },
     {
       "number": 79,
@@ -965,7 +965,7 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "explanation": "The B-complex vitamins are water-soluble; vitamin A, vitamin K and vitamin D are fat-soluble. “Vitamin B” is therefore the correct choice among the listed alternatives.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "official_answer_key"
     },
     {
       "number": 80,
@@ -979,7 +979,7 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "explanation": "The 2024 Summer Olympic Games were held in Paris, France. Japan hosted the postponed 2020 Games in 2021; the question asks for the host of the 2024 edition.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "official_answer_key"
     },
     {
       "number": 81,
@@ -993,7 +993,7 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "explanation": "Entomology is the branch of zoology concerned with insects. Etymology studies word origins, behavioural science studies behaviour, and geology studies rocks.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "official_answer_key"
     },
     {
       "number": 82,
@@ -1007,7 +1007,7 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "explanation": "The Statue of Unity stands near the Sardar Sarovar Dam on the Narmada River in Gujarat. It commemorates Sardar Vallabhbhai Patel.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "official_answer_key"
     },
     {
       "number": 83,
@@ -1021,7 +1021,7 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "explanation": "Grand Central Terminal in New York is commonly described as the world's largest railway station by number of platforms (44). The wording does not specify a measure, so the intended interpretation is platform count; on that measure option C is correct.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "official_answer_key_with_caveat"
     },
     {
       "number": 84,
@@ -1035,7 +1035,7 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "explanation": "The UN Framework Convention on Climate Change establishes the framework for addressing climate change by stabilising greenhouse-gas concentrations in the atmosphere. Of the given choices, greenhouse-gas emission mitigation is the best match; the convention is broader than CO₂ alone.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "official_answer_key"
     },
     {
       "number": 85,
@@ -1049,7 +1049,7 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "explanation": "Meghalaya's first public-health drone station was established at Jengjal Sub-divisional Hospital in West Garo Hills. Therefore the correct district option is Garo Hills (option D), although the more precise district name is West Garo Hills.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "official_answer_key"
     },
     {
       "number": 86,
@@ -1063,7 +1063,7 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "explanation": "The Quad consists of Australia, India, Japan and the United States. The United Kingdom is not a member of this four-country strategic dialogue.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "official_answer_key"
     },
     {
       "number": 87,
@@ -1077,7 +1077,7 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "explanation": "NASA's James Webb Space Telescope launched on 25 December 2021 aboard an Ariane 5 rocket from Europe's Spaceport in French Guiana.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "official_answer_key"
     },
     {
       "number": 88,
@@ -1091,7 +1091,7 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "explanation": "Electrical resistance is measured in ohms (symbol Ω). The volt measures potential difference, the ampere measures electric current, and the farad measures capacitance.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "official_answer_key"
     },
     {
       "number": 89,
@@ -1105,7 +1105,7 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "explanation": "Men's hockey made its first appearance at the Asian Games at the 1958 Games in Tokyo, Japan. The Asian Hockey Federation also records this as the first Asian Games hockey competition.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "official_answer_key"
     },
     {
       "number": 90,
@@ -1119,7 +1119,7 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "explanation": "The First Anglo-Sikh War ended with the Treaty of Lahore, signed in March 1846 after the British victory. The Treaty of Amritsar is associated with a separate 1846 agreement concerning Jammu and Kashmir.",
-      "answerStatus": "independently_solved_not_official_key"
+      "answerStatus": "official_answer_key"
     },
     {
       "number": 91,
@@ -1841,5 +1841,9 @@
       "answerIndex": null,
       "transcriptionStatus": "needs_visual_check"
     }
-  ]
+  ],
+  "answerKeyStatus": "partially_verified_official_key",
+  "answerKeySource": "https://mpsc.meghalaya.gov.in/answerkeys/anskey%20LDA%20Oct%202023.pdf",
+  "answerKeyDate": "2024-12-19",
+  "answerKeyDocumentNumber": "MPSC-ExC/100/AKP/2024/51"
 }
