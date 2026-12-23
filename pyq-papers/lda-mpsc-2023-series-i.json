@@ -913,17 +913,17 @@
     },
     {
       "number": 76,
-      "text": "Which of the following rulers issued copper coins named 'Uital'?",
+      "text": "Which of the following rulers issued copper coins named 'Jital'?",
       "options": [
         "Muhammad bin Tughlaq",
         "Firoz Shah Tughlaq",
         "Iltutmish",
         "Quli Qutub Shah"
       ],
-      "answerIndex": null,
+      "answerIndex": 2,
       "transcriptionStatus": "transcribed",
-      "explanation": "The printed term “Uital” could not be reliably identified as the name of a historical copper coin. The wording may contain a printing or transcription error, and the available evidence does not establish which ruler is intended. The source wording and options are retained, but this item should not be scored until the term is verified from an authoritative historical source.",
-      "answerStatus": "unscored_ambiguous"
+      "explanation": "The printed coin name is “Jital” (visually checked against the original booklet). Iltutmish standardised the Delhi Sultanate currency system and introduced the copper jital alongside gold and silver tankas. The Reserve Bank of India describes jittals as the smaller-value coins in the Sultanate monetary system; the IGNOU history material specifically credits Iltutmish with introducing the copper jital. Therefore option C is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 77,
