@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Questions 1–150 first-pass transcribed. Q25, Q61–62 and Q121–122, Q128–130, Q132, Q134, Q137, Q139, Q141 and Q150 require source image/logic review. No answer key supplied.",
+  "transcriptionNote": "Questions 1–150 first-pass transcribed. Questions 91–100 independently answered and explained on 24 December 2026; Q96 explicitly unscored because the origin wording/options do not establish a defensible single answer. Other source/OCR and reasoning flags remain for review.",
   "questions": [
     {
       "number": 1,
@@ -1100,8 +1100,10 @@
         "hockey",
         "cricket"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The Rangaswamy Cup is the major domestic inter-state hockey championship in India. It is associated with field hockey, so option C is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 92,
@@ -1112,8 +1114,10 @@
         "Subansiri River",
         "Manas River"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The Dhola–Sadiya (Bhupen Hazarika Setu) bridge crosses the Lohit River, a major tributary of the Brahmaputra in Assam. Option B is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 93,
@@ -1124,8 +1128,10 @@
         "South Korea",
         "China"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "South Korea launched the world's first nationwide commercial 5G mobile network in April 2019. Option C is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 94,
@@ -1136,8 +1142,10 @@
         "Shri Narendra Modi",
         "Shri Amit Shah"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Union Home Minister Amit Shah inaugurated the Greater Sohra Water Supply Scheme at Sohra on 25 July 2021. Option D is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 95,
@@ -1148,8 +1156,10 @@
         "2017",
         "2019"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "India's Goods and Services Tax came into effect on 1 July 2017. Option C is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 96,
@@ -1161,7 +1171,9 @@
         "Berlin"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The question asks where lawn tennis originated, but the commonly documented development of the modern game is associated with Major Walter Clopton Wingfield's 1873 game in Wales and subsequent development in England; Birmingham is not an adequately precise or generally accepted origin. The other options are also unsupported. No option can be defended confidently from the wording, so this item is excluded from scoring.",
+      "answerStatus": "unscored_ambiguous_or_defective"
     },
     {
       "number": 97,
@@ -1172,8 +1184,10 @@
         "Australia",
         "Egypt"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Australia introduced the Green Army programme as a national environmental and conservation initiative, involving young people in practical environmental projects. Option C is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 98,
@@ -1184,8 +1198,10 @@
         "INSAT",
         "STUDSAT"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "STUDSAT, launched in 2010, is widely identified as India's first pico-satellite. ANUSAT was India's first university-built satellite, a different distinction. Option D is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 99,
@@ -1196,8 +1212,10 @@
         "Big 4",
         "None of the above"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Brazil, Germany, India and Japan form the G4 group, which supports mutual bids for permanent membership of the United Nations Security Council. Option B is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 100,
@@ -1208,8 +1226,10 @@
         "creating mini forests in urban areas",
         "harvesting wind energy on coastal areas and sea surfaces"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The Miyawaki method is a dense native-tree planting technique used to create small, rapidly developing urban forests. Option C is correct.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 101,
