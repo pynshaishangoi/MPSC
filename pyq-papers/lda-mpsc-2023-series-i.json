@@ -1872,8 +1872,10 @@
         "Saturday",
         "Monday"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "independently_solved",
+      "explanation": "In a leap year, 31 January shifts Friday forward by three days, making 1 February Monday. February has 29 days, so 1 March is Tuesday."
     },
     {
       "number": 150,
