@@ -1525,7 +1525,7 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The chronological order is Rakesh Sharma (1984), Kalpana Chawla (1997), Sunita Williams (2006) and Sirisha Bandla (2021)."
+      "explanation": "Avani Lekhara won her Paralympic medals in rifle shooting."
     },
     {
       "number": 125,
@@ -1536,10 +1536,10 @@
         "Rakesh Sharma, Sunita Williams, Kalpana Chawla, Sirisha Bandla",
         "Kalpana Chawla, Sirisha Bandla, Rakesh Sharma, Sunita Williams"
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Mary is 15th from the right in a line of 45, so she is 31st from the left. The number between positions 10 and 31 is 31 − 10 − 1 = 20."
+      "explanation": "The chronological order is Rakesh Sharma (1984), Kalpana Chawla (1997), Sunita Williams (2006) and Sirisha Bandla (2021)."
     },
     {
       "number": 126,
@@ -1550,10 +1550,10 @@
         "20",
         "21"
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "At 10:20, the minute hand is at 120°. The hour hand is at 310° (10×30° + 20×0.5°). The smaller angle is 170°."
+      "explanation": "Mary is 15th from the right in a line of 45, so she is 31st from the left. There are 31 − 10 − 1 = 20 students between Mary and Amit."
     },
     {
       "number": 127,
@@ -1567,7 +1567,7 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The next 30 September that falls on Tuesday after 30 September 1997 is 30 September 2003."
+      "explanation": "At 10:20, the minute hand is at 120° and the hour hand at 310°. The smaller angle is 170°."
     },
     {
       "number": 128,
@@ -1578,10 +1578,10 @@
         "Tuesday, 2001",
         "Tuesday, 2002"
       ],
-      "answerIndex": null,
+      "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "answerStatus": "unresolved",
-      "explanation": "The source gives rod lengths 78, 104, 117 and 169 cm. Their greatest common divisor is 1 cm, so the total number of pieces is 78 + 104 + 117 + 169 = 468. None of the four printed options matches; the item is defective and cannot be scored."
+      "answerStatus": "scored",
+      "explanation": "The next 30 September falling on Tuesday after 30 September 1997 is 30 September 2003."
     },
     {
       "number": 129,
@@ -1592,10 +1592,10 @@
         "36",
         "43"
       ],
-      "answerIndex": 1,
+      "answerIndex": null,
       "transcriptionStatus": "transcribed",
-      "answerStatus": "scored",
-      "explanation": "The sequence decreases by 18, 16, 14, 12 and 10. Therefore the missing term is 57."
+      "answerStatus": "unresolved",
+      "explanation": "The printed rod lengths are 78, 104, 117 and 169 cm. Their greatest common divisor is 1 cm, giving 468 pieces in total. None of the four printed options matches, so this question is defective."
     },
     {
       "number": 130,
@@ -1606,10 +1606,10 @@
         "59",
         "45"
       ],
-      "answerIndex": null,
+      "answerIndex": 1,
       "transcriptionStatus": "needs_visual_or_logic_review",
-      "answerStatus": "unresolved",
-      "explanation": "The coding rule is not uniquely established by the two examples E = 5 and HOTEL = 12. Different plausible rules produce different values for LAMB, so no option can be selected reliably."
+      "answerStatus": "scored",
+      "explanation": "The differences decrease by 2 each time: −18, −16, −14, −12, −10. The missing number is 57."
     },
     {
       "number": 131,
@@ -1620,10 +1620,10 @@
         "10",
         "26"
       ],
-      "answerIndex": 0,
+      "answerIndex": null,
       "transcriptionStatus": "needs_visual_or_logic_review",
-      "answerStatus": "scored",
-      "explanation": "The wife of Nisha's husband is Nisha. The daughter of Nisha is their daughter, and that daughter's brother is Nisha's son."
+      "answerStatus": "unresolved",
+      "explanation": "The examples E = 5 and HOTEL = 12 do not establish a unique coding rule for LAMB. The result cannot be determined reliably from the information supplied."
     },
     {
       "number": 132,
@@ -1634,10 +1634,10 @@
         "Husband",
         "Maternal uncle"
       ],
-      "answerIndex": null,
+      "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "answerStatus": "unresolved",
-      "explanation": "For a unit journey, the travel times are 0.5/50, 0.25/30 and 0.25/10 hours. The resulting average speed is 300/13 ≈ 23.08 km/h; no printed option gives this value. The nearest option is not an exact answer."
+      "answerStatus": "scored",
+      "explanation": "The wife of Nisha's husband is Nisha. The daughter is Nisha's daughter, and that daughter's brother is Nisha's son."
     },
     {
       "number": 133,
@@ -1648,10 +1648,10 @@
         "24 km/h",
         "18 km/h"
       ],
-      "answerIndex": 1,
+      "answerIndex": null,
       "transcriptionStatus": "transcribed",
-      "answerStatus": "scored",
-      "explanation": "The code for 'books' is the digit common to 253 and 378, which is 3. The code for 'old' is common to 253 and 546, which is 5. The remaining digit in 253 is 2, so 'are' is 2."
+      "answerStatus": "unresolved",
+      "explanation": "The average speed for the stated fractions of the journey is 300/13 ≈ 23.08 km/h. No option gives that value; choosing 24 would only be an unsupported approximation."
     },
     {
       "number": 134,
@@ -1662,10 +1662,10 @@
         "4",
         "5"
       ],
-      "answerIndex": 3,
+      "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The order from left to right is C–A–B–D–E. Therefore C and E occupy the two extremes."
+      "explanation": "'Books' is common to 253 and 378, so it is 3. 'Old' is common to 253 and 546, so it is 5. The remaining digit for 'are' is 2."
     },
     {
       "number": 135,
@@ -1676,10 +1676,10 @@
         "B and D",
         "C and E"
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "A finishes at (4,3). B finishes at (−5,3). Their horizontal separation is 9 km and their vertical separation is zero, so they are 9 km apart."
+      "explanation": "The order is C–A–B–D–E from left to right. C and E sit at the extremes."
     },
     {
       "number": 136,
@@ -1690,10 +1690,10 @@
         "8 km",
         "5 km"
       ],
-      "answerIndex": null,
+      "answerIndex": 1,
       "transcriptionStatus": "transcribed",
-      "answerStatus": "unresolved",
-      "explanation": "The circular-seating clues need a fully verified arrangement before a unique immediate-right neighbour can be confirmed. It is left unscored rather than assigning an unverified option."
+      "answerStatus": "scored",
+      "explanation": "A finishes at (4,3), while B finishes at (−5,3). They are on the same horizontal line and 9 km apart."
     },
     {
       "number": 137,
@@ -1704,10 +1704,10 @@
         "G",
         "Cannot be determined"
       ],
-      "answerIndex": 1,
+      "answerIndex": null,
       "transcriptionStatus": "needs_visual_or_logic_review",
-      "answerStatus": "scored",
-      "explanation": "The differences should halve successively: +64, +32, +16, +8, +4, +2. The sixth term should therefore be 196, not 194."
+      "answerStatus": "unresolved",
+      "explanation": "The circular-seating conditions need a fully verified arrangement before assigning the immediate-right neighbour. This item remains unscored rather than relying on an unverified arrangement."
     },
     {
       "number": 138,
@@ -1718,10 +1718,10 @@
         "192",
         "136"
       ],
-      "answerIndex": null,
+      "answerIndex": 1,
       "transcriptionStatus": "needs_visual_or_logic_review",
-      "answerStatus": "unresolved",
-      "explanation": "The printed number series does not establish a unique consistent pattern from the available terms and options. No single wrong term can be defended reliably."
+      "answerStatus": "scored",
+      "explanation": "The intended differences halve: +64, +32, +16, +8, +4, +2. The sixth term should be 196; the printed 194 is the wrong number."
     },
     {
       "number": 139,
@@ -1732,10 +1732,10 @@
         "55",
         "30"
       ],
-      "answerIndex": 2,
+      "answerIndex": null,
       "transcriptionStatus": "needs_visual_or_logic_review",
-      "answerStatus": "scored",
-      "explanation": "Let the daughter's age be d and the mother's age be m. d + m = 56 and m + 4 = 3(d + 4), so m = 3d + 8. Solving gives d = 12 and m = 44."
+      "answerStatus": "unresolved",
+      "explanation": "The series 21, 30, 37, 55, 85, 131, 197 does not establish a unique consistent rule from the printed terms and choices. It is left unscored."
     },
     {
       "number": 140,
@@ -1746,10 +1746,10 @@
         "12 years, 44 years",
         "21 years, 42 years"
       ],
-      "answerIndex": null,
+      "answerIndex": 2,
       "transcriptionStatus": "transcribed",
-      "answerStatus": "unresolved",
-      "explanation": "The phrase 'three times more than' is ambiguous: it can be read as three times the son's age or three times more than the son's age. The starting ages are therefore not uniquely defined."
+      "answerStatus": "scored",
+      "explanation": "Let daughter = d and mother = m. d + m = 56 and m + 4 = 3(d + 4), so m = 3d + 8. Thus 4d + 8 = 56, d = 12 and m = 44."
     },
     {
       "number": 141,
@@ -1760,10 +1760,10 @@
         "2¾ times",
         "3 times"
       ],
-      "answerIndex": 3,
+      "answerIndex": null,
       "transcriptionStatus": "needs_visual_or_logic_review",
-      "answerStatus": "scored",
-      "explanation": "Let x be the number of ₹20 notes and y the number of ₹50 notes. x + y = 324 and 20x + 50y = 12,450. Solving gives x = 125."
+      "answerStatus": "unresolved",
+      "explanation": "'Three times more than' is ambiguous: it may mean three times as old or three times the son's age in addition to his age. The initial ages cannot be uniquely established."
     },
     {
       "number": 142,
@@ -1774,10 +1774,10 @@
         "110",
         "125"
       ],
-      "answerIndex": null,
+      "answerIndex": 3,
       "transcriptionStatus": "transcribed",
-      "answerStatus": "unresolved",
-      "explanation": "The mathematical expression and printed operator combinations are damaged/duplicated in the source scan. The equation cannot be reconstructed with sufficient confidence to score it."
+      "answerStatus": "scored",
+      "explanation": "Let x be the number of ₹20 notes and y the number of ₹50 notes. x + y = 324 and 20x + 50y = 12,450. Solving gives x = 125."
     },
     {
       "number": 143,
@@ -1788,10 +1788,10 @@
         "+ × +",
         "+ × +"
       ],
-      "answerIndex": 0,
+      "answerIndex": null,
       "transcriptionStatus": "needs_visual_or_logic_review",
-      "answerStatus": "scored",
-      "explanation": "After the turns, Johnny's north–south displacement is zero and his eastward displacement is 20 + 15 = 35 metres. He is 35 m East of the starting point."
+      "answerStatus": "unresolved",
+      "explanation": "The equation and operator choices are damaged in the scan, and the printed choices contain duplicated combinations. There is not enough reliable source information to score this item."
     },
     {
       "number": 144,
@@ -1805,7 +1805,7 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The statements do not imply that the sector should be nationalized, nor do they imply that health insurance is unnecessary for poor people. Neither conclusion follows."
+      "explanation": "After the turns, Johnny's north–south displacement is zero and his eastward displacement is 20 + 15 = 35 metres. He is 35 m East of the start."
     },
     {
       "number": 145,
@@ -1816,10 +1816,10 @@
         "Only conclusion II follows",
         "Either conclusion I or II follows"
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "All shoes are pens, but the statement that some pens are razors does not establish that any shoes are razors. Likewise, no relation between desks and shoes is given. Neither conclusion follows."
+      "explanation": "The statements do not establish that the health-insurance sector should be nationalized, nor that health insurance is unnecessary for poor people. Neither conclusion follows."
     },
     {
       "number": 146,
@@ -1830,10 +1830,10 @@
         "Neither conclusion I nor II follows",
         "Both conclusion I and II follow"
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "transcriptionStatus": "needs_visual_or_logic_review",
       "answerStatus": "scored",
-      "explanation": "The only brother of Danny's father's wife is Danny's maternal/paternal uncle by marriage? Danny's father's wife is his mother; her brother is Danny's maternal uncle, and that uncle's son is Danny's cousin."
+      "explanation": "All shoes are pens, but the statements do not connect shoes to razors or desks. Neither conclusion about some desks/razors being shoes follows."
     },
     {
       "number": 147,
@@ -1844,10 +1844,10 @@
         "Son-in-law",
         "Uncle"
       ],
-      "answerIndex": 3,
+      "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The transformation reverses the letter order and changes the case pattern from uppercase–lowercase–lowercase to lowercase–uppercase–uppercase. Llm therefore becomes mLL."
+      "explanation": "The only brother of Danny's father's wife (his mother) is Danny's maternal uncle. The uncle's son is Danny's cousin."
     },
     {
       "number": 148,
@@ -1858,10 +1858,10 @@
         "MLm",
         "mLL"
       ],
-      "answerIndex": 0,
+      "answerIndex": 3,
       "transcriptionStatus": "needs_visual_or_logic_review",
       "answerStatus": "scored",
-      "explanation": "In a leap year, 31 January shifts 1 January forward by three weekdays, so 1 February is Monday. February has 29 days, shifting the weekday by one more day: 1 March is Tuesday."
+      "explanation": "The relation reverses the letter order and changes the case pattern from uppercase–lowercase–lowercase to lowercase–uppercase–uppercase. Llm becomes mLL."
     },
     {
       "number": 149,
@@ -1874,8 +1874,8 @@
       ],
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "answerStatus": "independently_solved",
-      "explanation": "In a leap year, 31 January shifts Friday forward by three days, making 1 February Monday. February has 29 days, so 1 March is Tuesday."
+      "answerStatus": "scored",
+      "explanation": "In a leap year, 1 January Friday makes 1 February Monday after 31 days. February has 29 days, so 1 March is Tuesday."
     },
     {
       "number": 150,
@@ -1889,7 +1889,7 @@
       "answerIndex": 2,
       "transcriptionStatus": "source_visually_verified",
       "answerStatus": "scored",
-      "explanation": "Comparing logarithms shows 5^100 is smallest: 100 log10(5) ≈ 69.90, compared with 150 log10(3) ≈ 71.57, 250 log10(2) ≈ 75.26 and 200 log10(4) ≈ 120.41."
+      "explanation": "Comparing logarithms: 100 log10(5) ≈ 69.90, 150 log10(3) ≈ 71.57, 250 log10(2) ≈ 75.26 and 200 log10(4) ≈ 120.41. Therefore 5^100 is the smallest."
     }
   ],
   "answerKeyStatus": "independent_answers_added_q111_q150_official_key_comparison_pending"
