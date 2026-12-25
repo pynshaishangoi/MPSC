@@ -1220,8 +1220,10 @@
         "Gujarat",
         "West Bengal"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Gujarat has the longest coastline among the Indian states. Its coastline along the Arabian Sea is longer than that of Tamil Nadu, Andhra Pradesh and West Bengal.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 102,
@@ -1232,8 +1234,10 @@
         "Chandra Shekhar Azad",
         "Sir Muhammad Iqbal"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The slogan “Inquilab Zindabad” is attributed to Maulana Hasrat Mohani, who coined it in 1921. Bhagat Singh and other revolutionaries later popularised it; popular association should not be confused with its origin.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 103,
@@ -1244,8 +1248,10 @@
         "HSBC",
         "Bank of Baroda"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "HSBC installed India's first ATM in Mumbai on 27 June 1987. SBI introduced a floating ATM much later, so it is not the answer to this question.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 104,
@@ -1256,8 +1262,10 @@
         "entomology",
         "epistemology"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Epistemology is the branch of philosophy concerned with knowledge, its sources, justification and limits. Ontology studies being or existence; etymology studies word origins; entomology studies insects.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 105,
@@ -1268,8 +1276,10 @@
         "Smriti Mandhana",
         "Deepti Sharma"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Mithali Raj became the first woman to score a double century in Test cricket when she made 214 against England at Taunton in 2002. The other listed players did not achieve this milestone first.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 106,
@@ -1280,8 +1290,10 @@
         "Meghna Pant",
         "Chetan Bhagat"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The Little Book of Encouragement presents quotations and reflections by the Dalai Lama. Renuka Singh edited the volume, but she is not one of the options.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 107,
@@ -1292,8 +1304,10 @@
         "Jasmine",
         "Foxtail Orchid"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The Lady's Slipper Orchid (Paphiopedilum insigne) is recognised as the state flower of Meghalaya. The other choices are not the state's official floral emblem.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 108,
@@ -1305,7 +1319,9 @@
         "ISRO"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The wording is defective: SpaceX is a private aerospace company, not a space agency. The question appears to intend the first all-civilian orbital mission, Inspiration4, operated by SpaceX, but none of the options is correctly described as a space agency. It is therefore retained as unscored rather than treating a company as an agency.",
+      "answerStatus": "unscored_ambiguous_or_defective"
     },
     {
       "number": 109,
@@ -1316,8 +1332,10 @@
         "Kathak",
         "Kuchipudi"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Birju Maharaj was a renowned exponent of Kathak, the North Indian classical dance form. Kathakali, Bharatanatyam and Kuchipudi are distinct classical dance traditions.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 110,
@@ -1328,8 +1346,10 @@
         "Telegram",
         "Twitter"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Twitter introduced Tip Jar in 2021 as a feature allowing users to send money to selected accounts. Facebook, Signal and Telegram were not the platform named in this question.",
+      "answerStatus": "independently_solved_not_official_key"
     },
     {
       "number": 111,
