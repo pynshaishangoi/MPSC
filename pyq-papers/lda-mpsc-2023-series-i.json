@@ -1877,7 +1877,7 @@
     },
     {
       "number": 150,
-      "text": "Which is the smallest in value among the following numbers? (The superscript notation is unclear in the source scan.)",
+      "text": "Which is the smallest in value among the following numbers?",
       "options": [
         "2²⁵⁰",
         "3¹⁵⁰",
@@ -1885,9 +1885,9 @@
         "4²⁰⁰"
       ],
       "answerIndex": 2,
-      "transcriptionStatus": "needs_visual_check",
+      "transcriptionStatus": "source_visually_verified",
       "answerStatus": "scored",
-      "explanation": "Comparing powers by logarithms: 250 log10(2) ≈ 75.26; 150 log10(3) ≈ 71.57; 100 log10(5) ≈ 69.90; 200 log10(4) ≈ 120.41. Thus 5^100 is the smallest."
+      "explanation": "Comparing logarithms shows 5^100 is smallest: 100 log10(5) ≈ 69.90, compared with 150 log10(3) ≈ 71.57, 250 log10(2) ≈ 75.26 and 200 log10(4) ≈ 120.41."
     }
   ],
   "answerKeyStatus": "independent_answers_added_q111_q150_official_key_comparison_pending"
