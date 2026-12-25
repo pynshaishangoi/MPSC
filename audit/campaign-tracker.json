@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "campaign": "MPSC Smart Study Hub — original practice question ramp-up",
-  "updatedDate": "2026-12-23",
+  "updatedDate": "2026-12-25",
   "repository": "pynshaishangoi/MPSC",
   "repositoryVisibility": "public",
   "mainShaAtAudit": "c298e753fa0989493dd55f8d568bd723c554d38e",
@@ -3264,7 +3264,7 @@
     }
   },
   "latestDailyAudit": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "repository": "pynshaishangoi/MPSC",
     "visibility": "public",
     "defaultBranch": "main",
@@ -3275,78 +3275,93 @@
       "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
       "embeddedQuestionCount": 1413,
       "uniqueIds": 1413,
-      "basis": "Same unchanged main-branch blob as the previously fully parsed and structurally verified canonical file; no canonical file change since that verification.",
-      "buildMarker": "2026-12-11-september-meghalaya-current-affairs",
+      "structuralCheck": "Previously parsed full embedded Q array; unchanged main-branch blob verified again by SHA.",
       "dashboardCountUsesQLength": true,
       "serviceWorkerCache": "mpsc-smart-study-v5-64-20261211"
     },
-    "repositoryState": {
-      "pullRequest": 144,
-      "pullRequestState": "open",
+    "pr144": {
+      "state": "open",
       "draft": true,
       "merged": false,
       "mergeable": true,
-      "headSha": "7adf9e71acd10a9dc2b8104cb13e8e9f9e8cf4a6",
-      "validationRun": 50963202857,
-      "validationConclusion": "success",
-      "note": "Successful validation applies to PR head SHA 7adf9e71. PR remains open/draft and is not merged."
-    },
-    "sourceInventory": {
-      "treeCheckedDate": "2026-12-23",
-      "questionBatchJsonFiles": 23,
-      "pyqPaperJsonFiles": 19,
-      "pyqIndexFiles": 1,
-      "totalQuestionBankJsonFiles": 43,
-      "fullFileContentRetrievalAndCrossSourceComparisonCompleted": false,
-      "priorFullRetrievalDate": "2026-12-18",
-      "priorInventory": {
-        "questionBatchRecords": 821,
-        "pyqRecords": 2572,
-        "exactHistoricalPyqStemOptionClusters": 151,
-        "extraRecordsInHistoricalClusters": 153
-      },
-      "note": "Current main tree confirms 23 question-batch JSON files and 19 PYQ paper JSON files plus pyq-papers/index.json. All file contents were not re-downloaded and compared in this run."
+      "head": "f45e0424f65f3785ea775814edbf01b43e9c9e63",
+      "changedFiles": [
+        "audit/campaign-tracker.json",
+        "audit/dedup-audit-2026-12-16.json",
+        "audit/dedup-audit-2026-12-18.json",
+        "audit/dedup-audit-2026-12-19.json",
+        "audit/dedup-audit-2026-12-20.json",
+        "audit/dedup-audit-2026-12-21.json",
+        "audit/dedup-audit-2026-12-22.json",
+        "audit/dedup-audit-2026-12-23.json"
+      ],
+      "latestWorkflowRun": 51238299279,
+      "latestWorkflowConclusion": "success"
     },
     "duplicateAudit": {
-      "lastFullyVerifiedActiveBankAuditDate": "2026-12-20",
       "exactClusters": 17,
       "recordsInExactClusters": 35,
       "normalizedStemOnlyClustersForReview": 35,
       "semanticReviewCompleted": false,
-      "sourceCorpusSemanticComparisonCompleted": false,
+      "fullSourceCorpusComparisonCompleted": false,
       "candidateCollisionChecksPerformed": false,
-      "historicalPyqClustersCarriedForward": 151
+      "historicalPyqStemOptionClusters": 151,
+      "extraRecordsInHistoricalClusters": 153
+    },
+    "sourceInventory": {
+      "treeCheckedDate": "2026-12-25",
+      "questionBatchJsonFiles": 23,
+      "pyqPaperJsonFiles": 19,
+      "pyqIndexFiles": 1,
+      "totalQuestionBankJsonFiles": 43,
+      "lastFullContentRetrieval": "2026-12-18",
+      "batchRecordsLastRetrieved": 821,
+      "pyqRecordsLastRetrieved": 2572,
+      "fullCurrentCrossSourceParityVerified": false
     },
     "currentPublicSourceReview": {
-      "checkedDate": "2026-12-23",
-      "source": "Official Meghalaya Public Service Commission advertisements and notifications pages",
+      "checkedDate": "2026-12-25",
       "findings": [
         {
-          "notice": "MPSC/ADVT/2026-2027/87",
-          "issueDate": "2026-12-11",
-          "subject": "Extension of Junior Athletic Coach and Junior Archery Coach application deadline to 26 December 2026",
-          "officialIndexUrl": "https://mpsc.meghalaya.gov.in/advertisements.html"
+          "date": "2026-12-22",
+          "source": "MPSC Notifications for Personal Interview",
+          "reference": "No.MPSC/D-25/1/2025-2026/184",
+          "subject": "Lower Division Assistant under Heads of Department [July 2025] personal-interview notice",
+          "url": "https://mpsc.meghalaya.gov.in/notifications-pi.html"
         },
         {
-          "notice": "Advertisement No. 02/2026-2027",
-          "issueDate": "2026-11-26",
-          "subject": "Stenographer Grade III under Heads of Department and Meghalaya Secretariat; applications close 26 December 2026 at 17:00",
-          "officialPdfUrl": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf"
+          "date": "2026-12-14",
+          "source": "MPSC programme PDF",
+          "reference": "MPSC/EX-C/37/2026/20",
+          "subject": "LDA interview programme: January and February 2027 sessions at Tura and Shillong",
+          "url": "https://mpsc.meghalaya.gov.in/programme/Notice15Dec2026a.pdf"
         },
         {
-          "notice": "MPSC/ADVT/2026-2027/85",
-          "issueDate": "2026-12-09",
+          "date": "2026-11-26",
+          "source": "MPSC Advertisement No. 02/2026-2027",
+          "subject": "Stenographer Grade III under Heads of Department and Meghalaya Secretariat; closing 26 December 2026 at 17:00",
+          "url": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf"
+        },
+        {
+          "date": "2026-12-09",
+          "source": "MPSC public notice No. MPSC/ADVT/2026-2027/85",
           "subject": "Assistant Research Officer application deadline extended to 12 January 2027",
-          "officialIndexUrl": "https://mpsc.meghalaya.gov.in/advertisements.html"
+          "url": "https://mpsc.meghalaya.gov.in/advt/Advt09Dec2026.pdf"
         },
         {
-          "notice": "MPSC/D-30/2/2023-2024/23",
-          "issueDate": "2026-12-09",
-          "subject": "Corrigendum/additional eligibility criterion for Assistant Engineer (Mechanical)",
-          "officialIndexUrl": "https://mpsc.meghalaya.gov.in/coradd.html"
+          "date": "2026-12-21",
+          "source": "Meghalaya Government recruitment portal",
+          "subject": "MATI Grade IV Recruitment 2026 portal activated; last date extended to 10 January 2027",
+          "url": "https://meghalaya.gov.in/recruitment"
+        },
+        {
+          "date": "2026-12-22",
+          "source": "Meghalaya Government circulars and office orders",
+          "subject": "Notification regarding promotion, posting and relieving of various IAS officers",
+          "url": "https://meghalaya.gov.in/whats-new"
         }
       ],
-      "note": "Official MPSC index was searched on 23 December. These are monitoring findings; no question was drafted from them."
+      "note": "Public-source monitoring only; no current-affairs questions were drafted or added."
     },
     "production": {
       "target": 150,
@@ -3359,7 +3374,7 @@
       "endingActiveQuestions": 1413,
       "subjectsCovered": [],
       "examTracksCovered": [],
-      "reason": "Complete cross-source content reconciliation and semantic classification remain incomplete; no candidates drafted."
+      "reason": "Full archive/PYQ field parity and semantic reconciliation remain incomplete. No candidates were drafted."
     },
     "ramp": {
       "previousCompletedProductionRun": {
@@ -3370,40 +3385,16 @@
         "targetAchievementRate": 0.9076923076923077,
         "allGatesPassed": true
       },
-      "previousDailyAudit": {
-        "date": "2026-12-22",
-        "mainSha": "edd1eee23255a2009f12e80b46a734db07ae2536",
-        "activeQuestions": 1413,
-        "uniqueIds": 1413,
-        "target": 150,
-        "drafted": 0,
-        "validated": 0,
-        "merged": 0,
-        "netNewActiveUnique": 0,
-        "allGatesPassed": false,
-        "nextTarget": 150,
-        "auditFile": "audit/dedup-audit-2026-12-22.json",
-        "pr": 144,
-        "prStatus": "open-draft-not-merged",
-        "sourceScanDate": "2026-12-22",
-        "officialMpscNoticesReviewed": 4,
-        "officialMeghalayaPressReleaseTopicsReviewed": 3,
-        "fullCrossSourceDedupRefreshCompleted": false,
-        "exactDuplicateClustersCarriedForward": 17,
-        "normalizedStemClustersCarriedForward": 35,
-        "sourceInventoryLastFullRetrieved": "2026-12-18",
-        "deploymentVerified": false,
-        "note": "Fresh official-source lookup completed. No candidates drafted because full archive/PYQ parity and semantic reconciliation remain incomplete. Target held at 150."
-      },
+      "previousDailyAuditDate": "2026-12-23",
       "currentRun": {
-        "date": "2026-12-23",
+        "date": "2026-12-25",
         "target": 150,
         "validated": 0,
         "merged": 0,
         "allGatesPassed": false
       },
       "nextTarget": 150,
-      "reason": "Hold: today's run produced no validated additions; full source and semantic gates remain unresolved."
+      "reason": "Hold at 150: today's production is 0 and cross-source semantic/source gates remain unresolved."
     },
     "deployment": {
       "verified": false,
@@ -3411,13 +3402,25 @@
       "liveContentConfirmed": false
     },
     "cumulativeUniqueAdditions": 532,
-    "remainingTo10000": 8587,
-    "blockers": [
-      "17 exact active-bank duplicate clusters involving 35 records require source reconciliation.",
-      "35 normalized-stem-only clusters require semantic review.",
-      "Full archive ID and field parity has not been verified.",
-      "151 historical PYQ stem-option clusters involving 153 additional records require classification.",
-      "Complete semantic comparison across active bank, all archives and PYQ records remains incomplete."
-    ]
+    "remainingTo10000": 8587
+  },
+  "ramp": {
+    "previousDailyAudit": {
+      "date": "2026-12-23",
+      "target": 150,
+      "validated": 0,
+      "merged": 0,
+      "allGatesPassed": false,
+      "nextTarget": 150
+    },
+    "currentRun": {
+      "date": "2026-12-25",
+      "target": 150,
+      "validated": 0,
+      "merged": 0,
+      "allGatesPassed": false
+    },
+    "nextTarget": 150,
+    "reason": "Hold at 150: today's production is 0 and cross-source semantic/source gates remain unresolved."
   }
 }
