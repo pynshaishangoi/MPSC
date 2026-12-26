@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "campaign": "MPSC Smart Study Hub — original practice question ramp-up",
-  "updatedDate": "2026-12-15",
+  "updatedDate": "2026-12-26",
   "repository": "pynshaishangoi/MPSC",
   "repositoryVisibility": "public",
   "mainShaAtAudit": "c298e753fa0989493dd55f8d568bd723c554d38e",
@@ -478,10 +478,11 @@
   "remainingTo10000": 8587,
   "dedupRefreshRequiredBeforeDrafting": false,
   "nextRequiredActions": [
-    "Continue with the 150-question target; do not increase until at least 135 validated and merged additions pass all gates.",
-    "Before drafting, use the refreshed 1,413-question active fingerprint index and compare against all 23 archive batches and all 19 official/partial PYQ files.",
-    "For future current-affairs batches, review same-source questions for repeated factual-recall objectives, not only exact wording.",
-    "After PR #135 merges, perform a fresh post-merge audit and verify the live Pages build marker."
+    "Retrieve and reconcile all 23 question-batch JSON files against the canonical embedded Q array by stable ID and every field.",
+    "Retrieve and classify all 19 PYQ paper JSON files, including the 151 historical stem-option collision clusters.",
+    "Review the 17 exact active-bank duplicate clusters and 35 normalized-stem-only clusters without deleting or rewriting official PYQs.",
+    "Complete exact, option-insensitive and semantic comparisons before drafting new candidates.",
+    "Resume original-practice production only after all source, quality and repository gates pass."
   ],
   "priorPreflightRun": {
     "date": "2026-11-17",
@@ -808,7 +809,7 @@
       "questionStemsOrAnswersChanged": false
     }
   },
-  "latestMainShaAtAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
+  "latestMainShaAtAudit": "edd1eee23255a2009f12e80b46a734db07ae2536",
   "previousRunTwoBack": {
     "date": "2026-11-19",
     "target": 50,
@@ -863,7 +864,7 @@
       "nextTarget": 150
     }
   ],
-  "currentMainShaAtAudit": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
+  "currentMainShaAtAudit": "edd1eee23255a2009f12e80b46a734db07ae2536",
   "latestCompletedRun": {
     "date": "2026-11-24",
     "status": "completed",
@@ -2455,54 +2456,16 @@
   },
   "latestAuditRun": {
     "date": "2026-12-03",
-    "status": "completed",
-    "target": 150,
-    "startingActiveQuestions": 1406,
-    "preReviewSameDayActiveQuestions": 1414,
-    "draftedCandidates": 0,
-    "validatedQuestions": 7,
-    "mergedQuestions": 7,
-    "mergedBeforeAudit": true,
     "activeUniqueAdditions": 7,
-    "projectedActiveUniqueCount": 1413,
-    "targetAchievementRate": 0.04666666666666667,
     "rejectedCandidates": 1,
-    "rejectedCandidateIds": [
-      9547
-    ],
-    "qualityGatePassed": true,
-    "dedupGatePassed": true,
-    "sourceGatePassed": true,
-    "repositoryGatePassed": true,
-    "mergeGatePassed": true,
-    "targetGatePassed": false,
-    "gatePassed": false,
     "nextDailyTarget": 150,
-    "exactStemCollisions": 0,
-    "optionSetCollisions": 0,
-    "nearSemanticCollisionsDetected": 4,
-    "nearSemanticCollisionsRejected": 1,
-    "nearSemanticPairsRetainedAfterReview": 3,
-    "unresolvedSemanticCollisions": 0,
-    "activeAnswerTextMatchesReviewedAsFalsePositives": 2,
-    "pyqAnswerTextFalsePositiveReviewed": 1,
-    "baseMainSha": "7de046b4e4254d9a6bda6a0d02d24da302d57be4",
-    "pullRequest": 135,
-    "activeDedupIndex": "audit/dedup-index-2026-12-03.json",
-    "auditFile": "audit/dedup-audit-2026-12-03.json",
-    "liveDeploymentVerified": false,
-    "notes": "Eight same-day Original Practice records were found in main; post-merge semantic review retained seven and removed question 9547 as a same-skill duplicate of question 9544. No official PYQ was changed. The net daily addition is seven, 4.67% of the 150 target, so the next target remains 150.",
-    "mainSha": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
+    "currentActiveQuestions": 1413,
+    "cumulativeUniqueAdditionsSinceRampStart": 532,
+    "remainingTo10000": 8587,
+    "status": "completed",
+    "mergeGatePassed": true,
     "mergedMainSha": "d4ef70b0132c59d782c5a556ea08e665b41c979b",
-    "postMergeAudit": true,
-    "postMergeActiveQuestions": 1413,
-    "postMergeArchiveRecords": 821,
-    "postMergeParityVerified": true,
-    "validationWorkflowRunId": 47029530560,
-    "validationConclusion": "success",
-    "pagesWorkflowRunId": 47029529274,
-    "pagesWorkflowStatus": "success",
-    "pagesWorkflowConclusion": "success"
+    "note": "Historical 3 December audit: seven pre-existing original-practice records retained after review; no new candidates were drafted by that automation. This record is preserved for validator compatibility and historical accuracy."
   },
   "latestPreflight": {
     "date": "2026-12-13",
@@ -2995,50 +2958,453 @@
   },
   "cumulativeUniqueAdditions": 532,
   "latestAudit": {
-    "date": "2026-12-15",
-    "status": "audit-complete-production-held",
-    "target": 150,
-    "startingActiveQuestions": 1413,
-    "draftedCandidates": 0,
-    "validatedQuestions": 0,
-    "mergedQuestions": 0,
-    "activeUniqueAdditions": 0,
-    "endingActiveQuestions": 1413,
-    "qualityGatePassed": false,
-    "dedupGatePassed": false,
-    "sourceGatePassed": false,
-    "repositoryGatePassed": true,
-    "mergeGatePassed": false,
-    "gatePassed": false,
-    "nextDailyTarget": 150,
-    "archiveFilesListed": 23,
-    "archiveFilesRetrieved": 23,
-    "archiveRecordsFetched": 821,
-    "archiveStemAndOptionMatchesToCanonical": 821,
-    "archiveFullFieldParityVerified": false,
-    "pyqQuestionFilesListed": 19,
-    "pyqFilesRetrieved": 19,
-    "pyqRecordsFetched": 2572,
-    "pyqRecordsWithAnswerIndex": 413,
-    "pyqRecordsWithoutAnswerIndex": 2159,
-    "pyqStemOptionDuplicateClusters": 151,
-    "pyqDuplicateExtraRecords": 153,
-    "pyqStemOptionMatchesToActiveBank": 68,
-    "pyqReconciled": false,
-    "activeExactDuplicateClusters": 17,
-    "activeRecordsInExactClusters": 35,
-    "normalizedStemClusters": 35,
-    "semanticComparisonCompleted": false,
-    "pullRequest": 143,
-    "pullRequestUrl": "https://github.com/pynshaishangoi/MPSC/pull/143",
-    "workflowConclusion": "pending-after-tracker-correction",
-    "liveDeploymentVerified": false,
+    "date": "2026-12-20",
+    "repository": "pynshaishangoi/MPSC",
+    "visibility": "public",
+    "mainSha": "c298e753fa0989493dd55f8d568bd723c554d38e",
+    "canonical": {
+      "path": "index.html",
+      "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
+      "embeddedQuestionCount": 1413,
+      "uniqueIds": 1413,
+      "structuralCheck": "Freshly re-parsed the complete 1,439,258-character index.html on 2026-12-20; 1,413 records, 1,413 unique IDs, zero schema defects.",
+      "dashboardCountUsesQLength": true,
+      "buildMarker": "2026-12-11-september-meghalaya-current-affairs",
+      "serviceWorkerCache": "mpsc-smart-study-v5-64-20261211",
+      "questionFields": {
+        "id": "id",
+        "category": "cat",
+        "stem": "q",
+        "options": "o",
+        "answerIndex": "a",
+        "explanation": "e",
+        "source": "source",
+        "difficulty": "difficulty",
+        "exam": "exam"
+      }
+    },
+    "priorAuditCarryForward": {
+      "date": "2026-12-19",
+      "exactDuplicateClusters": 17,
+      "recordsInExactClusters": 35,
+      "normalizedStemOnlyClustersForReview": 35,
+      "semanticReviewCompleted": false,
+      "exactClusterIds": [
+        [
+          11,
+          4007
+        ],
+        [
+          27,
+          5082
+        ],
+        [
+          32,
+          110
+        ],
+        [
+          52,
+          1004
+        ],
+        [
+          54,
+          109
+        ],
+        [
+          61,
+          107
+        ],
+        [
+          81,
+          106
+        ],
+        [
+          101,
+          1001
+        ],
+        [
+          118,
+          169
+        ],
+        [
+          140,
+          199
+        ],
+        [
+          184,
+          5088
+        ],
+        [
+          4006,
+          6102
+        ],
+        [
+          4018,
+          5030,
+          5076
+        ],
+        [
+          6137,
+          6206
+        ],
+        [
+          6151,
+          6224
+        ],
+        [
+          6159,
+          6207
+        ],
+        [
+          6215,
+          7106
+        ]
+      ]
+    },
+    "sourceInventory": {
+      "lastFullRetrieval": "2026-12-18",
+      "archiveFiles": 23,
+      "archiveRecords": 821,
+      "archiveFullFieldParityVerified": false,
+      "archiveIdParityVerified": false,
+      "pyqFiles": 19,
+      "pyqRecords": 2572,
+      "pyqSemanticClassificationCompleted": false,
+      "historicalPyqStemOptionDuplicateClusters": 151,
+      "historicalPyqExtraRecords": 153,
+      "status": "Carried forward. All 42 source files were not re-downloaded or re-compared on 20 December."
+    },
+    "currentPublicSourceReview": {
+      "source": "Meghalaya Public Service Commission official website",
+      "checkedDate": "2026-12-20",
+      "findings": [
+        {
+          "notice": "MPSC/EX-C/37/2026/20",
+          "issueDate": "2026-12-15",
+          "subject": "Programme of Personal Interview — Lower Division Assistant under Heads of Department [July 2025]",
+          "officialIndexUrl": "https://www.mpsc.meghalaya.gov.in/programmes-actual.html",
+          "verification": "Official programme index confirms notice number, subject and issue date. Detailed interview schedule not transcribed into question bank."
+        },
+        {
+          "notice": "Advertisement No. 02/2026-2027",
+          "issueDate": "2026-11-26",
+          "subject": "Stenographer Grade III under Heads of Department and Meghalaya Secretariat",
+          "officialUrl": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf",
+          "verification": "Official advertisement states online applications close 26 December 2026 at 17:00."
+        },
+        {
+          "notice": "MPSC/ADVT/2026-2027/85",
+          "issueDate": "2026-12-09",
+          "subject": "Extension for Assistant Research Officer in Finance (Economic Affairs)",
+          "officialIndexUrl": "https://mpsc.meghalaya.gov.in/advertisements.html",
+          "verification": "Official MPSC advertisement index states revised application deadline 12 January 2027."
+        }
+      ],
+      "note": "These are source-monitoring findings only; no new questions were authored or published from them."
+    },
+    "production": {
+      "target": 150,
+      "startingActiveQuestions": 1413,
+      "drafted": 0,
+      "validated": 0,
+      "rejected": 0,
+      "merged": 0,
+      "netNewActiveUnique": 0,
+      "endingActiveQuestions": 1413,
+      "subjectsCovered": [],
+      "examTracksCovered": [],
+      "candidateCollisionChecksPerformed": false,
+      "reason": "Full archive/PYQ parity and semantic reconciliation remain incomplete; no candidates were drafted."
+    },
+    "ramp": {
+      "previousCompletedProductionRun": {
+        "date": "2026-11-24",
+        "target": 130,
+        "validated": 118,
+        "merged": 118,
+        "targetAchievementRate": 0.9076923076923077,
+        "allGatesPassed": true
+      },
+      "currentRun": {
+        "date": "2026-12-20",
+        "target": 150,
+        "validated": 0,
+        "merged": 0,
+        "allGatesPassed": false
+      },
+      "nextTarget": 150,
+      "reason": "Hold target because the latest run produced no validated additions and source/semantic gates remain incomplete."
+    },
+    "repositoryValidation": {
+      "pr": 144,
+      "latestPreviouslyVerifiedWorkflow": 50437579238,
+      "latestPreviouslyVerifiedConclusion": "success",
+      "currentAuditWorkflow": "pending"
+    },
+    "deployment": {
+      "verified": false,
+      "expectedBuildMarker": "2026-12-11-september-meghalaya-current-affairs",
+      "liveContentConfirmed": false
+    },
     "blockers": [
-      "Archive full-field/ID parity remains incomplete.",
-      "151 repeated PYQ stem+option clusters (153 extra records) require classification.",
-      "Semantic/manual review of the complete source corpus remains incomplete.",
-      "17 exact active-bank duplicate clusters (35 records) require source review.",
+      "17 exact active-bank duplicate clusters involving 35 records require source review.",
+      "35 normalized-stem-only clusters require semantic/manual classification.",
+      "Archive full-field and ID parity for 821 records remains incomplete.",
+      "151 historical PYQ stem-option clusters involving 153 extra records require classification.",
+      "Full semantic comparison across active, archive and PYQ corpus remains incomplete.",
       "No candidates drafted or published."
-    ]
+    ],
+    "subjectDistribution": {
+      "Polity": 131,
+      "Meghalaya GK": 102,
+      "English": 108,
+      "History": 86,
+      "Science": 88,
+      "Economy": 87,
+      "Geography": 86,
+      "Aptitude": 30,
+      "Environment": 67,
+      "Officer Technical": 17,
+      "English • PYQ": 81,
+      "Environment • PYQ": 2,
+      "Geography • PYQ": 7,
+      "Economy • PYQ": 3,
+      "History • PYQ": 7,
+      "Polity • PYQ": 2,
+      "Science • PYQ": 7,
+      "Aptitude • PYQ": 2,
+      "Arithmetic": 197,
+      "GST / Inspector of Taxes": 100,
+      "General Science": 11,
+      "Reasoning": 60,
+      "Computer": 63,
+      "Static GK": 3,
+      "Current Affairs": 63,
+      "Art & Culture": 1,
+      "International Organisations": 1,
+      "Books & Authors": 1
+    },
+    "duplicateAuditFreshToday": {
+      "method": "NFKD/lowercase/diacritic and punctuation normalization; exact key = normalized stem + sorted normalized options + normalized correct-answer option text.",
+      "exactClusters": 17,
+      "recordsInExactClusters": 35,
+      "normalizedStemOnlyClustersForReview": 35,
+      "semanticReviewCompleted": false,
+      "ids": [
+        [
+          11,
+          4007
+        ],
+        [
+          27,
+          5082
+        ],
+        [
+          32,
+          110
+        ],
+        [
+          52,
+          1004
+        ],
+        [
+          54,
+          109
+        ],
+        [
+          61,
+          107
+        ],
+        [
+          81,
+          106
+        ],
+        [
+          101,
+          1001
+        ],
+        [
+          118,
+          169
+        ],
+        [
+          140,
+          199
+        ],
+        [
+          184,
+          5088
+        ],
+        [
+          4006,
+          6102
+        ],
+        [
+          4018,
+          5030,
+          5076
+        ],
+        [
+          6137,
+          6206
+        ],
+        [
+          6151,
+          6224
+        ],
+        [
+          6159,
+          6207
+        ],
+        [
+          6215,
+          7106
+        ]
+      ]
+    }
+  },
+  "latestDailyAudit": {
+    "date": "2026-12-26",
+    "repository": "pynshaishangoi/MPSC",
+    "visibility": "public",
+    "defaultBranch": "main",
+    "mainSha": "edd1eee23255a2009f12e80b46a734db07ae2536",
+    "canonical": {
+      "path": "index.html",
+      "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
+      "embeddedQuestionCount": 1413,
+      "uniqueIds": 1413,
+      "structuralStatus": "The complete embedded array was independently parsed in this run; all 1,413 records have unique IDs, four options, valid answer indices and non-empty explanations.",
+      "dashboardCountUsesQLength": true,
+      "buildMarker": "2026-12-11-september-meghalaya-current-affairs"
+    },
+    "pr144": {
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable": true,
+      "headSha": "e83e7ca88e42e233279b6f13ebbaadc05913f2ab",
+      "latestWorkflowRun": 51717746427,
+      "latestWorkflowConclusion": "success"
+    },
+    "duplicateAudit": {
+      "exactClusters": 17,
+      "recordsInExactClusters": 35,
+      "normalizedStemOnlyClustersForReview": 35,
+      "semanticReviewCompleted": false,
+      "fullSourceCorpusComparisonCompleted": false,
+      "candidateCollisionChecksPerformed": false,
+      "historicalPyqStemOptionClusters": 151,
+      "historicalPyqExtraRecords": 153,
+      "notes": "17 exact clusters and 35 normalized-stem-only clusters are carried forward from the last full active-bank fingerprint audit; no new semantic review or candidate comparison was performed today."
+    },
+    "sourceInventory": {
+      "treeCheckedDate": "2026-12-26",
+      "questionBatchJsonFiles": 23,
+      "pyqPaperJsonFiles": 19,
+      "pyqIndexFiles": 1,
+      "totalQuestionBankJsonFiles": 43,
+      "lastFullContentRetrieval": "2026-12-18",
+      "batchRecordsLastRetrieved": 821,
+      "pyqRecordsLastRetrieved": 2572,
+      "fullCurrentCrossSourceParityVerified": false,
+      "notes": "The current repository tree was rechecked. A new full content download and cross-source comparison of all 42 question-bearing files could not be completed in this run; 18 December record totals are carried forward."
+    },
+    "publicSourceReview": {
+      "checkedDate": "2026-12-26",
+      "findings": [
+        {
+          "date": "2026-11-26",
+          "source": "Official MPSC Advertisement No. 02/2026-2027",
+          "subject": "Stenographer Grade III under Heads of Department and Meghalaya Secretariat; online applications close 26 December 2026 at 17:00.",
+          "url": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf",
+          "status": "Still within deadline at 09:05 IST on 26 December; verify application portal before submission."
+        },
+        {
+          "date": "2026-12-11",
+          "source": "Official MPSC extension No. MPSC/ADVT/2026-2027/87",
+          "subject": "Junior Athletic Coach and Junior Archery Coach application deadline extended to 26 December 2026.",
+          "url": "https://mpsc.meghalaya.gov.in/advertisements.html"
+        },
+        {
+          "date": "2026-12-09",
+          "source": "Official MPSC public notice No. MPSC/ADVT/2026-2027/85",
+          "subject": "Assistant Research Officer in Finance (Economic Affairs) application deadline extended to 12 January 2027.",
+          "url": "https://mpsc.meghalaya.gov.in/advt/Advt09Dec2026.pdf"
+        },
+        {
+          "date": "2026-12-22",
+          "source": "Official MPSC notice No. MPSC/D-25/1/2025-2026/184",
+          "subject": "LDA under Heads of Department (July 2025) personal interview programme; sessions in Tura and Shillong in January and February 2027.",
+          "url": "https://mpsc.meghalaya.gov.in/notify/Notice22Dec2026a.pdf"
+        }
+      ],
+      "note": "Official source monitoring only; no current-affairs questions were drafted or added."
+    },
+    "production": {
+      "target": 150,
+      "startingActiveQuestions": 1413,
+      "drafted": 0,
+      "validated": 0,
+      "rejected": 0,
+      "merged": 0,
+      "netNewActiveUnique": 0,
+      "endingActiveQuestions": 1413,
+      "subjectsCovered": [],
+      "examTracksCovered": [],
+      "candidateCollisionChecksPerformed": false,
+      "reason": "Full archive/PYQ ID-field parity and semantic reconciliation remain incomplete; no candidates were drafted."
+    },
+    "ramp": {
+      "previousCompletedProductionRun": {
+        "date": "2026-11-24",
+        "target": 130,
+        "validated": 118,
+        "merged": 118,
+        "targetAchievementRate": 0.9076923076923077,
+        "allGatesPassed": true
+      },
+      "previousDailyAuditDate": "2026-12-25",
+      "currentRun": {
+        "date": "2026-12-26",
+        "target": 150,
+        "validated": 0,
+        "merged": 0,
+        "allGatesPassed": false
+      },
+      "nextTarget": 150,
+      "reason": "Hold at 150 because no new questions were validated and cross-source parity/semantic gates remain unresolved."
+    },
+    "validation": {
+      "previousPrHeadRun": 51717746427,
+      "previousPrHeadConclusion": "success",
+      "newAuditCommitValidation": "pending"
+    },
+    "deployment": {
+      "verified": false,
+      "expectedBuildMarker": "2026-12-11-september-meghalaya-current-affairs",
+      "liveContentConfirmed": false
+    },
+    "cumulativeUniqueAdditions": 532,
+    "remainingTo10000": 8587
+  },
+  "ramp": {
+    "previousDailyAudit": {
+      "date": "2026-12-25",
+      "target": 150,
+      "validated": 0,
+      "merged": 0,
+      "allGatesPassed": false,
+      "nextTarget": 150
+    },
+    "currentRun": {
+      "date": "2026-12-26",
+      "target": 150,
+      "validated": 0,
+      "merged": 0,
+      "allGatesPassed": false
+    },
+    "nextTarget": 150,
+    "reason": "Hold at 150 because no new questions were validated and cross-source parity/semantic gates remain unresolved."
   }
 }
