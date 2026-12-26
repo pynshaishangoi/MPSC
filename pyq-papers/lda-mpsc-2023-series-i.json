@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Source pages 16–20 visually checked. Restored missing printed Q117 (wound watch spring), shifted subsequent question numbering to match the booklet, removed the duplicate OCR placeholder before the final powers question, corrected Q129 rod lengths from the source, and independently answered or explicitly left unresolved Q111–Q150.",
+  "transcriptionNote": "Source pages 16–20 visually checked. Restored missing printed Q117 (wound watch spring), shifted subsequent question numbering to match the booklet, removed the duplicate OCR placeholder before the final powers question, corrected Q129 rod lengths from the source, and independently answered or explicitly left unresolved Q111–Q150. Questions 1–30 independently reviewed against the source pages 2–5; explanations added and genuinely non-unique/defective items left unscored.",
   "questions": [
     {
       "number": 1,
@@ -20,8 +20,9 @@
         "a",
         "Zero article"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Mud” is an uncountable noun used generally here, so it takes no article."
     },
     {
       "number": 2,
@@ -32,8 +33,9 @@
         "to",
         "into"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The usual construction is “welcome someone to a place.”"
     },
     {
       "number": 3,
@@ -44,8 +46,9 @@
         "a",
         "Zero article"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Eggs” is a plural count noun used generally, so the zero article is correct."
     },
     {
       "number": 4,
@@ -56,8 +59,9 @@
         "many",
         "a group"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“A lot of things” is the idiomatic expression; “much” is not used with plural count nouns."
     },
     {
       "number": 5,
@@ -68,8 +72,9 @@
         "met",
         "had met"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Members” is plural, so the verb takes the plural form “meet.”"
     },
     {
       "number": 6,
@@ -80,8 +85,9 @@
         "through",
         "mainly"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The standard expression is “of European stock.”"
     },
     {
       "number": 7,
@@ -93,7 +99,9 @@
         "sad"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "Both “surprised at” and “amazed at” are grammatical and fit the sentence; the options do not yield a unique answer.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 8,
@@ -104,8 +112,9 @@
         "has",
         "could"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Such an event” is singular; the present perfect form is “has never happened.”"
     },
     {
       "number": 9,
@@ -117,7 +126,9 @@
         "unmatched"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Incomparable,” “unparalleled,” and “unmatched” can all describe exceptional beauty; the item is not uniquely answerable.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 10,
@@ -129,7 +140,9 @@
         "waiting"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Since morning” normally calls for “have been waiting,” which is absent from the options.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 11,
@@ -140,8 +153,9 @@
         "into",
         "below"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The natural construction is “dive into the sea.”"
     },
     {
       "number": 12,
@@ -152,8 +166,9 @@
         "had been",
         "has been"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The concert had ended and the children were already asleep; “were” correctly completes the past-tense sentence."
     },
     {
       "number": 13,
@@ -164,8 +179,9 @@
         "his hard-heartedness",
         "his busyness"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Despite his hard-heartedness” is the contrast that makes the sentence coherent."
     },
     {
       "number": 14,
@@ -176,8 +192,9 @@
         "wildly",
         "softly"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Cheered wildly” is the natural collocation for an excited response."
     },
     {
       "number": 15,
@@ -188,8 +205,9 @@
         "have you not",
         "aren't you"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The statement is positive and uses “you’ve”; its negative question tag is “haven’t you?”"
     },
     {
       "number": 16,
@@ -200,8 +218,9 @@
         "have shown up",
         "are showing up"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Neither” is singular, and “showed up” gives the intended past-tense statement."
     },
     {
       "number": 17,
@@ -212,8 +231,9 @@
         "Food",
         "Munching"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The conventional phrase is “food and lodging.”"
     },
     {
       "number": 18,
@@ -224,8 +244,9 @@
         "may be",
         "is"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Walking is the best way…” is a complete present-tense statement."
     },
     {
       "number": 19,
@@ -236,8 +257,9 @@
         "has",
         "have"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Climate” is singular; “has changed” is the present perfect form."
     },
     {
       "number": 20,
@@ -248,8 +270,9 @@
         "alright",
         "funny"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Without freedom, democracy loses its essential meaning; “meaningless” completes the statement."
     },
     {
       "number": 21,
@@ -260,8 +283,9 @@
         "an expert",
         "a powerful man"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“A man on a mission” conveys strong purpose and passion for a job."
     },
     {
       "number": 22,
@@ -272,8 +296,9 @@
         "are wanting",
         "wants"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Who wants to apply” is the correct singular verb construction."
     },
     {
       "number": 23,
@@ -284,8 +309,9 @@
         "but",
         "either"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Or” joins the two alternatives: eating at the café or ordering takeout."
     },
     {
       "number": 24,
@@ -296,8 +322,9 @@
         "while",
         "and"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Where everyone failed” expresses the place or situation in which she succeeded."
     },
     {
       "number": 25,
@@ -308,8 +335,9 @@
         "wave",
         "find"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_check"
+      "answerIndex": 1,
+      "transcriptionStatus": "needs_visual_check",
+      "explanation": "“Direct me to the Post Office” is the correct request for directions."
     },
     {
       "number": 26,
@@ -320,8 +348,9 @@
         "despite",
         "with"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Despite her pleas” means that the pleas did not persuade the jury."
     },
     {
       "number": 27,
@@ -332,8 +361,9 @@
         "above",
         "in"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The fixed expression is “walk on the grass.”"
     },
     {
       "number": 28,
@@ -344,8 +374,9 @@
         "fly",
         "flew"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“How time flies!” is the idiomatic exclamation."
     },
     {
       "number": 29,
@@ -356,8 +387,9 @@
         "hefty",
         "beautiful"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Hefty pay package” is the natural collocation meaning a large or generous package."
     },
     {
       "number": 30,
@@ -368,8 +400,9 @@
         "am calling",
         "was calling"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "The action happened last night, so the simple past “called” is correct."
     },
     {
       "number": 31,
