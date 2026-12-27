@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Source pages 16–20 visually checked. Restored missing printed Q117 (wound watch spring), shifted subsequent question numbering to match the booklet, removed the duplicate OCR placeholder before the final powers question, corrected Q129 rod lengths from the source, and independently answered or explicitly left unresolved Q111–Q150. Questions 1–30 independently reviewed against the source pages 2–5; explanations added and genuinely non-unique/defective items left unscored. Questions 31–36 independently solved and explained after checking the printed statements on source page 5.",
+  "transcriptionNote": "Source pages 16–20 visually checked. Restored missing printed Q117 (wound watch spring), shifted subsequent question numbering to match the booklet, removed the duplicate OCR placeholder before the final powers question, corrected Q129 rod lengths from the source, and independently answered or explicitly left unresolved Q111–Q150. Questions 1–30 independently reviewed against the source pages 2–5; explanations added and genuinely non-unique/defective items left unscored. Questions 31–36 independently solved and explained after checking the printed statements on source page 5. Questions 37–60 visually checked against source pages 7–9; answers and explanations added, with Q60 left unscored because the required adjective is absent from the options.",
   "questions": [
     {
       "number": 1,
@@ -491,8 +491,10 @@
         "(i) and (ii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Sentence (i) is missing the article “a” before “favor.” Sentences (ii) and (iii) are correct, so option A is the matching pair.",
+      "answerStatus": "scored"
     },
     {
       "number": 38,
@@ -503,8 +505,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Sentences (i) and (iii) are correct. In (ii), “interesting” describes the listeners rather than the story; the intended word is “interested.”",
+      "answerStatus": "scored"
     },
     {
       "number": 39,
@@ -515,8 +519,10 @@
         "(ii) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Sentences (i) and (ii) use correct question word order. Sentence (iii) places “how many” incorrectly at the end.",
+      "answerStatus": "scored"
     },
     {
       "number": 40,
@@ -527,8 +533,10 @@
         "(i) and (ii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "All three constructions are grammatical: “monitor in class,” “class monitor,” and the past perfect “had been a class monitor” can each be used in an appropriate context.",
+      "answerStatus": "scored"
     },
     {
       "number": 41,
@@ -539,8 +547,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "All three expressions—“at close range,” “this close,” and “close up”—are idiomatic ways to describe seeing the tiger nearby.",
+      "answerStatus": "scored"
     },
     {
       "number": 42,
@@ -551,8 +561,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Sentences (i) and (iii) are acceptable: “of yesteryears” refers to an earlier era, and “was once” expresses former status. Sentence (ii) incorrectly uses “yesterday” as a modifier for a continuing description.",
+      "answerStatus": "scored"
     },
     {
       "number": 43,
@@ -563,8 +575,10 @@
         "(ii) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Sentences (i) and (ii) are natural and grammatical. Sentence (iii) uses the awkward and non-idiomatic placement “went happy to bed”; the usual expression is “went to bed happy.”",
+      "answerStatus": "scored"
     },
     {
       "number": 44,
@@ -575,8 +589,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Strong” and “powerful” both describe a current that is difficult or dangerous to cross. “Wide” describes breadth, not the force of the current in this context.",
+      "answerStatus": "scored"
     },
     {
       "number": 45,
@@ -587,8 +603,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Sentence (i) is ungrammatical because “heat” is a noun; the adjective “hot” is needed. Sentences (ii) and (iii) are correct.",
+      "answerStatus": "scored"
     },
     {
       "number": 46,
@@ -599,8 +617,10 @@
         "(i) and (ii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "All three are grammatical. “Anything better to do,” “anything to do with your time,” and “anything useful to do” are all valid constructions.",
+      "answerStatus": "scored"
     },
     {
       "number": 47,
@@ -611,8 +631,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Sentences (i) and (iii) correctly use “stop” followed by the gerund “wasting.” Sentence (ii) needs “wasting” and/or the possessive “your” to be natural.",
+      "answerStatus": "scored"
     },
     {
       "number": 48,
@@ -623,8 +645,10 @@
         "(ii) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Sentences (i) and (iii) are correct. In (ii), the verb “exudes” requires the noun “confidence,” not the adjective “confident.”",
+      "answerStatus": "scored"
     },
     {
       "number": 49,
@@ -635,8 +659,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "All three questions are grammatical. “Pairs” in (i) asks about multiple pairs; “pair” in (ii) asks about one pair; (iii) refers to pairs already indicated.",
+      "answerStatus": "scored"
     },
     {
       "number": 50,
@@ -647,8 +673,10 @@
         "(i) and (iii)",
         "(i), (ii) and (iii)"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "Sentences (i) and (ii) express continuous availability using the simple present. Sentence (iii), “is opening at all times,” uses an unsuitable progressive construction for a regular opening schedule.",
+      "answerStatus": "scored"
     },
     {
       "number": 51,
@@ -659,8 +687,10 @@
         "a coward",
         "a warmonger"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“A snake in the grass” is an idiom for a treacherous or deceitful person who conceals disloyalty; “a traitor” is the closest option.",
+      "answerStatus": "scored"
     },
     {
       "number": 52,
@@ -671,8 +701,10 @@
         "enjoy without paying",
         "absolve yourself of guilt"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“You cannot have your cake and eat it too” means you cannot enjoy two mutually incompatible advantages; “have it both ways” is the matching meaning.",
+      "answerStatus": "scored"
     },
     {
       "number": 53,
@@ -683,8 +715,10 @@
         "slapped",
         "doomed"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Wipe the nose of someone” is an idiom meaning to cheat or take advantage of that person. The cashier cheated the employer by submitting false bills.",
+      "answerStatus": "scored"
     },
     {
       "number": 54,
@@ -695,8 +729,10 @@
         "played falsely with others",
         "spend lavishly"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Play ducks and drakes with” property means to spend or use it recklessly and extravagantly. “Spend lavishly” is the matching option.",
+      "answerStatus": "scored"
     },
     {
       "number": 55,
@@ -707,8 +743,10 @@
         "starting a new business",
         "keeping himself busy"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Rest on one's oars” means to stop making an effort after previous work or achievement and take a rest; option B is the closest meaning.",
+      "answerStatus": "scored"
     },
     {
       "number": 56,
@@ -719,8 +757,10 @@
         "malleable",
         "potable"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Malleable” means capable of being shaped or moulded into a desired form, especially when referring to a material.",
+      "answerStatus": "scored"
     },
     {
       "number": 57,
@@ -731,8 +771,10 @@
         "mouthful",
         "luscious"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Luscious” describes food that is richly pleasant or delicious to taste. “Edible” only means fit to be eaten.",
+      "answerStatus": "scored"
     },
     {
       "number": 58,
@@ -743,8 +785,10 @@
         "terrorist",
         "militant"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "explanation": "An anarchist advocates the abolition of government or coercive control; this is the closest definition among the options.",
+      "answerStatus": "scored"
     },
     {
       "number": 59,
@@ -755,8 +799,10 @@
         "imperishable",
         "omnipotent"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "explanation": "“Imperishable” means not liable to perish or be destroyed by time; it best matches the definition.",
+      "answerStatus": "scored"
     },
     {
       "number": 60,
@@ -768,7 +814,9 @@
         "vacillating"
       ],
       "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "transcriptionStatus": "transcribed",
+      "explanation": "The precise adjective for something composed of highly diverse elements is “heterogeneous.” The option “heterogeneity” is a noun, and none of the four printed options gives the required adjective; the item is defective.",
+      "answerStatus": "unresolved"
     },
     {
       "number": 61,
