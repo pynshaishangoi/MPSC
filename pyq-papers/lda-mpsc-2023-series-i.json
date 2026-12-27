@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Source pages 16–20 visually checked. Restored missing printed Q117 (wound watch spring), shifted subsequent question numbering to match the booklet, removed the duplicate OCR placeholder before the final powers question, corrected Q129 rod lengths from the source, and independently answered or explicitly left unresolved Q111–Q150. Questions 1–30 independently reviewed against the source pages 2–5; explanations added and genuinely non-unique/defective items left unscored. Questions 31–36 independently solved and explained after checking the printed statements on source page 5. Questions 37–60 visually checked against source pages 7–9; answers and explanations added, with Q60 left unscored because the required adjective is absent from the options. Official MPSC Series I answer key dated 19 December 2024 located and compared for Q37–60. Differences at Q37, Q40, Q41, Q49 and Q51 are annotated without replacing independent grammatical/lexical judgments. Q60 scored as heterogeneity.",
+  "transcriptionNote": "Source pages 16–20 visually checked. Restored missing printed Q117 (wound watch spring), shifted subsequent question numbering to match the booklet, removed the duplicate OCR placeholder before the final powers question, corrected Q129 rod lengths from the source, and independently answered or explicitly left unresolved Q111–Q150. Questions 1–30 independently reviewed against the source pages 2–5; explanations added and genuinely non-unique/defective items left unscored. Questions 31–36 independently solved and explained after checking the printed statements on source page 5. Questions 37–60 visually checked against source pages 7–9; answers and explanations added, with Q60 left unscored because the required adjective is absent from the options. Official MPSC Series I answer key dated 19 December 2024 located and compared for Q37–60. Differences at Q37, Q40, Q41, Q49 and Q51 are annotated without replacing independent grammatical/lexical judgments. Q60 scored as heterogeneity. Questions 61–75 independently solved and explained using the source vocabulary section and the passage on source page 10; source spellings and option order retained.",
   "questions": [
     {
       "number": 1,
@@ -832,8 +832,10 @@
         "tardy",
         "meticulous"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_check"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "“Punctilious” means extremely attentive to detail and correctness; “meticulous” is its closest synonym."
     },
     {
       "number": 62,
@@ -844,8 +846,10 @@
         "deceitful",
         "veracity"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "needs_visual_check"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "“Mendacious” means dishonest or untruthful; “deceitful” is the matching option."
     },
     {
       "number": 63,
@@ -856,8 +860,10 @@
         "improve",
         "dissemble"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "“Ameliorate” means to make something better or improve it."
     },
     {
       "number": 64,
@@ -868,8 +874,10 @@
         "degrading",
         "thorough"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "“Cursory” means quick and not thorough; “casual” is the closest option among those given."
     },
     {
       "number": 65,
@@ -880,8 +888,10 @@
         "corrupt",
         "accuse"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "To “implicate” someone is to show or involve them in an act or matter, especially wrongdoing."
     },
     {
       "number": 66,
@@ -892,8 +902,10 @@
         "kind",
         "prejudiced"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "“Selfless” is the direct opposite of “selfish”: it describes concern for others rather than oneself."
     },
     {
       "number": 67,
@@ -904,8 +916,10 @@
         "difficult",
         "easy"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "“Uncomfortable” is the direct antonym of “comfortable.”"
     },
     {
       "number": 68,
@@ -916,8 +930,10 @@
         "trivial",
         "not needed"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "“Trivial” means of little importance, making it the clearest antonym of “important.”"
     },
     {
       "number": 69,
@@ -928,8 +944,10 @@
         "overestimate",
         "appreciate"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "To “underestimate” is to judge something as less than it is; the direct opposite is “overestimate.”"
     },
     {
       "number": 70,
@@ -940,8 +958,10 @@
         "bad",
         "dying"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "“Decayed” means deteriorated or rotted; “thriving” expresses healthy growth and is the opposite."
     },
     {
       "number": 71,
@@ -952,8 +972,10 @@
         "a place to populate",
         "an influence"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "In the passage's figurative use, a “breeding place” is an environment in which an attitude or behaviour develops; “a formative space” is the closest choice."
     },
     {
       "number": 72,
@@ -964,8 +986,10 @@
         "coerce",
         "spoil"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "To “pander” is to give in to or gratify someone's wishes or demands, often uncritically."
     },
     {
       "number": 73,
@@ -976,8 +1000,10 @@
         "effect",
         "reason"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "A “symptom” is an observable sign or indication of an underlying condition."
     },
     {
       "number": 74,
@@ -988,8 +1014,10 @@
         "the neighbourhood",
         "the greater community"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "“Society at large” refers to the wider public or the greater community, not just a family, home or neighbourhood."
     },
     {
       "number": 75,
@@ -1000,8 +1028,10 @@
         "stylish life",
         "lifetime"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "“Lifestyle” means a person's or group's way of life."
     },
     {
       "number": 76,
