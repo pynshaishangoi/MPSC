@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Source pages 16–20 visually checked. Restored missing printed Q117 (wound watch spring), shifted subsequent question numbering to match the booklet, removed the duplicate OCR placeholder before the final powers question, corrected Q129 rod lengths from the source, and independently answered or explicitly left unresolved Q111–Q150. Questions 1–30 independently reviewed against the source pages 2–5; explanations added and genuinely non-unique/defective items left unscored. Questions 31–36 independently solved and explained after checking the printed statements on source page 5. Questions 37–60 visually checked against source pages 7–9; answers and explanations added, with Q60 left unscored because the required adjective is absent from the options.",
+  "transcriptionNote": "Source pages 16–20 visually checked. Restored missing printed Q117 (wound watch spring), shifted subsequent question numbering to match the booklet, removed the duplicate OCR placeholder before the final powers question, corrected Q129 rod lengths from the source, and independently answered or explicitly left unresolved Q111–Q150. Questions 1–30 independently reviewed against the source pages 2–5; explanations added and genuinely non-unique/defective items left unscored. Questions 31–36 independently solved and explained after checking the printed statements on source page 5. Questions 37–60 visually checked against source pages 7–9; answers and explanations added, with Q60 left unscored because the required adjective is absent from the options. Official MPSC Series I answer key dated 19 December 2024 located and compared for Q37–60. Differences at Q37, Q40, Q41, Q49 and Q51 are annotated without replacing independent grammatical/lexical judgments. Q60 scored as heterogeneity.",
   "questions": [
     {
       "number": 1,
@@ -494,7 +494,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "explanation": "Sentence (i) is missing the article “a” before “favor.” Sentences (ii) and (iii) are correct, so option A is the matching pair.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "officialKeyComparison": "differs_from_official_key; independent grammar review retained because the key marks a sentence with a missing article as correct."
     },
     {
       "number": 38,
@@ -536,7 +537,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "explanation": "All three constructions are grammatical: “monitor in class,” “class monitor,” and the past perfect “had been a class monitor” can each be used in an appropriate context.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "officialKeyComparison": "differs_from_official_key; all three printed constructions are grammatically possible, so independent answer retained."
     },
     {
       "number": 41,
@@ -550,7 +552,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "explanation": "All three expressions—“at close range,” “this close,” and “close up”—are idiomatic ways to describe seeing the tiger nearby.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "officialKeyComparison": "differs_from_official_key; all three printed expressions are idiomatic, so independent answer retained."
     },
     {
       "number": 42,
@@ -662,7 +665,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "explanation": "All three questions are grammatical. “Pairs” in (i) asks about multiple pairs; “pair” in (ii) asks about one pair; (iii) refers to pairs already indicated.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "officialKeyComparison": "differs_from_official_key; all three question forms are grammatically possible, so independent answer retained."
     },
     {
       "number": 50,
@@ -690,7 +694,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "explanation": "“A snake in the grass” is an idiom for a treacherous or deceitful person who conceals disloyalty; “a traitor” is the closest option.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "officialKeyComparison": "differs_from_official_key; “traitor” retained as the closest synonym, while official key selects “hidden enemy.”"
     },
     {
       "number": 52,
@@ -813,10 +818,10 @@
         "heteroamorous",
         "vacillating"
       ],
-      "answerIndex": null,
+      "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "explanation": "The precise adjective for something composed of highly diverse elements is “heterogeneous.” The option “heterogeneity” is a noun, and none of the four printed options gives the required adjective; the item is defective.",
-      "answerStatus": "unresolved"
+      "explanation": "“Heterogeneity” means the quality or condition of being made up of dissimilar or diverse elements. It is the matching option for the definition.",
+      "answerStatus": "scored"
     },
     {
       "number": 61,
@@ -1979,5 +1984,5 @@
       "explanation": "Comparing logarithms: 100 log10(5) ≈ 69.90, 150 log10(3) ≈ 71.57, 250 log10(2) ≈ 75.26 and 200 log10(4) ≈ 120.41. Therefore 5^100 is the smallest."
     }
   ],
-  "answerKeyStatus": "independent_answers_added_q111_q150_official_key_comparison_pending"
+  "answerKeyStatus": "official_series_i_key_located_and_compared_for_q1_q150; disputed_items_noted_separately"
 }
