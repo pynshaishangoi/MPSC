@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Source pages 16–20 visually checked. Restored missing printed Q117 (wound watch spring), shifted subsequent question numbering to match the booklet, removed the duplicate OCR placeholder before the final powers question, corrected Q129 rod lengths from the source, and independently answered or explicitly left unresolved Q111–Q150. Questions 1–30 independently reviewed against the source pages 2–5; explanations added and genuinely non-unique/defective items left unscored. Questions 31–36 independently solved and explained after checking the printed statements on source page 5. Questions 37–60 visually checked against source pages 7–9; answers and explanations added, with Q60 left unscored because the required adjective is absent from the options. Official MPSC Series I answer key dated 19 December 2024 located and compared for Q37–60. Differences at Q37, Q40, Q41, Q49 and Q51 are annotated without replacing independent grammatical/lexical judgments. Q60 scored as heterogeneity. Questions 61–75 independently solved and explained using the source vocabulary section and the passage on source page 10; source spellings and option order retained. Questions 76–110 visually checked against source pages 11–15 and independently answered with explanations. Q85 is answered as Garo Hills (the source's broad option) because the official Meghalaya health-project record places the first drone station at Jengjal, West Garo Hills.",
+  "transcriptionNote": "Source pages 16–20 visually checked. Restored missing printed Q117 (wound watch spring), shifted subsequent question numbering to match the booklet, removed the duplicate OCR placeholder before the final powers question, corrected Q129 rod lengths from the source, and independently answered or explicitly left unresolved Q111–Q150. Questions 1–30 independently reviewed against the source pages 2–5; explanations added and genuinely non-unique/defective items left unscored. Questions 31–36 independently solved and explained after checking the printed statements on source page 5. Questions 37–60 visually checked against source pages 7–9; answers and explanations added, with Q60 left unscored because the required adjective is absent from the options. Official MPSC Series I answer key dated 19 December 2024 located and compared for Q37–60. Differences at Q37, Q40, Q41, Q49 and Q51 are annotated without replacing independent grammatical/lexical judgments. Q60 scored as heterogeneity. Questions 61–75 independently solved and explained using the source vocabulary section and the passage on source page 10; source spellings and option order retained. Questions 76–110 visually checked against source pages 11–15 and independently answered with explanations. Q85 is answered as Garo Hills (the source's broad option) because the official Meghalaya health-project record places the first drone station at Jengjal, West Garo Hills. Added source booklet metadata, original candidate instructions, all six Part-A section boundaries/directions, Part-B section boundary, and the shared passage for Q66–75. Visually confirmed the exact printed spellings 'Punctilious' and 'Mendacious' on source page 10 and corrected OCR placeholders.",
   "questions": [
     {
       "number": 1,
@@ -22,7 +22,8 @@
       ],
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
-      "explanation": "“Mud” is an uncountable noun used generally here, so it takes no article."
+      "explanation": "“Mud” is an uncountable noun used generally here, so it takes no article.",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 2,
@@ -35,7 +36,8 @@
       ],
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
-      "explanation": "The usual construction is “welcome someone to a place.”"
+      "explanation": "The usual construction is “welcome someone to a place.”",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 3,
@@ -48,7 +50,8 @@
       ],
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
-      "explanation": "“Eggs” is a plural count noun used generally, so the zero article is correct."
+      "explanation": "“Eggs” is a plural count noun used generally, so the zero article is correct.",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 4,
@@ -61,7 +64,8 @@
       ],
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
-      "explanation": "“A lot of things” is the idiomatic expression; “much” is not used with plural count nouns."
+      "explanation": "“A lot of things” is the idiomatic expression; “much” is not used with plural count nouns.",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 5,
@@ -74,7 +78,8 @@
       ],
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
-      "explanation": "“Members” is plural, so the verb takes the plural form “meet.”"
+      "explanation": "“Members” is plural, so the verb takes the plural form “meet.”",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 6,
@@ -87,7 +92,8 @@
       ],
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "explanation": "The standard expression is “of European stock.”"
+      "explanation": "The standard expression is “of European stock.”",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 7,
@@ -101,7 +107,8 @@
       "answerIndex": null,
       "transcriptionStatus": "transcribed",
       "explanation": "Both “surprised at” and “amazed at” are grammatical and fit the sentence; the options do not yield a unique answer.",
-      "answerStatus": "unresolved"
+      "answerStatus": "unresolved",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 8,
@@ -114,7 +121,8 @@
       ],
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
-      "explanation": "“Such an event” is singular; the present perfect form is “has never happened.”"
+      "explanation": "“Such an event” is singular; the present perfect form is “has never happened.”",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 9,
@@ -128,7 +136,8 @@
       "answerIndex": null,
       "transcriptionStatus": "transcribed",
       "explanation": "“Incomparable,” “unparalleled,” and “unmatched” can all describe exceptional beauty; the item is not uniquely answerable.",
-      "answerStatus": "unresolved"
+      "answerStatus": "unresolved",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 10,
@@ -142,7 +151,8 @@
       "answerIndex": null,
       "transcriptionStatus": "transcribed",
       "explanation": "“Since morning” normally calls for “have been waiting,” which is absent from the options.",
-      "answerStatus": "unresolved"
+      "answerStatus": "unresolved",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 11,
@@ -155,7 +165,8 @@
       ],
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
-      "explanation": "The natural construction is “dive into the sea.”"
+      "explanation": "The natural construction is “dive into the sea.”",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 12,
@@ -168,7 +179,8 @@
       ],
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
-      "explanation": "The concert had ended and the children were already asleep; “were” correctly completes the past-tense sentence."
+      "explanation": "The concert had ended and the children were already asleep; “were” correctly completes the past-tense sentence.",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 13,
@@ -181,7 +193,8 @@
       ],
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
-      "explanation": "“Despite his hard-heartedness” is the contrast that makes the sentence coherent."
+      "explanation": "“Despite his hard-heartedness” is the contrast that makes the sentence coherent.",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 14,
@@ -194,7 +207,8 @@
       ],
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
-      "explanation": "“Cheered wildly” is the natural collocation for an excited response."
+      "explanation": "“Cheered wildly” is the natural collocation for an excited response.",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 15,
@@ -207,7 +221,8 @@
       ],
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "explanation": "The statement is positive and uses “you’ve”; its negative question tag is “haven’t you?”"
+      "explanation": "The statement is positive and uses “you’ve”; its negative question tag is “haven’t you?”",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 16,
@@ -220,7 +235,8 @@
       ],
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
-      "explanation": "“Neither” is singular, and “showed up” gives the intended past-tense statement."
+      "explanation": "“Neither” is singular, and “showed up” gives the intended past-tense statement.",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 17,
@@ -233,7 +249,8 @@
       ],
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
-      "explanation": "The conventional phrase is “food and lodging.”"
+      "explanation": "The conventional phrase is “food and lodging.”",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 18,
@@ -246,7 +263,8 @@
       ],
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
-      "explanation": "“Walking is the best way…” is a complete present-tense statement."
+      "explanation": "“Walking is the best way…” is a complete present-tense statement.",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 19,
@@ -259,7 +277,8 @@
       ],
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
-      "explanation": "“Climate” is singular; “has changed” is the present perfect form."
+      "explanation": "“Climate” is singular; “has changed” is the present perfect form.",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 20,
@@ -272,7 +291,8 @@
       ],
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "explanation": "Without freedom, democracy loses its essential meaning; “meaningless” completes the statement."
+      "explanation": "Without freedom, democracy loses its essential meaning; “meaningless” completes the statement.",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 21,
@@ -285,7 +305,8 @@
       ],
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
-      "explanation": "“A man on a mission” conveys strong purpose and passion for a job."
+      "explanation": "“A man on a mission” conveys strong purpose and passion for a job.",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 22,
@@ -298,7 +319,8 @@
       ],
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
-      "explanation": "“Who wants to apply” is the correct singular verb construction."
+      "explanation": "“Who wants to apply” is the correct singular verb construction.",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 23,
@@ -311,7 +333,8 @@
       ],
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
-      "explanation": "“Or” joins the two alternatives: eating at the café or ordering takeout."
+      "explanation": "“Or” joins the two alternatives: eating at the café or ordering takeout.",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 24,
@@ -324,7 +347,8 @@
       ],
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "explanation": "“Where everyone failed” expresses the place or situation in which she succeeded."
+      "explanation": "“Where everyone failed” expresses the place or situation in which she succeeded.",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 25,
@@ -337,7 +361,8 @@
       ],
       "answerIndex": 1,
       "transcriptionStatus": "needs_visual_check",
-      "explanation": "“Direct me to the Post Office” is the correct request for directions."
+      "explanation": "“Direct me to the Post Office” is the correct request for directions.",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 26,
@@ -350,7 +375,8 @@
       ],
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
-      "explanation": "“Despite her pleas” means that the pleas did not persuade the jury."
+      "explanation": "“Despite her pleas” means that the pleas did not persuade the jury.",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 27,
@@ -363,7 +389,8 @@
       ],
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
-      "explanation": "The fixed expression is “walk on the grass.”"
+      "explanation": "The fixed expression is “walk on the grass.”",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 28,
@@ -376,7 +403,8 @@
       ],
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "explanation": "“How time flies!” is the idiomatic exclamation."
+      "explanation": "“How time flies!” is the idiomatic exclamation.",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 29,
@@ -389,7 +417,8 @@
       ],
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
-      "explanation": "“Hefty pay package” is the natural collocation meaning a large or generous package."
+      "explanation": "“Hefty pay package” is the natural collocation meaning a large or generous package.",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 30,
@@ -402,7 +431,8 @@
       ],
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "explanation": "The action happened last night, so the simple past “called” is correct."
+      "explanation": "The action happened last night, so the simple past “called” is correct.",
+      "section": "Part A — General English, Section I"
     },
     {
       "number": 31,
@@ -415,7 +445,8 @@
       ],
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
-      "explanation": "Statements (i) and (ii) are grammatical. Statement (iii) is illogical because people would complain about the noise, not an “irritated bulldozer.”"
+      "explanation": "Statements (i) and (ii) are grammatical. Statement (iii) is illogical because people would complain about the noise, not an “irritated bulldozer.”",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 32,
@@ -428,7 +459,8 @@
       ],
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
-      "explanation": "All three statements are grammatically sound and form a coherent sequence about the dinner party."
+      "explanation": "All three statements are grammatically sound and form a coherent sequence about the dinner party.",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 33,
@@ -441,7 +473,8 @@
       ],
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
-      "explanation": "Statements (i) and (iii) are correct. Statement (ii) should read “invited to speak at the meeting.”"
+      "explanation": "Statements (i) and (iii) are correct. Statement (ii) should read “invited to speak at the meeting.”",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 34,
@@ -454,7 +487,8 @@
       ],
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
-      "explanation": "Statements (ii) and (iii) are correct. Statement (i) needs the adverb “smoothly,” not the adjective “smooth.”"
+      "explanation": "Statements (ii) and (iii) are correct. Statement (i) needs the adverb “smoothly,” not the adjective “smooth.”",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 35,
@@ -467,7 +501,8 @@
       ],
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
-      "explanation": "Statements (i) and (iii) are correct. Statement (ii) is incorrect because the modal “could” takes the base verb “swim.”"
+      "explanation": "Statements (i) and (iii) are correct. Statement (ii) is incorrect because the modal “could” takes the base verb “swim.”",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 36,
@@ -480,7 +515,8 @@
       ],
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
-      "explanation": "All three statements are grammatical and coherent: the question about the principal, the report of his integrity, and the description of his leadership style."
+      "explanation": "All three statements are grammatical and coherent: the question about the principal, the report of his integrity, and the description of his leadership style.",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 37,
@@ -495,7 +531,8 @@
       "transcriptionStatus": "transcribed",
       "explanation": "Sentence (i) is missing the article “a” before “favor.” Sentences (ii) and (iii) are correct, so option A is the matching pair.",
       "answerStatus": "scored",
-      "officialKeyComparison": "differs_from_official_key; independent grammar review retained because the key marks a sentence with a missing article as correct."
+      "officialKeyComparison": "differs_from_official_key; independent grammar review retained because the key marks a sentence with a missing article as correct.",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 38,
@@ -509,7 +546,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "explanation": "Sentences (i) and (iii) are correct. In (ii), “interesting” describes the listeners rather than the story; the intended word is “interested.”",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 39,
@@ -523,7 +561,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "explanation": "Sentences (i) and (ii) use correct question word order. Sentence (iii) places “how many” incorrectly at the end.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 40,
@@ -538,7 +577,8 @@
       "transcriptionStatus": "transcribed",
       "explanation": "All three constructions are grammatical: “monitor in class,” “class monitor,” and the past perfect “had been a class monitor” can each be used in an appropriate context.",
       "answerStatus": "scored",
-      "officialKeyComparison": "differs_from_official_key; all three printed constructions are grammatically possible, so independent answer retained."
+      "officialKeyComparison": "differs_from_official_key; all three printed constructions are grammatically possible, so independent answer retained.",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 41,
@@ -553,7 +593,8 @@
       "transcriptionStatus": "transcribed",
       "explanation": "All three expressions—“at close range,” “this close,” and “close up”—are idiomatic ways to describe seeing the tiger nearby.",
       "answerStatus": "scored",
-      "officialKeyComparison": "differs_from_official_key; all three printed expressions are idiomatic, so independent answer retained."
+      "officialKeyComparison": "differs_from_official_key; all three printed expressions are idiomatic, so independent answer retained.",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 42,
@@ -567,7 +608,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "explanation": "Sentences (i) and (iii) are acceptable: “of yesteryears” refers to an earlier era, and “was once” expresses former status. Sentence (ii) incorrectly uses “yesterday” as a modifier for a continuing description.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 43,
@@ -581,7 +623,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "explanation": "Sentences (i) and (ii) are natural and grammatical. Sentence (iii) uses the awkward and non-idiomatic placement “went happy to bed”; the usual expression is “went to bed happy.”",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 44,
@@ -595,7 +638,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "explanation": "“Strong” and “powerful” both describe a current that is difficult or dangerous to cross. “Wide” describes breadth, not the force of the current in this context.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 45,
@@ -609,7 +653,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "explanation": "Sentence (i) is ungrammatical because “heat” is a noun; the adjective “hot” is needed. Sentences (ii) and (iii) are correct.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 46,
@@ -623,7 +668,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "explanation": "All three are grammatical. “Anything better to do,” “anything to do with your time,” and “anything useful to do” are all valid constructions.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 47,
@@ -637,7 +683,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "explanation": "Sentences (i) and (iii) correctly use “stop” followed by the gerund “wasting.” Sentence (ii) needs “wasting” and/or the possessive “your” to be natural.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 48,
@@ -651,7 +698,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "explanation": "Sentences (i) and (iii) are correct. In (ii), the verb “exudes” requires the noun “confidence,” not the adjective “confident.”",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 49,
@@ -666,7 +714,8 @@
       "transcriptionStatus": "transcribed",
       "explanation": "All three questions are grammatical. “Pairs” in (i) asks about multiple pairs; “pair” in (ii) asks about one pair; (iii) refers to pairs already indicated.",
       "answerStatus": "scored",
-      "officialKeyComparison": "differs_from_official_key; all three question forms are grammatically possible, so independent answer retained."
+      "officialKeyComparison": "differs_from_official_key; all three question forms are grammatically possible, so independent answer retained.",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 50,
@@ -680,7 +729,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "explanation": "Sentences (i) and (ii) express continuous availability using the simple present. Sentence (iii), “is opening at all times,” uses an unsuitable progressive construction for a regular opening schedule.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "section": "Part A — General English, Section II"
     },
     {
       "number": 51,
@@ -695,7 +745,8 @@
       "transcriptionStatus": "transcribed",
       "explanation": "“A snake in the grass” is an idiom for a treacherous or deceitful person who conceals disloyalty; “a traitor” is the closest option.",
       "answerStatus": "scored",
-      "officialKeyComparison": "differs_from_official_key; “traitor” retained as the closest synonym, while official key selects “hidden enemy.”"
+      "officialKeyComparison": "differs_from_official_key; “traitor” retained as the closest synonym, while official key selects “hidden enemy.”",
+      "section": "Part A — General English, Section III"
     },
     {
       "number": 52,
@@ -709,7 +760,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "explanation": "“You cannot have your cake and eat it too” means you cannot enjoy two mutually incompatible advantages; “have it both ways” is the matching meaning.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "section": "Part A — General English, Section III"
     },
     {
       "number": 53,
@@ -723,7 +775,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "explanation": "“Wipe the nose of someone” is an idiom meaning to cheat or take advantage of that person. The cashier cheated the employer by submitting false bills.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "section": "Part A — General English, Section III"
     },
     {
       "number": 54,
@@ -737,7 +790,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "explanation": "“Play ducks and drakes with” property means to spend or use it recklessly and extravagantly. “Spend lavishly” is the matching option.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "section": "Part A — General English, Section III"
     },
     {
       "number": 55,
@@ -751,7 +805,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "explanation": "“Rest on one's oars” means to stop making an effort after previous work or achievement and take a rest; option B is the closest meaning.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "section": "Part A — General English, Section III"
     },
     {
       "number": 56,
@@ -765,7 +820,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "explanation": "“Malleable” means capable of being shaped or moulded into a desired form, especially when referring to a material.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "section": "Part A — General English, Section IV"
     },
     {
       "number": 57,
@@ -779,7 +835,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "explanation": "“Luscious” describes food that is richly pleasant or delicious to taste. “Edible” only means fit to be eaten.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "section": "Part A — General English, Section IV"
     },
     {
       "number": 58,
@@ -793,7 +850,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "explanation": "An anarchist advocates the abolition of government or coercive control; this is the closest definition among the options.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "section": "Part A — General English, Section IV"
     },
     {
       "number": 59,
@@ -807,7 +865,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "explanation": "“Imperishable” means not liable to perish or be destroyed by time; it best matches the definition.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "section": "Part A — General English, Section IV"
     },
     {
       "number": 60,
@@ -821,11 +880,12 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "explanation": "“Heterogeneity” means the quality or condition of being made up of dissimilar or diverse elements. It is the matching option for the definition.",
-      "answerStatus": "scored"
+      "answerStatus": "scored",
+      "section": "Part A — General English, Section IV"
     },
     {
       "number": 61,
-      "text": "Punctilious (word appears OCR-corrupted in the source)",
+      "text": "Punctilious",
       "options": [
         "careless",
         "apathetic",
@@ -835,11 +895,12 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "“Punctilious” means extremely attentive to detail and correctness; “meticulous” is its closest synonym."
+      "explanation": "“Punctilious” means extremely attentive to detail and correctness; “meticulous” is its closest synonym.",
+      "section": "Part A — General English, Section V"
     },
     {
       "number": 62,
-      "text": "Mendacious (word appears OCR-corrupted in the source)",
+      "text": "Mendacious",
       "options": [
         "broken",
         "truthful",
@@ -849,7 +910,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "“Mendacious” means dishonest or untruthful; “deceitful” is the matching option."
+      "explanation": "“Mendacious” means dishonest or untruthful; “deceitful” is the matching option.",
+      "section": "Part A — General English, Section V"
     },
     {
       "number": 63,
@@ -863,7 +925,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "“Ameliorate” means to make something better or improve it."
+      "explanation": "“Ameliorate” means to make something better or improve it.",
+      "section": "Part A — General English, Section V"
     },
     {
       "number": 64,
@@ -877,7 +940,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "“Cursory” means quick and not thorough; “casual” is the closest option among those given."
+      "explanation": "“Cursory” means quick and not thorough; “casual” is the closest option among those given.",
+      "section": "Part A — General English, Section V"
     },
     {
       "number": 65,
@@ -891,7 +955,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "To “implicate” someone is to show or involve them in an act or matter, especially wrongdoing."
+      "explanation": "To “implicate” someone is to show or involve them in an act or matter, especially wrongdoing.",
+      "section": "Part A — General English, Section V"
     },
     {
       "number": 66,
@@ -905,7 +970,9 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "“Selfless” is the direct opposite of “selfish”: it describes concern for others rather than oneself."
+      "explanation": "“Selfless” is the direct opposite of “selfish”: it describes concern for others rather than oneself.",
+      "section": "Part A — General English, Section VI",
+      "passage": "Too many parents these days can't say 'No' to their kids. As a result, they find themselves raising children who are wilful, selfish and demanding. Most parents would rather pander to their child's whims and demands than risk a temper tantrum.\n\nStudies have shown that this is partly a symptom of the parent's guilt at leaving their children to themselves for long hours while they go out to work. It is true that working parents have become the norm in today's world, necessitated by the growing cost of living and the desire for a better and more comfortable lifestyle. At the same time, however, one must remember that it is vitally important to make time for the family, particularly the children. Unless children are taught the values of life at an early stage, they will grow up to be poorer individuals and be a burden to their family and to society at large. We can never underestimate the power of good parenting. It is the home that is the breeding place of either good or bad. Many a society has decayed or thrived because of the influence of the home and family. Let us, therefore, train our children well. They are the hope of the future."
     },
     {
       "number": 67,
@@ -919,7 +986,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "“Uncomfortable” is the direct antonym of “comfortable.”"
+      "explanation": "“Uncomfortable” is the direct antonym of “comfortable.”",
+      "section": "Part A — General English, Section VI"
     },
     {
       "number": 68,
@@ -933,7 +1001,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "“Trivial” means of little importance, making it the clearest antonym of “important.”"
+      "explanation": "“Trivial” means of little importance, making it the clearest antonym of “important.”",
+      "section": "Part A — General English, Section VI"
     },
     {
       "number": 69,
@@ -947,7 +1016,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "To “underestimate” is to judge something as less than it is; the direct opposite is “overestimate.”"
+      "explanation": "To “underestimate” is to judge something as less than it is; the direct opposite is “overestimate.”",
+      "section": "Part A — General English, Section VI"
     },
     {
       "number": 70,
@@ -961,7 +1031,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "“Decayed” means deteriorated or rotted; “thriving” expresses healthy growth and is the opposite."
+      "explanation": "“Decayed” means deteriorated or rotted; “thriving” expresses healthy growth and is the opposite.",
+      "section": "Part A — General English, Section VI"
     },
     {
       "number": 71,
@@ -975,7 +1046,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "In the passage's figurative use, a “breeding place” is an environment in which an attitude or behaviour develops; “a formative space” is the closest choice."
+      "explanation": "In the passage's figurative use, a “breeding place” is an environment in which an attitude or behaviour develops; “a formative space” is the closest choice.",
+      "section": "Part A — General English, Section VI"
     },
     {
       "number": 72,
@@ -989,7 +1061,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "To “pander” is to give in to or gratify someone's wishes or demands, often uncritically."
+      "explanation": "To “pander” is to give in to or gratify someone's wishes or demands, often uncritically.",
+      "section": "Part A — General English, Section VI"
     },
     {
       "number": 73,
@@ -1003,7 +1076,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "A “symptom” is an observable sign or indication of an underlying condition."
+      "explanation": "A “symptom” is an observable sign or indication of an underlying condition.",
+      "section": "Part A — General English, Section VI"
     },
     {
       "number": 74,
@@ -1017,7 +1091,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "“Society at large” refers to the wider public or the greater community, not just a family, home or neighbourhood."
+      "explanation": "“Society at large” refers to the wider public or the greater community, not just a family, home or neighbourhood.",
+      "section": "Part A — General English, Section VI"
     },
     {
       "number": 75,
@@ -1031,7 +1106,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "“Lifestyle” means a person's or group's way of life."
+      "explanation": "“Lifestyle” means a person's or group's way of life.",
+      "section": "Part A — General English, Section VI"
     },
     {
       "number": 76,
@@ -1045,7 +1121,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Iltutmish introduced the silver tanka and copper jital as standard Delhi Sultanate coinage; the option naming him is C."
+      "explanation": "Iltutmish introduced the silver tanka and copper jital as standard Delhi Sultanate coinage; the option naming him is C.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 77,
@@ -1059,7 +1136,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Gandikota Canyon in Andhra Pradesh is commonly called the Grand Canyon of India because of its deep gorge and layered rock formations."
+      "explanation": "Gandikota Canyon in Andhra Pradesh is commonly called the Grand Canyon of India because of its deep gorge and layered rock formations.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 78,
@@ -1073,7 +1151,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The demographic dividend refers to the economic opportunity created when the working-age share of a population is relatively large; option D describes this youthful age structure."
+      "explanation": "The demographic dividend refers to the economic opportunity created when the working-age share of a population is relatively large; option D describes this youthful age structure.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 79,
@@ -1087,7 +1166,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Vitamin B is water-soluble. Vitamins A, D and K are fat-soluble."
+      "explanation": "Vitamin B is water-soluble. Vitamins A, D and K are fat-soluble.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 80,
@@ -1101,7 +1181,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The 2024 Summer Olympic Games were held in Paris, France."
+      "explanation": "The 2024 Summer Olympic Games were held in Paris, France.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 81,
@@ -1115,7 +1196,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Entomology is the branch of zoology concerned with the study of insects."
+      "explanation": "Entomology is the branch of zoology concerned with the study of insects.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 82,
@@ -1129,7 +1211,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The Statue of Unity stands near the Sardar Sarovar Dam on the Narmada River in Gujarat."
+      "explanation": "The Statue of Unity stands near the Sardar Sarovar Dam on the Narmada River in Gujarat.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 83,
@@ -1143,7 +1226,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Grand Central Terminal in New York is widely identified as the world's largest railway station by number of platforms; it has 44 platforms."
+      "explanation": "Grand Central Terminal in New York is widely identified as the world's largest railway station by number of platforms; it has 44 platforms.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 84,
@@ -1157,7 +1241,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The UN Framework Convention on Climate Change addresses the stabilisation and reduction of greenhouse-gas concentrations; option D is the broadest correct description."
+      "explanation": "The UN Framework Convention on Climate Change addresses the stabilisation and reduction of greenhouse-gas concentrations; option D is the broadest correct description.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 85,
@@ -1171,7 +1256,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The state's first dedicated health-drone station was established at Jengjal Sub-divisional Hospital in West Garo Hills. The option says Garo Hills rather than the precise district, so D is the closest available choice."
+      "explanation": "The state's first dedicated health-drone station was established at Jengjal Sub-divisional Hospital in West Garo Hills. The option says Garo Hills rather than the precise district, so D is the closest available choice.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 86,
@@ -1185,7 +1271,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The Quad consists of Australia, India, Japan and the United States. The United Kingdom is not a member."
+      "explanation": "The Quad consists of Australia, India, Japan and the United States. The United Kingdom is not a member.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 87,
@@ -1199,7 +1286,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "NASA's James Webb Space Telescope launched on 25 December 2021."
+      "explanation": "NASA's James Webb Space Telescope launched on 25 December 2021.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 88,
@@ -1213,7 +1301,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Electrical resistance is measured in ohms (Ω). Farad measures capacitance, volt potential difference and ampere current."
+      "explanation": "Electrical resistance is measured in ohms (Ω). Farad measures capacitance, volt potential difference and ampere current.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 89,
@@ -1227,7 +1316,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Men's hockey was introduced at the Asian Games at the 1958 Games in Tokyo."
+      "explanation": "Men's hockey was introduced at the Asian Games at the 1958 Games in Tokyo.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 90,
@@ -1241,7 +1331,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The First Anglo-Sikh War ended with the Treaty of Lahore, signed in March 1846."
+      "explanation": "The First Anglo-Sikh War ended with the Treaty of Lahore, signed in March 1846.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 91,
@@ -1255,7 +1346,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The Rangaswamy Cup is a major Indian men's hockey tournament trophy."
+      "explanation": "The Rangaswamy Cup is a major Indian men's hockey tournament trophy.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 92,
@@ -1269,7 +1361,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The Dhola–Sadiya (Bhupen Hazarika Setu) bridge crosses the Lohit River, a tributary of the Brahmaputra."
+      "explanation": "The Dhola–Sadiya (Bhupen Hazarika Setu) bridge crosses the Lohit River, a tributary of the Brahmaputra.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 93,
@@ -1283,7 +1376,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "South Korea launched the world's first nationwide commercial 5G mobile network in April 2019."
+      "explanation": "South Korea launched the world's first nationwide commercial 5G mobile network in April 2019.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 94,
@@ -1297,7 +1391,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Union Home Minister Amit Shah inaugurated the Greater Sohra Water Supply Scheme in Meghalaya."
+      "explanation": "Union Home Minister Amit Shah inaugurated the Greater Sohra Water Supply Scheme in Meghalaya.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 95,
@@ -1311,7 +1406,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "India's Goods and Services Tax came into effect on 1 July 2017."
+      "explanation": "India's Goods and Services Tax came into effect on 1 July 2017.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 96,
@@ -1325,7 +1421,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Modern lawn tennis was developed in England; Harry Gem and Augurio Perera pioneered an early lawn-tennis form in Birmingham, matching option A."
+      "explanation": "Modern lawn tennis was developed in England; Harry Gem and Augurio Perera pioneered an early lawn-tennis form in Birmingham, matching option A.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 97,
@@ -1339,7 +1436,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Australia introduced the Green Army environmental conservation programme in 2014, engaging young people in practical habitat and restoration work."
+      "explanation": "Australia introduced the Green Army environmental conservation programme in 2014, engaging young people in practical habitat and restoration work.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 98,
@@ -1353,7 +1451,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "STUDSAT, developed by students from Indian engineering colleges, is identified as India's first pico-satellite."
+      "explanation": "STUDSAT, developed by students from Indian engineering colleges, is identified as India's first pico-satellite.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 99,
@@ -1367,7 +1466,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The G4 is the grouping of Brazil, Germany, India and Japan, which mutually support one another's bids for permanent UN Security Council seats."
+      "explanation": "The G4 is the grouping of Brazil, Germany, India and Japan, which mutually support one another's bids for permanent UN Security Council seats.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 100,
@@ -1381,7 +1481,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The Miyawaki method creates dense, diverse native mini-forests, often in small urban spaces."
+      "explanation": "The Miyawaki method creates dense, diverse native mini-forests, often in small urban spaces.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 101,
@@ -1395,7 +1496,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Gujarat has India's longest coastline among the states."
+      "explanation": "Gujarat has India's longest coastline among the states.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 102,
@@ -1409,7 +1511,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Maulana Hasrat Mohani coined the slogan 'Inquilab Zindabad'; Bhagat Singh later popularised it."
+      "explanation": "Maulana Hasrat Mohani coined the slogan 'Inquilab Zindabad'; Bhagat Singh later popularised it.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 103,
@@ -1423,7 +1526,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "HSBC introduced India's first ATM in Mumbai in 1987."
+      "explanation": "HSBC introduced India's first ATM in Mumbai in 1987.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 104,
@@ -1437,7 +1541,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Epistemology is the branch of philosophy concerned with knowledge, its nature, sources and justification."
+      "explanation": "Epistemology is the branch of philosophy concerned with knowledge, its nature, sources and justification.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 105,
@@ -1451,7 +1556,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Mithali Raj scored 214 against England in 2002, becoming the first woman to score a double century in women's Test cricket."
+      "explanation": "Mithali Raj scored 214 against England in 2002, becoming the first woman to score a double century in women's Test cricket.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 106,
@@ -1465,7 +1571,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Meghna Pant is the author of The Little Book of Encouragement."
+      "explanation": "Meghna Pant is the author of The Little Book of Encouragement.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 107,
@@ -1479,7 +1586,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The State Flower of Meghalaya is the Lady's Slipper Orchid (Paphiopedilum insigne)."
+      "explanation": "The State Flower of Meghalaya is the Lady's Slipper Orchid (Paphiopedilum insigne).",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 108,
@@ -1493,7 +1601,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "SpaceX launched Inspiration4, the first all-civilian orbital spaceflight, in September 2021."
+      "explanation": "SpaceX launched Inspiration4, the first all-civilian orbital spaceflight, in September 2021.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 109,
@@ -1507,7 +1616,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Birju Maharaj was a leading exponent of the Kathak classical dance form."
+      "explanation": "Birju Maharaj was a leading exponent of the Kathak classical dance form.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 110,
@@ -1521,7 +1631,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Twitter introduced Tip Jar as a feature allowing users to send money to selected accounts."
+      "explanation": "Twitter introduced Tip Jar as a feature allowing users to send money to selected accounts.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 111,
@@ -1535,7 +1646,8 @@
       "answerIndex": null,
       "transcriptionStatus": "transcribed",
       "answerStatus": "unresolved",
-      "explanation": "The question asks which state was first to table a paperless budget, but the claim depends on how 'paperless budget' is defined and the source/key needs confirmation. It is left unscored rather than guessing."
+      "explanation": "The question asks which state was first to table a paperless budget, but the claim depends on how 'paperless budget' is defined and the source/key needs confirmation. It is left unscored rather than guessing.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 112,
@@ -1549,7 +1661,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The United Kingdom was the first country to authorize the Oxford–AstraZeneca COVID-19 vaccine for use. 'England' is the option used in the question."
+      "explanation": "The United Kingdom was the first country to authorize the Oxford–AstraZeneca COVID-19 vaccine for use. 'England' is the option used in the question.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 113,
@@ -1563,7 +1676,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Parakram Diwas is observed on 23 January to mark the birth anniversary of Netaji Subhas Chandra Bose."
+      "explanation": "Parakram Diwas is observed on 23 January to mark the birth anniversary of Netaji Subhas Chandra Bose.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 114,
@@ -1577,7 +1691,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The large floating solar project on the Narmada is associated with Madhya Pradesh."
+      "explanation": "The large floating solar project on the Narmada is associated with Madhya Pradesh.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 115,
@@ -1591,7 +1706,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "National Youth Day is observed on 12 January, the birth anniversary of Swami Vivekananda."
+      "explanation": "National Youth Day is observed on 12 January, the birth anniversary of Swami Vivekananda.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 116,
@@ -1605,7 +1721,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Gandhi's first major public appearance in India after returning from South Africa was at the inauguration of Banaras Hindu University in February 1916."
+      "explanation": "Gandhi's first major public appearance in India after returning from South Africa was at the inauguration of Banaras Hindu University in February 1916.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 117,
@@ -1619,7 +1736,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "source_visually_verified",
       "answerStatus": "scored",
-      "explanation": "A wound watch spring stores elastic potential energy because work is done to deform it."
+      "explanation": "A wound watch spring stores elastic potential energy because work is done to deform it.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 118,
@@ -1633,7 +1751,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Water expands on freezing, so its density decreases."
+      "explanation": "Water expands on freezing, so its density decreases.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 119,
@@ -1647,7 +1766,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "URL stands for Uniform Resource Locator, the address used to locate a resource on the internet."
+      "explanation": "URL stands for Uniform Resource Locator, the address used to locate a resource on the internet.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 120,
@@ -1661,7 +1781,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "India and Sri Lanka are separated by the Palk Strait."
+      "explanation": "India and Sri Lanka are separated by the Palk Strait.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 121,
@@ -1675,7 +1796,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The household sector has historically contributed the largest share of gross domestic savings in India."
+      "explanation": "The household sector has historically contributed the largest share of gross domestic savings in India.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 122,
@@ -1689,7 +1811,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Jallikattu is a traditional Tamil sport involving the handling of bulls."
+      "explanation": "Jallikattu is a traditional Tamil sport involving the handling of bulls.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 123,
@@ -1703,7 +1826,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The Sangai Festival is celebrated in Manipur and showcases the state's culture and heritage."
+      "explanation": "The Sangai Festival is celebrated in Manipur and showcases the state's culture and heritage.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 124,
@@ -1717,7 +1841,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Avani Lekhara won her Paralympic medals in rifle shooting."
+      "explanation": "Avani Lekhara won her Paralympic medals in rifle shooting.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 125,
@@ -1731,7 +1856,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The chronological order is Rakesh Sharma (1984), Kalpana Chawla (1997), Sunita Williams (2006) and Sirisha Bandla (2021)."
+      "explanation": "The chronological order is Rakesh Sharma (1984), Kalpana Chawla (1997), Sunita Williams (2006) and Sirisha Bandla (2021).",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 126,
@@ -1745,7 +1871,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Mary is 15th from the right in a line of 45, so she is 31st from the left. There are 31 − 10 − 1 = 20 students between Mary and Amit."
+      "explanation": "Mary is 15th from the right in a line of 45, so she is 31st from the left. There are 31 − 10 − 1 = 20 students between Mary and Amit.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 127,
@@ -1759,7 +1886,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "At 10:20, the minute hand is at 120° and the hour hand at 310°. The smaller angle is 170°."
+      "explanation": "At 10:20, the minute hand is at 120° and the hour hand at 310°. The smaller angle is 170°.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 128,
@@ -1773,7 +1901,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The next 30 September falling on Tuesday after 30 September 1997 is 30 September 2003."
+      "explanation": "The next 30 September falling on Tuesday after 30 September 1997 is 30 September 2003.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 129,
@@ -1787,7 +1916,8 @@
       "answerIndex": null,
       "transcriptionStatus": "transcribed",
       "answerStatus": "unresolved",
-      "explanation": "The printed rod lengths are 78, 104, 117 and 169 cm. Their greatest common divisor is 1 cm, giving 468 pieces in total. None of the four printed options matches, so this question is defective."
+      "explanation": "The printed rod lengths are 78, 104, 117 and 169 cm. Their greatest common divisor is 1 cm, giving 468 pieces in total. None of the four printed options matches, so this question is defective.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 130,
@@ -1801,7 +1931,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "needs_visual_or_logic_review",
       "answerStatus": "scored",
-      "explanation": "The differences decrease by 2 each time: −18, −16, −14, −12, −10. The missing number is 57."
+      "explanation": "The differences decrease by 2 each time: −18, −16, −14, −12, −10. The missing number is 57.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 131,
@@ -1815,7 +1946,8 @@
       "answerIndex": null,
       "transcriptionStatus": "needs_visual_or_logic_review",
       "answerStatus": "unresolved",
-      "explanation": "The examples E = 5 and HOTEL = 12 do not establish a unique coding rule for LAMB. The result cannot be determined reliably from the information supplied."
+      "explanation": "The examples E = 5 and HOTEL = 12 do not establish a unique coding rule for LAMB. The result cannot be determined reliably from the information supplied.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 132,
@@ -1829,7 +1961,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The wife of Nisha's husband is Nisha. The daughter is Nisha's daughter, and that daughter's brother is Nisha's son."
+      "explanation": "The wife of Nisha's husband is Nisha. The daughter is Nisha's daughter, and that daughter's brother is Nisha's son.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 133,
@@ -1843,7 +1976,8 @@
       "answerIndex": null,
       "transcriptionStatus": "transcribed",
       "answerStatus": "unresolved",
-      "explanation": "The average speed for the stated fractions of the journey is 300/13 ≈ 23.08 km/h. No option gives that value; choosing 24 would only be an unsupported approximation."
+      "explanation": "The average speed for the stated fractions of the journey is 300/13 ≈ 23.08 km/h. No option gives that value; choosing 24 would only be an unsupported approximation.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 134,
@@ -1857,7 +1991,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "'Books' is common to 253 and 378, so it is 3. 'Old' is common to 253 and 546, so it is 5. The remaining digit for 'are' is 2."
+      "explanation": "'Books' is common to 253 and 378, so it is 3. 'Old' is common to 253 and 546, so it is 5. The remaining digit for 'are' is 2.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 135,
@@ -1871,7 +2006,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The order is C–A–B–D–E from left to right. C and E sit at the extremes."
+      "explanation": "The order is C–A–B–D–E from left to right. C and E sit at the extremes.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 136,
@@ -1885,7 +2021,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "A finishes at (4,3), while B finishes at (−5,3). They are on the same horizontal line and 9 km apart."
+      "explanation": "A finishes at (4,3), while B finishes at (−5,3). They are on the same horizontal line and 9 km apart.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 137,
@@ -1899,7 +2036,8 @@
       "answerIndex": null,
       "transcriptionStatus": "needs_visual_or_logic_review",
       "answerStatus": "unresolved",
-      "explanation": "The circular-seating conditions need a fully verified arrangement before assigning the immediate-right neighbour. This item remains unscored rather than relying on an unverified arrangement."
+      "explanation": "The circular-seating conditions need a fully verified arrangement before assigning the immediate-right neighbour. This item remains unscored rather than relying on an unverified arrangement.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 138,
@@ -1913,7 +2051,8 @@
       "answerIndex": 1,
       "transcriptionStatus": "needs_visual_or_logic_review",
       "answerStatus": "scored",
-      "explanation": "The intended differences halve: +64, +32, +16, +8, +4, +2. The sixth term should be 196; the printed 194 is the wrong number."
+      "explanation": "The intended differences halve: +64, +32, +16, +8, +4, +2. The sixth term should be 196; the printed 194 is the wrong number.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 139,
@@ -1927,7 +2066,8 @@
       "answerIndex": null,
       "transcriptionStatus": "needs_visual_or_logic_review",
       "answerStatus": "unresolved",
-      "explanation": "The series 21, 30, 37, 55, 85, 131, 197 does not establish a unique consistent rule from the printed terms and choices. It is left unscored."
+      "explanation": "The series 21, 30, 37, 55, 85, 131, 197 does not establish a unique consistent rule from the printed terms and choices. It is left unscored.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 140,
@@ -1941,7 +2081,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Let daughter = d and mother = m. d + m = 56 and m + 4 = 3(d + 4), so m = 3d + 8. Thus 4d + 8 = 56, d = 12 and m = 44."
+      "explanation": "Let daughter = d and mother = m. d + m = 56 and m + 4 = 3(d + 4), so m = 3d + 8. Thus 4d + 8 = 56, d = 12 and m = 44.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 141,
@@ -1955,7 +2096,8 @@
       "answerIndex": null,
       "transcriptionStatus": "needs_visual_or_logic_review",
       "answerStatus": "unresolved",
-      "explanation": "'Three times more than' is ambiguous: it may mean three times as old or three times the son's age in addition to his age. The initial ages cannot be uniquely established."
+      "explanation": "'Three times more than' is ambiguous: it may mean three times as old or three times the son's age in addition to his age. The initial ages cannot be uniquely established.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 142,
@@ -1969,7 +2111,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "Let x be the number of ₹20 notes and y the number of ₹50 notes. x + y = 324 and 20x + 50y = 12,450. Solving gives x = 125."
+      "explanation": "Let x be the number of ₹20 notes and y the number of ₹50 notes. x + y = 324 and 20x + 50y = 12,450. Solving gives x = 125.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 143,
@@ -1983,7 +2126,8 @@
       "answerIndex": null,
       "transcriptionStatus": "needs_visual_or_logic_review",
       "answerStatus": "unresolved",
-      "explanation": "The equation and operator choices are damaged in the scan, and the printed choices contain duplicated combinations. There is not enough reliable source information to score this item."
+      "explanation": "The equation and operator choices are damaged in the scan, and the printed choices contain duplicated combinations. There is not enough reliable source information to score this item.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 144,
@@ -1997,7 +2141,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "After the turns, Johnny's north–south displacement is zero and his eastward displacement is 20 + 15 = 35 metres. He is 35 m East of the start."
+      "explanation": "After the turns, Johnny's north–south displacement is zero and his eastward displacement is 20 + 15 = 35 metres. He is 35 m East of the start.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 145,
@@ -2011,7 +2156,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The statements do not establish that the health-insurance sector should be nationalized, nor that health insurance is unnecessary for poor people. Neither conclusion follows."
+      "explanation": "The statements do not establish that the health-insurance sector should be nationalized, nor that health insurance is unnecessary for poor people. Neither conclusion follows.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 146,
@@ -2025,7 +2171,8 @@
       "answerIndex": 2,
       "transcriptionStatus": "needs_visual_or_logic_review",
       "answerStatus": "scored",
-      "explanation": "All shoes are pens, but the statements do not connect shoes to razors or desks. Neither conclusion about some desks/razors being shoes follows."
+      "explanation": "All shoes are pens, but the statements do not connect shoes to razors or desks. Neither conclusion about some desks/razors being shoes follows.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 147,
@@ -2039,7 +2186,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "The only brother of Danny's father's wife (his mother) is Danny's maternal uncle. The uncle's son is Danny's cousin."
+      "explanation": "The only brother of Danny's father's wife (his mother) is Danny's maternal uncle. The uncle's son is Danny's cousin.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 148,
@@ -2053,7 +2201,8 @@
       "answerIndex": 3,
       "transcriptionStatus": "needs_visual_or_logic_review",
       "answerStatus": "scored",
-      "explanation": "The relation reverses the letter order and changes the case pattern from uppercase–lowercase–lowercase to lowercase–uppercase–uppercase. Llm becomes mLL."
+      "explanation": "The relation reverses the letter order and changes the case pattern from uppercase–lowercase–lowercase to lowercase–uppercase–uppercase. Llm becomes mLL.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 149,
@@ -2067,7 +2216,8 @@
       "answerIndex": 0,
       "transcriptionStatus": "transcribed",
       "answerStatus": "scored",
-      "explanation": "In a leap year, 1 January Friday makes 1 February Monday after 31 days. February has 29 days, so 1 March is Tuesday."
+      "explanation": "In a leap year, 1 January Friday makes 1 February Monday after 31 days. February has 29 days, so 1 March is Tuesday.",
+      "section": "Part B — General Awareness and Aptitude"
     },
     {
       "number": 150,
@@ -2081,8 +2231,74 @@
       "answerIndex": 2,
       "transcriptionStatus": "source_visually_verified",
       "answerStatus": "scored",
-      "explanation": "Comparing logarithms: 100 log10(5) ≈ 69.90, 150 log10(3) ≈ 71.57, 250 log10(2) ≈ 75.26 and 200 log10(4) ≈ 120.41. Therefore 5^100 is the smallest."
+      "explanation": "Comparing logarithms: 100 log10(5) ≈ 69.90, 150 log10(3) ≈ 71.57, 250 log10(2) ≈ 75.26 and 200 log10(4) ≈ 120.41. Therefore 5^100 is the smallest.",
+      "section": "Part B — General Awareness and Aptitude"
     }
   ],
-  "answerKeyStatus": "official_series_i_key_located_and_compared_for_q1_q150; disputed_items_noted_separately"
+  "answerKeyStatus": "official_series_i_key_located_and_compared_for_q1_q150; disputed_items_noted_separately",
+  "durationMinutes": 150,
+  "marksPerQuestion": 2,
+  "fullMarks": 300,
+  "negativeMarking": false,
+  "sections": [
+    {
+      "title": "Part A — General English, Section I",
+      "startQuestion": 1,
+      "endQuestion": 30,
+      "questionCount": 30,
+      "instructions": "Directions (Q. Nos. 1–30): Choose the correct option to fill in the gaps."
+    },
+    {
+      "title": "Part A — General English, Section II",
+      "startQuestion": 31,
+      "endQuestion": 50,
+      "questionCount": 20,
+      "instructions": "Directions (Q. Nos. 31–50): Choose the correct sentences."
+    },
+    {
+      "title": "Part A — General English, Section III",
+      "startQuestion": 51,
+      "endQuestion": 55,
+      "questionCount": 5,
+      "instructions": "Directions (Q. Nos. 51–55): Each of the sentences below contains an underlined phrase. From the alternatives given below, choose the correct option that best expresses the meaning of the underlined phrase."
+    },
+    {
+      "title": "Part A — General English, Section IV",
+      "startQuestion": 56,
+      "endQuestion": 60,
+      "questionCount": 5,
+      "instructions": "Directions (Q. Nos. 56–60): From the alternatives given below, select the one-word substitution for the given expressions."
+    },
+    {
+      "title": "Part A — General English, Section V",
+      "startQuestion": 61,
+      "endQuestion": 65,
+      "questionCount": 5,
+      "instructions": "Directions (Q. Nos. 61–65): Choose the appropriate synonyms for the words printed in BOLD LETTERS from the options given below."
+    },
+    {
+      "title": "Part A — General English, Section VI",
+      "startQuestion": 66,
+      "endQuestion": 75,
+      "questionCount": 10,
+      "instructions": "Directions (Q. Nos. 66–75): Read the following passage and answer the questions given below following the instructions. Choose the appropriate antonyms of the following."
+    },
+    {
+      "title": "Part B — General Awareness and Aptitude",
+      "startQuestion": 76,
+      "endQuestion": 150,
+      "questionCount": 75,
+      "instructions": "Each question carries 2 marks."
+    }
+  ],
+  "candidateInstructions": [
+    "This Booklet contains 150 questions to be answered in a separate OMR Answer Sheet using Black Ballpoint Pen in the following two Parts: Part-A: General English — 75 questions; Part-B: General Awareness & Aptitude — 75 questions.",
+    "All questions are compulsory.",
+    "You will be supplied the Answer Sheet separately by the invigilator. You must complete the details of particulars asked for.",
+    "Answer must be shown by completely blackening the corresponding circle in the Answer Sheet against the relevant question number by Black Ballpoint Pen. OMR Answer Sheet without marking Series shall not be evaluated.",
+    "Answer the questions as quickly and as carefully as you can. Some questions may be difficult and others easy. Do not spend too much time on any one question.",
+    "There will NOT be any negative marking for wrong answers.",
+    "The Answer Sheet must be handed over to the Invigilator before you leave the Examination Hall.",
+    "No Rough Work is to be done on the Answer Sheet. Space for Rough Work has been provided in the Question Booklet."
+  ]
 }
