@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "campaign": "MPSC Smart Study Hub — original practice question ramp-up",
-  "updatedDate": "2026-12-27",
+  "updatedDate": "2026-12-28",
   "repository": "pynshaishangoi/MPSC",
   "repositoryVisibility": "public",
   "mainShaAtAudit": "edd1eee23255a2009f12e80b46a734db07ae2536",
@@ -2958,38 +2958,24 @@
   },
   "cumulativeUniqueAdditions": 532,
   "latestAudit": {
-    "date": "2026-12-20",
+    "date": "2026-12-28",
     "repository": "pynshaishangoi/MPSC",
     "visibility": "public",
-    "mainSha": "c298e753fa0989493dd55f8d568bd723c554d38e",
+    "mainSha": "edd1eee23255a2009f12e80b46a734db07ae2536",
     "canonical": {
       "path": "index.html",
       "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
       "embeddedQuestionCount": 1413,
       "uniqueIds": 1413,
-      "structuralCheck": "Freshly re-parsed the complete 1,439,258-character index.html on 2026-12-20; 1,413 records, 1,413 unique IDs, zero schema defects.",
+      "structuralCheck": "Re-fetched and parsed the complete 1,439,258-character index.html on 2026-12-28. Found 1,413 records, 1,413 unique IDs; all records have four options, valid answer indices and non-empty explanations.",
       "dashboardCountUsesQLength": true,
-      "buildMarker": "2026-12-11-september-meghalaya-current-affairs",
-      "serviceWorkerCache": "mpsc-smart-study-v5-64-20261211",
-      "questionFields": {
-        "id": "id",
-        "category": "cat",
-        "stem": "q",
-        "options": "o",
-        "answerIndex": "a",
-        "explanation": "e",
-        "source": "source",
-        "difficulty": "difficulty",
-        "exam": "exam"
-      }
+      "buildMarker": "2026-12-11-september-meghalaya-current-affairs"
     },
-    "priorAuditCarryForward": {
-      "date": "2026-12-19",
-      "exactDuplicateClusters": 17,
+    "duplicateAudit": {
+      "method": "Fresh normalization of the embedded Q array: lowercase, Unicode NFKD, diacritic removal, punctuation normalization; exact fingerprint = normalized stem + unordered normalized options + normalized correct-answer option.",
+      "exactClusters": 17,
       "recordsInExactClusters": 35,
-      "normalizedStemOnlyClustersForReview": 35,
-      "semanticReviewCompleted": false,
-      "exactClusterIds": [
+      "clusterIds": [
         [
           11,
           4007
@@ -3059,7 +3045,9 @@
           6215,
           7106
         ]
-      ]
+      ],
+      "normalizedStemOnlyClustersForReview": 35,
+      "semanticReviewCompleted": false
     },
     "sourceInventory": {
       "lastFullRetrieval": "2026-12-18",
@@ -3072,35 +3060,49 @@
       "pyqSemanticClassificationCompleted": false,
       "historicalPyqStemOptionDuplicateClusters": 151,
       "historicalPyqExtraRecords": 153,
-      "status": "Carried forward. All 42 source files were not re-downloaded or re-compared on 20 December."
+      "status": "Carried forward from the 18 December full retrieval. All 42 question-bearing files were not re-downloaded and re-compared on 28 December."
     },
     "currentPublicSourceReview": {
-      "source": "Meghalaya Public Service Commission official website",
-      "checkedDate": "2026-12-20",
+      "checkedDate": "2026-12-28",
+      "source": "Official Meghalaya Public Service Commission website",
       "findings": [
-        {
-          "notice": "MPSC/EX-C/37/2026/20",
-          "issueDate": "2026-12-15",
-          "subject": "Programme of Personal Interview — Lower Division Assistant under Heads of Department [July 2025]",
-          "officialIndexUrl": "https://www.mpsc.meghalaya.gov.in/programmes-actual.html",
-          "verification": "Official programme index confirms notice number, subject and issue date. Detailed interview schedule not transcribed into question bank."
-        },
         {
           "notice": "Advertisement No. 02/2026-2027",
           "issueDate": "2026-11-26",
           "subject": "Stenographer Grade III under Heads of Department and Meghalaya Secretariat",
           "officialUrl": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf",
-          "verification": "Official advertisement states online applications close 26 December 2026 at 17:00."
+          "verification": "Official PDF states application deadline 26 December 2026 at 17:00; deadline has passed as of this audit."
         },
         {
           "notice": "MPSC/ADVT/2026-2027/85",
           "issueDate": "2026-12-09",
-          "subject": "Extension for Assistant Research Officer in Finance (Economic Affairs)",
-          "officialIndexUrl": "https://mpsc.meghalaya.gov.in/advertisements.html",
-          "verification": "Official MPSC advertisement index states revised application deadline 12 January 2027."
+          "subject": "Assistant Research Officer in Finance (Economic Affairs) — deadline extension",
+          "officialUrl": "https://mpsc.meghalaya.gov.in/advertisements.html",
+          "verification": "Official advertisements index states revised deadline 12 January 2027."
+        },
+        {
+          "notice": "MPSC/ADVT/2026-2027/87",
+          "issueDate": "2026-12-11",
+          "subject": "Junior Athletic Coach and Junior Archery Coach — deadline extension",
+          "officialUrl": "https://mpsc.meghalaya.gov.in/advertisements.html",
+          "verification": "Official index states deadline 26 December 2026; deadline has passed."
+        },
+        {
+          "notice": "MPSC/EX-C/37/2026/20",
+          "issueDate": "2026-12-15",
+          "subject": "Programme of Personal Interview — Lower Division Assistant under Heads of Department [July 2025]",
+          "officialUrl": "https://www.mpsc.meghalaya.gov.in/programmes-actual.html",
+          "verification": "Official programme index confirms notice number, subject and issue date."
+        },
+        {
+          "notice": "MPSC/D-48/3/2024-2025/353",
+          "issueDate": "2026-12-09",
+          "subject": "Typist recommendation corrigendum",
+          "officialUrl": "https://mpsc.meghalaya.gov.in/notifications-st.html",
+          "verification": "Official screening/written examination index lists the corrigendum dated 9 December 2026."
         }
       ],
-      "note": "These are source-monitoring findings only; no new questions were authored or published from them."
+      "note": "Source monitoring only. No questions drafted from these notices."
     },
     "production": {
       "target": 150,
@@ -3114,7 +3116,7 @@
       "subjectsCovered": [],
       "examTracksCovered": [],
       "candidateCollisionChecksPerformed": false,
-      "reason": "Full archive/PYQ parity and semantic reconciliation remain incomplete; no candidates were drafted."
+      "reason": "Full archive/PYQ field and ID parity, classification of historical collisions, and corpus-wide semantic review remain incomplete. No candidates were drafted."
     },
     "ramp": {
       "previousCompletedProductionRun": {
@@ -3126,20 +3128,30 @@
         "allGatesPassed": true
       },
       "currentRun": {
-        "date": "2026-12-20",
+        "date": "2026-12-28",
         "target": 150,
         "validated": 0,
         "merged": 0,
         "allGatesPassed": false
       },
       "nextTarget": 150,
-      "reason": "Hold target because the latest run produced no validated additions and source/semantic gates remain incomplete."
+      "reason": "Hold: no new questions passed production; source reconciliation and semantic gates remain unresolved."
     },
     "repositoryValidation": {
       "pr": 144,
-      "latestPreviouslyVerifiedWorkflow": 50437579238,
-      "latestPreviouslyVerifiedConclusion": "success",
-      "currentAuditWorkflow": "pending"
+      "prHeadSha": "0b0eb08a144ed93b7da35c458cfa75001f5eed5d",
+      "workflowRun": 52050479711,
+      "workflowConclusion": "success",
+      "workflowHeadSha": "0b0eb08a144ed93b7da35c458cfa75001f5eed5d",
+      "scope": "Successful GitHub Actions run for PR head 0b0eb08. It validates that head only; today's audit commits are separate and not yet present."
+    },
+    "pullRequest": {
+      "number": 144,
+      "state": "open",
+      "draft": true,
+      "mergeable": true,
+      "merged": false,
+      "url": "https://github.com/pynshaishangoi/MPSC/pull/144"
     },
     "deployment": {
       "verified": false,
@@ -3183,14 +3195,27 @@
       "Art & Culture": 1,
       "International Organisations": 1,
       "Books & Authors": 1
+    }
+  },
+  "latestDailyAudit": {
+    "date": "2026-12-28",
+    "repository": "pynshaishangoi/MPSC",
+    "visibility": "public",
+    "mainSha": "edd1eee23255a2009f12e80b46a734db07ae2536",
+    "canonical": {
+      "path": "index.html",
+      "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
+      "embeddedQuestionCount": 1413,
+      "uniqueIds": 1413,
+      "structuralCheck": "Re-fetched and parsed the complete 1,439,258-character index.html on 2026-12-28. Found 1,413 records, 1,413 unique IDs; all records have four options, valid answer indices and non-empty explanations.",
+      "dashboardCountUsesQLength": true,
+      "buildMarker": "2026-12-11-september-meghalaya-current-affairs"
     },
-    "duplicateAuditFreshToday": {
-      "method": "NFKD/lowercase/diacritic and punctuation normalization; exact key = normalized stem + sorted normalized options + normalized correct-answer option text.",
+    "duplicateAudit": {
+      "method": "Fresh normalization of the embedded Q array: lowercase, Unicode NFKD, diacritic removal, punctuation normalization; exact fingerprint = normalized stem + unordered normalized options + normalized correct-answer option.",
       "exactClusters": 17,
       "recordsInExactClusters": 35,
-      "normalizedStemOnlyClustersForReview": 35,
-      "semanticReviewCompleted": false,
-      "ids": [
+      "clusterIds": [
         [
           11,
           4007
@@ -3260,67 +3285,64 @@
           6215,
           7106
         ]
-      ]
-    }
-  },
-  "latestDailyAudit": {
-    "date": "2026-12-27",
-    "repository": "pynshaishangoi/MPSC",
-    "visibility": "public",
-    "defaultBranch": "main",
-    "mainSha": "edd1eee23255a2009f12e80b46a734db07ae2536",
-    "canonical": {
-      "path": "index.html",
-      "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
-      "embeddedQuestionCount": 1413,
-      "uniqueIds": 1413,
-      "structuralStatus": "Complete Q array parsed from main; all 1,413 records have four options, valid answer indices and non-empty explanations.",
-      "dashboardCountUsesQLength": true,
-      "runtimeQuestionBatchFetch": false
-    },
-    "pr144": {
-      "state": "open",
-      "draft": true,
-      "merged": false,
-      "mergeable": true,
-      "headSha": "09227bf4a5e99dd6cf121e1c908a159a02d1cb39",
-      "latestWorkflowRun": 51891266690,
-      "latestWorkflowConclusion": "success",
-      "notes": "Latest workflow passed on previous head afa5507. Today's audit commit was added to the PR branch; today's new commit has not yet been validated."
-    },
-    "duplicateAudit": {
-      "exactClusters": 17,
-      "recordsInExactClusters": 35,
+      ],
       "normalizedStemOnlyClustersForReview": 35,
-      "semanticReviewCompleted": false,
-      "fullSourceCorpusComparisonCompleted": false,
-      "candidateCollisionChecksPerformed": false,
-      "historicalPyqStemOptionClusters": 151,
-      "historicalPyqExtraRecords": 153,
-      "notes": "Carry-forward findings; no new semantic review or candidate comparison today."
+      "semanticReviewCompleted": false
     },
     "sourceInventory": {
-      "treeCheckedDate": "2026-12-27",
-      "questionBatchJsonFiles": 23,
-      "pyqPaperJsonFiles": 19,
-      "pyqIndexFiles": 1,
-      "totalQuestionBankJsonFiles": 43,
-      "lastFullContentRetrieval": "2026-12-18",
-      "batchRecordsLastRetrieved": 821,
-      "pyqRecordsLastRetrieved": 2572,
-      "fullCurrentCrossSourceParityVerified": false
+      "lastFullRetrieval": "2026-12-18",
+      "archiveFiles": 23,
+      "archiveRecords": 821,
+      "archiveFullFieldParityVerified": false,
+      "archiveIdParityVerified": false,
+      "pyqFiles": 19,
+      "pyqRecords": 2572,
+      "pyqSemanticClassificationCompleted": false,
+      "historicalPyqStemOptionDuplicateClusters": 151,
+      "historicalPyqExtraRecords": 153,
+      "status": "Carried forward from the 18 December full retrieval. All 42 question-bearing files were not re-downloaded and re-compared on 28 December."
     },
-    "publicSourceReview": {
-      "checkedDate": "2026-12-27",
-      "officialMpscIndex": "https://www.mpsc.meghalaya.gov.in/index.htm",
-      "advertisements": "https://mpsc.meghalaya.gov.in/advertisements.html",
+    "currentPublicSourceReview": {
+      "checkedDate": "2026-12-28",
+      "source": "Official Meghalaya Public Service Commission website",
       "findings": [
-        "Stenographer Grade III applications closed 26 December 2026 at 17:00.",
-        "Junior Athletic Coach and Junior Archery Coach extended deadline was 26 December 2026; now passed.",
-        "Assistant Research Officer deadline is 12 January 2027.",
-        "LDA personal interview programme dated 22 December 2026 remains listed."
+        {
+          "notice": "Advertisement No. 02/2026-2027",
+          "issueDate": "2026-11-26",
+          "subject": "Stenographer Grade III under Heads of Department and Meghalaya Secretariat",
+          "officialUrl": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf",
+          "verification": "Official PDF states application deadline 26 December 2026 at 17:00; deadline has passed as of this audit."
+        },
+        {
+          "notice": "MPSC/ADVT/2026-2027/85",
+          "issueDate": "2026-12-09",
+          "subject": "Assistant Research Officer in Finance (Economic Affairs) — deadline extension",
+          "officialUrl": "https://mpsc.meghalaya.gov.in/advertisements.html",
+          "verification": "Official advertisements index states revised deadline 12 January 2027."
+        },
+        {
+          "notice": "MPSC/ADVT/2026-2027/87",
+          "issueDate": "2026-12-11",
+          "subject": "Junior Athletic Coach and Junior Archery Coach — deadline extension",
+          "officialUrl": "https://mpsc.meghalaya.gov.in/advertisements.html",
+          "verification": "Official index states deadline 26 December 2026; deadline has passed."
+        },
+        {
+          "notice": "MPSC/EX-C/37/2026/20",
+          "issueDate": "2026-12-15",
+          "subject": "Programme of Personal Interview — Lower Division Assistant under Heads of Department [July 2025]",
+          "officialUrl": "https://www.mpsc.meghalaya.gov.in/programmes-actual.html",
+          "verification": "Official programme index confirms notice number, subject and issue date."
+        },
+        {
+          "notice": "MPSC/D-48/3/2024-2025/353",
+          "issueDate": "2026-12-09",
+          "subject": "Typist recommendation corrigendum",
+          "officialUrl": "https://mpsc.meghalaya.gov.in/notifications-st.html",
+          "verification": "Official screening/written examination index lists the corrigendum dated 9 December 2026."
+        }
       ],
-      "questionsDraftedFromFindings": 0
+      "note": "Source monitoring only. No questions drafted from these notices."
     },
     "production": {
       "target": 150,
@@ -3334,7 +3356,7 @@
       "subjectsCovered": [],
       "examTracksCovered": [],
       "candidateCollisionChecksPerformed": false,
-      "reason": "No candidates drafted because complete archive/PYQ parity and semantic reconciliation remain unresolved."
+      "reason": "Full archive/PYQ field and ID parity, classification of historical collisions, and corpus-wide semantic review remain incomplete. No candidates were drafted."
     },
     "ramp": {
       "previousCompletedProductionRun": {
@@ -3345,31 +3367,75 @@
         "targetAchievementRate": 0.9076923076923077,
         "allGatesPassed": true
       },
-      "previousDailyAuditDate": "2026-12-26",
       "currentRun": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "target": 150,
         "validated": 0,
         "merged": 0,
         "allGatesPassed": false
       },
       "nextTarget": 150,
-      "reason": "Hold at 150 because no production occurred and cross-source/semantic gates remain unresolved."
+      "reason": "Hold: no new questions passed production; source reconciliation and semantic gates remain unresolved."
     },
-    "validation": {
-      "previousPrHeadRun": 51891266690,
-      "previousPrHeadConclusion": "success",
-      "previousPrHeadSha": "afa550709e246c7abf4f12e420e75e8789ef93b5",
-      "todayAuditCommit": "09227bf4a5e99dd6cf121e1c908a159a02d1cb39",
-      "todayAuditValidation": "pending"
+    "repositoryValidation": {
+      "pr": 144,
+      "prHeadSha": "0b0eb08a144ed93b7da35c458cfa75001f5eed5d",
+      "workflowRun": 52050479711,
+      "workflowConclusion": "success",
+      "workflowHeadSha": "0b0eb08a144ed93b7da35c458cfa75001f5eed5d",
+      "scope": "Successful GitHub Actions run for PR head 0b0eb08. It validates that head only; today's audit commits are separate and not yet present."
+    },
+    "pullRequest": {
+      "number": 144,
+      "state": "open",
+      "draft": true,
+      "mergeable": true,
+      "merged": false,
+      "url": "https://github.com/pynshaishangoi/MPSC/pull/144"
     },
     "deployment": {
       "verified": false,
       "expectedBuildMarker": "2026-12-11-september-meghalaya-current-affairs",
       "liveContentConfirmed": false
     },
-    "cumulativeUniqueAdditions": 532,
-    "remainingTo10000": 8587
+    "blockers": [
+      "17 exact active-bank duplicate clusters involving 35 records require source review.",
+      "35 normalized-stem-only clusters require semantic/manual classification.",
+      "Archive full-field and ID parity for 821 records remains incomplete.",
+      "151 historical PYQ stem-option clusters involving 153 extra records require classification.",
+      "Full semantic comparison across active, archive and PYQ corpus remains incomplete.",
+      "No candidates drafted or published."
+    ],
+    "subjectDistribution": {
+      "Polity": 131,
+      "Meghalaya GK": 102,
+      "English": 108,
+      "History": 86,
+      "Science": 88,
+      "Economy": 87,
+      "Geography": 86,
+      "Aptitude": 30,
+      "Environment": 67,
+      "Officer Technical": 17,
+      "English • PYQ": 81,
+      "Environment • PYQ": 2,
+      "Geography • PYQ": 7,
+      "Economy • PYQ": 3,
+      "History • PYQ": 7,
+      "Polity • PYQ": 2,
+      "Science • PYQ": 7,
+      "Aptitude • PYQ": 2,
+      "Arithmetic": 197,
+      "GST / Inspector of Taxes": 100,
+      "General Science": 11,
+      "Reasoning": 60,
+      "Computer": 63,
+      "Static GK": 3,
+      "Current Affairs": 63,
+      "Art & Culture": 1,
+      "International Organisations": 1,
+      "Books & Authors": 1
+    }
   },
   "ramp": {
     "previousDailyAudit": {
@@ -3389,5 +3455,14 @@
     },
     "nextTarget": 150,
     "reason": "Hold at 150 because no new questions were validated and cross-source parity/semantic gates remain unresolved."
+  },
+  "lastRampDecision": {
+    "date": "2026-12-28",
+    "target": 150,
+    "validated": 0,
+    "merged": 0,
+    "allGatesPassed": false,
+    "nextTarget": 150,
+    "reason": "Hold target; zero new production and unresolved source/semantic reconciliation."
   }
 }
