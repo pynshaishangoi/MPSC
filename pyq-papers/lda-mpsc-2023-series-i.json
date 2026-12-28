@@ -9,7 +9,7 @@
   "totalQuestions": 150,
   "transcribedQuestions": 150,
   "complete": false,
-  "transcriptionNote": "Source pages 16–20 visually checked. Restored missing printed Q117 (wound watch spring), shifted subsequent question numbering to match the booklet, removed the duplicate OCR placeholder before the final powers question, corrected Q129 rod lengths from the source, and independently answered or explicitly left unresolved Q111–Q150. Questions 1–30 independently reviewed against the source pages 2–5; explanations added and genuinely non-unique/defective items left unscored. Questions 31–36 independently solved and explained after checking the printed statements on source page 5. Questions 37–60 visually checked against source pages 7–9; answers and explanations added, with Q60 left unscored because the required adjective is absent from the options. Official MPSC Series I answer key dated 19 December 2024 located and compared for Q37–60. Differences at Q37, Q40, Q41, Q49 and Q51 are annotated without replacing independent grammatical/lexical judgments. Q60 scored as heterogeneity. Questions 61–75 independently solved and explained using the source vocabulary section and the passage on source page 10; source spellings and option order retained.",
+  "transcriptionNote": "Source pages 16–20 visually checked. Restored missing printed Q117 (wound watch spring), shifted subsequent question numbering to match the booklet, removed the duplicate OCR placeholder before the final powers question, corrected Q129 rod lengths from the source, and independently answered or explicitly left unresolved Q111–Q150. Questions 1–30 independently reviewed against the source pages 2–5; explanations added and genuinely non-unique/defective items left unscored. Questions 31–36 independently solved and explained after checking the printed statements on source page 5. Questions 37–60 visually checked against source pages 7–9; answers and explanations added, with Q60 left unscored because the required adjective is absent from the options. Official MPSC Series I answer key dated 19 December 2024 located and compared for Q37–60. Differences at Q37, Q40, Q41, Q49 and Q51 are annotated without replacing independent grammatical/lexical judgments. Q60 scored as heterogeneity. Questions 61–75 independently solved and explained using the source vocabulary section and the passage on source page 10; source spellings and option order retained. Questions 76–110 visually checked against source pages 11–15 and independently answered with explanations. Q85 is answered as Garo Hills (the source's broad option) because the official Meghalaya health-project record places the first drone station at Jengjal, West Garo Hills.",
   "questions": [
     {
       "number": 1,
@@ -1042,8 +1042,10 @@
         "Iltutmish",
         "Quli Qutub Shah"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "Iltutmish introduced the silver tanka and copper jital as standard Delhi Sultanate coinage; the option naming him is C."
     },
     {
       "number": 77,
@@ -1054,8 +1056,10 @@
         "Copper Canyon",
         "Gangani Canyon"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "Gandikota Canyon in Andhra Pradesh is commonly called the Grand Canyon of India because of its deep gorge and layered rock formations."
     },
     {
       "number": 78,
@@ -1066,8 +1070,10 @@
         "the total number of population above 65 years",
         "the youthful age structure of a population"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "The demographic dividend refers to the economic opportunity created when the working-age share of a population is relatively large; option D describes this youthful age structure."
     },
     {
       "number": 79,
@@ -1078,8 +1084,10 @@
         "Vitamin K",
         "Vitamin D"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "Vitamin B is water-soluble. Vitamins A, D and K are fat-soluble."
     },
     {
       "number": 80,
@@ -1090,8 +1098,10 @@
         "the United Kingdom",
         "the United States"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "The 2024 Summer Olympic Games were held in Paris, France."
     },
     {
       "number": 81,
@@ -1102,8 +1112,10 @@
         "insects",
         "the formation of rocks"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "Entomology is the branch of zoology concerned with the study of insects."
     },
     {
       "number": 82,
@@ -1114,8 +1126,10 @@
         "Tehri Dam",
         "Hirakud Dam"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "The Statue of Unity stands near the Sardar Sarovar Dam on the Narmada River in Gujarat."
     },
     {
       "number": 83,
@@ -1126,8 +1140,10 @@
         "largest railway station",
         "None of the above"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "Grand Central Terminal in New York is widely identified as the world's largest railway station by number of platforms; it has 44 platforms."
     },
     {
       "number": 84,
@@ -1138,8 +1154,10 @@
         "reduction in uranium production",
         "greenhouse gases emission mitigation"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "The UN Framework Convention on Climate Change addresses the stabilisation and reduction of greenhouse-gas concentrations; option D is the broadest correct description."
     },
     {
       "number": 85,
@@ -1150,8 +1168,10 @@
         "Jaintia Hills",
         "Garo Hills"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "The state's first dedicated health-drone station was established at Jengjal Sub-divisional Hospital in West Garo Hills. The option says Garo Hills rather than the precise district, so D is the closest available choice."
     },
     {
       "number": 86,
@@ -1162,8 +1182,10 @@
         "Japan",
         "The United Kingdom"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "The Quad consists of Australia, India, Japan and the United States. The United Kingdom is not a member."
     },
     {
       "number": 87,
@@ -1174,8 +1196,10 @@
         "23rd December, 2021",
         "25th December, 2021"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "NASA's James Webb Space Telescope launched on 25 December 2021."
     },
     {
       "number": 88,
@@ -1186,8 +1210,10 @@
         "ampere",
         "ohm"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "Electrical resistance is measured in ohms (Ω). Farad measures capacitance, volt potential difference and ampere current."
     },
     {
       "number": 89,
@@ -1198,8 +1224,10 @@
         "1962 in Jakarta",
         "1970 in New Delhi"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "Men's hockey was introduced at the Asian Games at the 1958 Games in Tokyo."
     },
     {
       "number": 90,
@@ -1210,8 +1238,10 @@
         "The Treaty of Lahore",
         "None of the above"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "The First Anglo-Sikh War ended with the Treaty of Lahore, signed in March 1846."
     },
     {
       "number": 91,
@@ -1222,8 +1252,10 @@
         "hockey",
         "cricket"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "The Rangaswamy Cup is a major Indian men's hockey tournament trophy."
     },
     {
       "number": 92,
@@ -1234,8 +1266,10 @@
         "Subansiri River",
         "Manas River"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "The Dhola–Sadiya (Bhupen Hazarika Setu) bridge crosses the Lohit River, a tributary of the Brahmaputra."
     },
     {
       "number": 93,
@@ -1246,8 +1280,10 @@
         "South Korea",
         "China"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "South Korea launched the world's first nationwide commercial 5G mobile network in April 2019."
     },
     {
       "number": 94,
@@ -1258,8 +1294,10 @@
         "Shri Narendra Modi",
         "Shri Amit Shah"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "Union Home Minister Amit Shah inaugurated the Greater Sohra Water Supply Scheme in Meghalaya."
     },
     {
       "number": 95,
@@ -1270,8 +1308,10 @@
         "2017",
         "2019"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "India's Goods and Services Tax came into effect on 1 July 2017."
     },
     {
       "number": 96,
@@ -1282,8 +1322,10 @@
         "Amsterdam",
         "Berlin"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "Modern lawn tennis was developed in England; Harry Gem and Augurio Perera pioneered an early lawn-tennis form in Birmingham, matching option A."
     },
     {
       "number": 97,
@@ -1294,8 +1336,10 @@
         "Australia",
         "Egypt"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "Australia introduced the Green Army environmental conservation programme in 2014, engaging young people in practical habitat and restoration work."
     },
     {
       "number": 98,
@@ -1306,8 +1350,10 @@
         "INSAT",
         "STUDSAT"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "STUDSAT, developed by students from Indian engineering colleges, is identified as India's first pico-satellite."
     },
     {
       "number": 99,
@@ -1318,8 +1364,10 @@
         "Big 4",
         "None of the above"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "The G4 is the grouping of Brazil, Germany, India and Japan, which mutually support one another's bids for permanent UN Security Council seats."
     },
     {
       "number": 100,
@@ -1330,8 +1378,10 @@
         "creating mini forests in urban areas",
         "harvesting wind energy on coastal areas and sea surfaces"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "The Miyawaki method creates dense, diverse native mini-forests, often in small urban spaces."
     },
     {
       "number": 101,
@@ -1342,8 +1392,10 @@
         "Gujarat",
         "West Bengal"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "Gujarat has India's longest coastline among the states."
     },
     {
       "number": 102,
@@ -1354,8 +1406,10 @@
         "Chandra Shekhar Azad",
         "Sir Muhammad Iqbal"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 0,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "Maulana Hasrat Mohani coined the slogan 'Inquilab Zindabad'; Bhagat Singh later popularised it."
     },
     {
       "number": 103,
@@ -1366,8 +1420,10 @@
         "HSBC",
         "Bank of Baroda"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "HSBC introduced India's first ATM in Mumbai in 1987."
     },
     {
       "number": 104,
@@ -1378,8 +1434,10 @@
         "entomology",
         "epistemology"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "Epistemology is the branch of philosophy concerned with knowledge, its nature, sources and justification."
     },
     {
       "number": 105,
@@ -1390,8 +1448,10 @@
         "Smriti Mandhana",
         "Deepti Sharma"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "Mithali Raj scored 214 against England in 2002, becoming the first woman to score a double century in women's Test cricket."
     },
     {
       "number": 106,
@@ -1402,8 +1462,10 @@
         "Meghna Pant",
         "Chetan Bhagat"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "Meghna Pant is the author of The Little Book of Encouragement."
     },
     {
       "number": 107,
@@ -1414,8 +1476,10 @@
         "Jasmine",
         "Foxtail Orchid"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "The State Flower of Meghalaya is the Lady's Slipper Orchid (Paphiopedilum insigne)."
     },
     {
       "number": 108,
@@ -1426,8 +1490,10 @@
         "JAXA",
         "ISRO"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 1,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "SpaceX launched Inspiration4, the first all-civilian orbital spaceflight, in September 2021."
     },
     {
       "number": 109,
@@ -1438,8 +1504,10 @@
         "Kathak",
         "Kuchipudi"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 2,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "Birju Maharaj was a leading exponent of the Kathak classical dance form."
     },
     {
       "number": 110,
@@ -1450,8 +1518,10 @@
         "Telegram",
         "Twitter"
       ],
-      "answerIndex": null,
-      "transcriptionStatus": "transcribed"
+      "answerIndex": 3,
+      "transcriptionStatus": "transcribed",
+      "answerStatus": "scored",
+      "explanation": "Twitter introduced Tip Jar as a feature allowing users to send money to selected accounts."
     },
     {
       "number": 111,
