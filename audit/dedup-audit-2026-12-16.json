@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-16",
+  "repository": "pynshaishangoi/MPSC",
+  "visibility": "public",
+  "mainSha": "edd1eee23255a2009f12e80b46a734db07ae2536",
+  "canonical": {
+    "path": "index.html",
+    "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
+    "buildMarker": "2026-12-11-september-meghalaya-current-affairs",
+    "embeddedQuestionCount": 1413,
+    "uniqueIds": 1413,
+    "duplicateIds": 0,
+    "schemaDefects": 0,
+    "dashboardCountUsesQLength": true,
+    "serviceWorkerCache": "mpsc-smart-study-v5-64-20261211"
+  },
+  "duplicateAudit": {
+    "method": "NFKD normalize, lowercase, strip diacritics, normalize non-alphanumeric runs; exact key = normalized stem + sorted normalized options + normalized correct-answer text.",
+    "exactActiveDuplicateClusters": 17,
+    "recordsInExactClusters": 35,
+    "exactClusterIds": [
+      [
+        11,
+        4007
+      ],
+      [
+        27,
+        5082
+      ],
+      [
+        32,
+        110
+      ],
+      [
+        52,
+        1004
+      ],
+      [
+        54,
+        109
+      ],
+      [
+        61,
+        107
+      ],
+      [
+        81,
+        106
+      ],
+      [
+        101,
+        1001
+      ],
+      [
+        118,
+        169
+      ],
+      [
+        140,
+        199
+      ],
+      [
+        184,
+        5088
+      ],
+      [
+        4006,
+        6102
+      ],
+      [
+        4018,
+        5030,
+        5076
+      ],
+      [
+        6137,
+        6206
+      ],
+      [
+        6151,
+        6224
+      ],
+      [
+        6159,
+        6207
+      ],
+      [
+        6215,
+        7106
+      ]
+    ],
+    "normalizedStemOnlyClustersForReview": 35,
+    "semanticComparisonCompleted": false,
+    "note": "Freshly recomputed from the full embedded Q array on 2026-12-16. No questions were deleted or rewritten."
+  },
+  "subjectDistribution": {
+    "Polity": 131,
+    "Meghalaya GK": 102,
+    "English": 108,
+    "History": 86,
+    "Science": 88,
+    "Economy": 87,
+    "Geography": 86,
+    "Aptitude": 30,
+    "Environment": 67,
+    "Officer Technical": 17,
+    "English • PYQ": 81,
+    "Environment • PYQ": 2,
+    "Geography • PYQ": 7,
+    "Economy • PYQ": 3,
+    "History • PYQ": 7,
+    "Polity • PYQ": 2,
+    "Science • PYQ": 7,
+    "Aptitude • PYQ": 2,
+    "Arithmetic": 197,
+    "GST / Inspector of Taxes": 100,
+    "General Science": 11,
+    "Reasoning": 60,
+    "Computer": 63,
+    "Static GK": 3,
+    "Current Affairs": 63,
+    "Art & Culture": 1,
+    "International Organisations": 1,
+    "Books & Authors": 1
+  },
+  "sourceInventory": {
+    "lastCompleteRetrievalAudit": "2026-12-15",
+    "archiveFilesListed": 23,
+    "archiveFilesRetrieved": 23,
+    "archiveRecords": 821,
+    "archiveNormalizedStemOptionMatchesToCanonical": 821,
+    "archiveFullFieldParityVerified": false,
+    "archiveIdParityVerified": false,
+    "pyqQuestionFilesListed": 19,
+    "pyqFilesRetrieved": 19,
+    "pyqRecords": 2572,
+    "pyqRecordsWithAnswerIndex": 413,
+    "pyqRecordsWithoutAnswerIndex": 2159,
+    "pyqStemOptionDuplicateClusters": 151,
+    "pyqDuplicateExtraRecords": 153,
+    "activeToPyqStemOptionMatches": 68,
+    "pyqSemanticClassificationCompleted": false,
+    "note": "Inventory values are carried forward from the 15 December retrieval audit; this run rechecked canonical index.html, not all source-file contents."
+  },
+  "production": {
+    "target": 150,
+    "startingActiveQuestions": 1413,
+    "draftedCandidates": 0,
+    "validatedQuestions": 0,
+    "rejectedCandidates": 0,
+    "mergedQuestions": 0,
+    "activeUniqueAdditions": 0,
+    "endingActiveQuestions": 1413,
+    "subjectsCovered": [],
+    "examTracksCovered": [],
+    "candidateCollisionChecksPerformed": false
+  },
+  "ramp": {
+    "previousCompletedProductionRun": {
+      "date": "2026-11-24",
+      "target": 130,
+      "validated": 118,
+      "merged": 118,
+      "targetAchievementRate": 0.9076923076923077,
+      "qualityGatePassed": true,
+      "dedupGatePassed": true,
+      "sourceGatePassed": true,
+      "repositoryGatePassed": true,
+      "mergeGatePassed": true,
+      "nextTarget": 150,
+      "pullRequest": 121,
+      "mergeCommitSha": "b4b0f6701b5b9f8782aaa62aee8d0455b3a742ab"
+    },
+    "mostRecentProductionPreflight": {
+      "date": "2026-12-03",
+      "target": 150,
+      "validated": 7,
+      "merged": 7,
+      "targetAchievementRate": 0.04666666666666667,
+      "nextTarget": 150
+    },
+    "currentRunAchievement": 0,
+    "nextTarget": 150,
+    "reason": "Hold at 150: the 3 December run achieved 7/150; the 15 December audit also left archive field/ID parity, PYQ collision classification and semantic review incomplete."
+  },
+  "repositoryValidation": {
+    "auditOnly": true,
+    "validationWorkflowRun": null,
+    "validationConclusion": "not yet run",
+    "questionBankChanged": false
+  },
+  "liveDeployment": {
+    "verified": false,
+    "reason": "Live Pages content and current build marker have not been independently verified."
+  },
+  "blockers": [
+    "35 records in 17 exact duplicate clusters require source review; do not delete or rewrite official PYQs.",
+    "Archive full-field and cross-file ID parity remain incomplete despite 821/821 normalized stem-option matches.",
+    "151 repeated PYQ stem+option clusters (153 extra records) remain to be classified.",
+    "Full semantic review across active, archive and PYQ corpus remains incomplete.",
+    "No new questions drafted or published."
+  ]
+}

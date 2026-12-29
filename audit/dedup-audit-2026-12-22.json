@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-22",
+  "repository": {
+    "pr": 144,
+    "prUrl": "https://github.com/pynshaishangoi/MPSC/pull/144",
+    "prStatus": "open-draft-not-merged",
+    "latestKnownSuccessfulValidationRun": 50721192406,
+    "latestKnownValidationHeadSha": "5f3cb92bcb18992a30623bbe94f46e1b6d45daa8",
+    "currentRunValidation": "not yet run for 22 December audit commit",
+    "changedQuestionBank": false
+  },
+  "visibility": "public",
+  "mainBaseSha": "edd1eee23255a2009f12e80b46a734db07ae2536",
+  "canonical": {
+    "path": "index.html",
+    "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
+    "embeddedQuestionCount": 1413,
+    "uniqueIds": 1413,
+    "structuralStatus": "Previously independently parsed full embedded Q array; this run confirmed main SHA and canonical blob identity. No new full semantic or schema re-parse claimed.",
+    "dashboardCountUsesQLength": true,
+    "buildMarker": "2026-12-11-september-meghalaya-current-affairs"
+  },
+  "sourceMonitoring": {
+    "checkedDate": "2026-12-22",
+    "mpscOfficialAdvertisementsIndex": "https://mpsc.meghalaya.gov.in/advertisements.html",
+    "mpscFindings": [
+      {
+        "date": "2026-12-11",
+        "notice": "MPSC/ADVT/2026-2027/87",
+        "detail": "Application deadline extension for Junior Athletic Coach and Junior Archery Coach under Advertisement 01/2026-2027 to 26 December 2026.",
+        "source": "https://mpsc.meghalaya.gov.in/advertisements.html"
+      },
+      {
+        "date": "2026-12-09",
+        "notice": "MPSC/ADVT/2026-2027/85",
+        "detail": "Assistant Research Officer in Finance (Economic Affairs) application deadline extended to 12 January 2027.",
+        "source": "https://mpsc.meghalaya.gov.in/advt/Advt09Dec2026.pdf"
+      },
+      {
+        "date": "2026-12-07",
+        "notice": "MPSC/EX-C/25/2026/50",
+        "detail": "Tourist Officer screening/written examination confirmed for 29 January 2027, 10:00 AM to 12:30 PM.",
+        "source": "https://mpsc.meghalaya.gov.in/programme/Notice07Dec2026a.pdf"
+      },
+      {
+        "date": "2026-11-26",
+        "notice": "Advertisement 02/2026-2027",
+        "detail": "Stenographer Grade III recruitment; application closing 26 December 2026 at 17:00.",
+        "source": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf"
+      }
+    ],
+    "meghalayaGovernmentFindings": [
+      {
+        "date": "2026-12-17",
+        "title": "Meghalaya Constitutes State Village Defence Organisation Board",
+        "source": "https://meghalaya.gov.in/meghalaya/index.php/whats-new/press-releases"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "PHE Minister Calls for Integrated Action Plan and Stronger Departmental Convergence for Water Source Sustainability",
+        "source": "https://meghalaya.gov.in/meghalaya/index.php/whats-new/press-releases"
+      },
+      {
+        "date": "2026-12-14",
+        "title": "Finance and Public Health Engineering Departments Review JJM 2.0 Implementation and Water Supply Priorities in Meghalaya",
+        "source": "https://meghalaya.gov.in/whats-new/press-releases?page=0"
+      }
+    ],
+    "note": "Fresh official-source search completed on 22 December. Findings recorded for current-affairs/site planning only; no questions drafted from them."
+  },
+  "production": {
+    "target": 150,
+    "reason": "Hold: the 21 December run produced zero validated additions, the PR remains unmerged, and full archive/PYQ parity plus semantic reconciliation are still incomplete.",
+    "startingActiveQuestions": 1413,
+    "draftedCandidates": 0,
+    "validatedQuestions": 0,
+    "rejectedCandidates": 0,
+    "mergedQuestions": 0,
+    "activeUniqueAdditions": 0,
+    "endingActiveQuestions": 1413,
+    "subjectsCovered": [],
+    "examTracksCovered": [],
+    "candidateCollisionChecksPerformed": false
+  },
+  "dedup": {
+    "fullCrossSourceRefreshCompleted": false,
+    "activeExactClustersPreviouslyVerified": 17,
+    "activeRecordsInExactClusters": 35,
+    "normalizedStemOnlyClustersForReview": 35,
+    "archiveFilesLastRetrieved": 23,
+    "archiveRecordsLastRetrieved": 821,
+    "archiveFullFieldParityVerified": false,
+    "archiveIdParityVerified": false,
+    "pyqFilesLastRetrieved": 19,
+    "pyqRecordsLastRetrieved": 2572,
+    "historicalPyqStemOptionClusters": 151,
+    "historicalPyqExtraRecords": 153,
+    "semanticReviewCompleted": false,
+    "rejectedCandidates": 0,
+    "note": "Prior duplicate findings carried forward; this run did not claim a fresh full cross-source scan."
+  },
+  "ramp": {
+    "previousCompletedProductionRun": {
+      "date": "2026-11-24",
+      "target": 130,
+      "validated": 118,
+      "merged": 118,
+      "targetAchievementRate": 0.9076923076923077,
+      "allGatesPassed": true
+    },
+    "priorDailyRun": {
+      "date": "2026-12-21",
+      "target": 150,
+      "validated": 0,
+      "merged": 0,
+      "allGatesPassed": false
+    },
+    "currentRun": {
+      "date": "2026-12-22",
+      "target": 150,
+      "validated": 0,
+      "merged": 0,
+      "allGatesPassed": false
+    },
+    "nextTarget": 150
+  },
+  "deployment": {
+    "verified": false,
+    "expectedBuildMarker": "2026-12-11-september-meghalaya-current-affairs",
+    "liveContentConfirmed": false
+  },
+  "cumulativeUniqueAdditions": 532,
+  "remainingTo10000": 8587,
+  "blockers": [
+    "17 exact active-bank duplicate clusters involving 35 records require source review.",
+    "35 normalized-stem-only clusters require semantic/manual classification.",
+    "Archive full-field and ID parity for 821 records remains incomplete.",
+    "151 historical PYQ stem-option clusters involving 153 extra records require classification.",
+    "Full semantic comparison across active, archive and PYQ corpus remains incomplete.",
+    "PR #144 remains unmerged."
+  ]
+}

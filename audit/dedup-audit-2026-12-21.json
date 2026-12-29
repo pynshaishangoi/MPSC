@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-21",
+  "repository": "pynshaishangoi/MPSC",
+  "visibility": "public",
+  "mainBaseSha": "edd1eee23255a2009f12e80b46a734db07ae2536",
+  "canonical": {
+    "path": "index.html",
+    "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
+    "embeddedQuestionCount": 1413,
+    "uniqueIds": 1413,
+    "structuralDefects": 0,
+    "dashboardCountUsesQLength": true,
+    "buildMarker": "2026-12-11-september-meghalaya-current-affairs"
+  },
+  "priorDedupFindingsCarriedForward": {
+    "exactDuplicateClusters": 17,
+    "recordsInExactClusters": 35,
+    "normalizedStemOnlyClustersForReview": 35,
+    "semanticComparisonCompleted": false,
+    "note": "These figures are carried forward from the 20 December full embedded-array audit; no new complete cross-source semantic scan is claimed today."
+  },
+  "sourceScope": {
+    "questionBatchArchives": {
+      "files": 23,
+      "records": 821,
+      "lastFullRetrieval": "2026-12-18",
+      "fullFieldParityVerified": false,
+      "idParityVerified": false
+    },
+    "officialAndPartialPyqFiles": {
+      "files": 19,
+      "records": 2572,
+      "lastFullRetrieval": "2026-12-18",
+      "semanticClassificationCompleted": false
+    },
+    "historicalPyqStemOptionClusters": 151,
+    "historicalPyqExtraRecords": 153
+  },
+  "production": {
+    "target": 150,
+    "reason": "Hold: prior run and current source/semantic gates do not justify an increase; full archive/PYQ reconciliation remains incomplete.",
+    "startingActiveQuestions": 1413,
+    "draftedCandidates": 0,
+    "validatedQuestions": 0,
+    "rejectedCandidates": 0,
+    "mergedQuestions": 0,
+    "activeUniqueAdditions": 0,
+    "endingActiveQuestions": 1413,
+    "subjectsCovered": [],
+    "examTracksCovered": [],
+    "candidateCollisionChecksPerformed": false
+  },
+  "sourceMonitoring": {
+    "checkedDate": "2026-12-21",
+    "officialMeghalayaPressReleaseIndex": "https://www.meghalaya.gov.in/meghalaya/index.php/whats-new/press-releases",
+    "findings": [
+      {
+        "date": "2026-12-17",
+        "title": "Meghalaya Constitutes State Village Defence Organisation Board",
+        "relevance": "Potential Meghalaya polity/administration current-affairs note; verify board composition and mandate from the full official release before question drafting."
+      },
+      {
+        "date": "2026-12-16",
+        "title": "PHE Minister Calls for Integrated Action Plan and Stronger Departmental Convergence for Water Source Sustainability",
+        "relevance": "Potential JJM/water governance current-affairs note; detailed factual question not drafted."
+      }
+    ],
+    "mpscStatus": "Fresh search on 2026-12-21 did not surface a newer indexed MPSC notice than the 15 December 2026 LDA personal-interview programme already recorded in the 20 December audit."
+  },
+  "repositoryValidation": {
+    "pr": 144,
+    "priorWorkflowRun": 50576361339,
+    "priorConclusion": "failure",
+    "failureCause": "The validator rejected the campaign tracker because latestAuditRun had been overwritten with the 20 December audit, while the repository validator explicitly requires the historical 3 December baseline fields and mergedMainSha.",
+    "correctionCommit": "b0996fbe9271042373826366f9117fa82a433e4a",
+    "correction": "Restored the 3 December historical latestAuditRun record and preserved the 20 December audit under latestDailyAudit; appended 21 December source-monitoring findings.",
+    "newWorkflowRun": "not yet returned"
+  },
+  "deployment": {
+    "verified": false,
+    "expectedBuildMarker": "2026-12-11-september-meghalaya-current-affairs",
+    "liveContentConfirmed": false
+  },
+  "ramp": {
+    "previousCompletedProductionRun": {
+      "date": "2026-11-24",
+      "target": 130,
+      "validated": 118,
+      "merged": 118,
+      "targetAchievementRate": 0.9076923076923077,
+      "nextTarget": 150
+    },
+    "currentRun": {
+      "date": "2026-12-21",
+      "target": 150,
+      "validated": 0,
+      "merged": 0,
+      "allGatesPassed": false
+    },
+    "nextTarget": 150
+  },
+  "note": "No question candidates were drafted. No question-bank content was changed. Historical duplicate clusters are not counted as new additions."
+}

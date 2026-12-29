@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-25",
+  "repository": "pynshaishangoi/MPSC",
+  "visibility": "public",
+  "defaultBranch": "main",
+  "mainSha": "edd1eee23255a2009f12e80b46a734db07ae2536",
+  "repositoryMetadataChecked": true,
+  "canonical": {
+    "path": "index.html",
+    "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
+    "embeddedQuestionCount": 1413,
+    "uniqueIds": 1413,
+    "structuralCheck": "Previously parsed full embedded Q array; unchanged main-branch blob verified again by SHA.",
+    "dashboardCountUsesQLength": true,
+    "serviceWorkerCache": "mpsc-smart-study-v5-64-20261211"
+  },
+  "pr144": {
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "mergeable": true,
+    "head": "f45e0424f65f3785ea775814edbf01b43e9c9e63",
+    "changedFiles": [
+      "audit/campaign-tracker.json",
+      "audit/dedup-audit-2026-12-16.json",
+      "audit/dedup-audit-2026-12-18.json",
+      "audit/dedup-audit-2026-12-19.json",
+      "audit/dedup-audit-2026-12-20.json",
+      "audit/dedup-audit-2026-12-21.json",
+      "audit/dedup-audit-2026-12-22.json",
+      "audit/dedup-audit-2026-12-23.json"
+    ],
+    "latestWorkflowRun": 51238299279,
+    "latestWorkflowConclusion": "success"
+  },
+  "duplicateAudit": {
+    "exactClusters": 17,
+    "recordsInExactClusters": 35,
+    "normalizedStemOnlyClustersForReview": 35,
+    "semanticReviewCompleted": false,
+    "fullSourceCorpusComparisonCompleted": false,
+    "candidateCollisionChecksPerformed": false,
+    "historicalPyqStemOptionClusters": 151,
+    "extraRecordsInHistoricalClusters": 153
+  },
+  "sourceInventory": {
+    "treeCheckedDate": "2026-12-25",
+    "questionBatchJsonFiles": 23,
+    "pyqPaperJsonFiles": 19,
+    "pyqIndexFiles": 1,
+    "totalQuestionBankJsonFiles": 43,
+    "lastFullContentRetrieval": "2026-12-18",
+    "batchRecordsLastRetrieved": 821,
+    "pyqRecordsLastRetrieved": 2572,
+    "fullCurrentCrossSourceParityVerified": false
+  },
+  "currentPublicSourceReview": {
+    "checkedDate": "2026-12-25",
+    "findings": [
+      {
+        "date": "2026-12-22",
+        "source": "MPSC Notifications for Personal Interview",
+        "reference": "No.MPSC/D-25/1/2025-2026/184",
+        "subject": "Lower Division Assistant under Heads of Department [July 2025] personal-interview notice",
+        "url": "https://mpsc.meghalaya.gov.in/notifications-pi.html"
+      },
+      {
+        "date": "2026-12-14",
+        "source": "MPSC programme PDF",
+        "reference": "MPSC/EX-C/37/2026/20",
+        "subject": "LDA interview programme: January and February 2027 sessions at Tura and Shillong",
+        "url": "https://mpsc.meghalaya.gov.in/programme/Notice15Dec2026a.pdf"
+      },
+      {
+        "date": "2026-11-26",
+        "source": "MPSC Advertisement No. 02/2026-2027",
+        "subject": "Stenographer Grade III under Heads of Department and Meghalaya Secretariat; closing 26 December 2026 at 17:00",
+        "url": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf"
+      },
+      {
+        "date": "2026-12-09",
+        "source": "MPSC public notice No. MPSC/ADVT/2026-2027/85",
+        "subject": "Assistant Research Officer application deadline extended to 12 January 2027",
+        "url": "https://mpsc.meghalaya.gov.in/advt/Advt09Dec2026.pdf"
+      },
+      {
+        "date": "2026-12-21",
+        "source": "Meghalaya Government recruitment portal",
+        "subject": "MATI Grade IV Recruitment 2026 portal activated; last date extended to 10 January 2027",
+        "url": "https://meghalaya.gov.in/recruitment"
+      },
+      {
+        "date": "2026-12-22",
+        "source": "Meghalaya Government circulars and office orders",
+        "subject": "Notification regarding promotion, posting and relieving of various IAS officers",
+        "url": "https://meghalaya.gov.in/whats-new"
+      }
+    ],
+    "note": "Public-source monitoring only; no current-affairs questions were drafted or added."
+  },
+  "production": {
+    "target": 150,
+    "startingActiveQuestions": 1413,
+    "drafted": 0,
+    "validated": 0,
+    "rejected": 0,
+    "merged": 0,
+    "netNewActiveUnique": 0,
+    "endingActiveQuestions": 1413,
+    "subjectsCovered": [],
+    "examTracksCovered": [],
+    "reason": "Full archive/PYQ field parity and semantic reconciliation remain incomplete. No candidates were drafted."
+  },
+  "ramp": {
+    "previousCompletedProductionRun": {
+      "date": "2026-11-24",
+      "target": 130,
+      "validated": 118,
+      "merged": 118,
+      "targetAchievementRate": 0.9076923076923077,
+      "allGatesPassed": true
+    },
+    "previousDailyAuditDate": "2026-12-23",
+    "currentRun": {
+      "date": "2026-12-25",
+      "target": 150,
+      "validated": 0,
+      "merged": 0,
+      "allGatesPassed": false
+    },
+    "nextTarget": 150,
+    "reason": "Hold at 150: today's production is 0 and cross-source semantic/source gates remain unresolved."
+  },
+  "deployment": {
+    "verified": false,
+    "expectedBuildMarker": "2026-12-11-september-meghalaya-current-affairs",
+    "liveContentConfirmed": false
+  },
+  "cumulativeUniqueAdditions": 532,
+  "remainingTo10000": 8587
+}
