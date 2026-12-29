@@ -223,7 +223,7 @@ for (const question of expansionBatch22.questions) {
 if (expansionBatch22.deduplication?.exactStemCollisions !== 0 || expansionBatch22.deduplication?.optionSetCollisions !== 0 || expansionBatch22.deduplication?.nearSemanticCandidatesRejected !== 15 || expansionBatch22.deduplication?.existingBankNearDuplicateCandidatesRejected !== 1 || expansionBatch22.deduplication?.withinBatchNearDuplicatePairs !== 2 || expansionBatch22.deduplication?.finalBatchNearPairs !== 0 || expansionBatch22.deduplication?.unresolvedSemanticCollisions !== 0 || expansionBatch22.deduplication?.optionOnlyFingerprintMatchesReviewed !== 6 || expansionBatch22.deduplication?.existingBankNearDuplicateDetails?.length !== 1) fail('22 November batch collision audit is incomplete');
 if (expansionBatch22.legalVerification?.asOf !== '2026-11-22' || expansionBatch22.legalVerification?.testedSections?.join(',') !== '16(4),17(5)(a),17(5)(c),17(5)(h),18(1)(a),56') fail('22 November GST legal verification is missing or incomplete');
 if (!sw.includes('./question-batches/2026-11-22-original-practice.json')) fail('service worker does not precache 22 November original-practice archive');
-if (!sw.includes('mpsc-smart-study-v5-64-20261211')) fail('service-worker cache version was not advanced for 3 December');
+if (!sw.includes('mpsc-smart-study-v5-65-20261229')) fail('service-worker cache version was not advanced for 29 December');
 if (!html.includes('mpsc-build') || !html.includes('2026-12-11-september-meghalaya-current-affairs') || !html.includes('Q.length') || /fetch\([^)]*question-batches/.test(html)) fail('3 December build marker, Q.length dashboard count or offline-first loader is incorrect');
 
 const dedupIndex21 = jsonFile('audit/dedup-index-2026-11-21.json');
