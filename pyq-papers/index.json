@@ -59,13 +59,19 @@
       "series": "I",
       "totalQuestions": 150,
       "transcribedQuestions": 150,
-      "complete": false,
-      "status": "in_progress",
+      "complete": true,
+      "status": "complete",
       "sourceFileName": "[LDA(OCT-2023].pdf",
       "sourcePageCount": 20,
       "questionsPath": "pyq-papers/lda-mpsc-2023-series-i.json",
-      "answerKeyStatus": "not_verified",
-      "notes": "All 150 questions first-pass transcribed; source/OCR and reasoning items remain flagged for verification."
+      "answerKeyStatus": "independently_solved_official_key_partially_compared",
+      "notes": "Complete 150-question source transcription and explanations. 139 independently scored; 11 defective/ambiguous items explicitly unscored with reasons. Printed sections, directions, passage and 150-minute/300-mark exam metadata retained. Official MPSC key separately compared for Q37–60; remaining items are not represented as official-key verified.",
+      "partialReady": false,
+      "availableQuestions": 150,
+      "durationMinutes": 150,
+      "marksPerQuestion": 2,
+      "fullMarks": 300,
+      "negativeMarking": false
     },
     {
       "id": "meghalaya-pyq-004",
