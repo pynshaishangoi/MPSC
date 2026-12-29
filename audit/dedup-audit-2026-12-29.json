@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-29",
+  "repository": {
+    "pr144": {
+      "state": "merged",
+      "mergeCommitSha": "20063746374f37e8774c21522f3dcba3907ff86d",
+      "headSha": "149414c23b7fcf3f02e5a57755986437e299e092",
+      "workflowRun": 52217182224,
+      "workflowConclusion": "success",
+      "changedFiles": "audit-only: campaign tracker and dated audit files; no question-bank content changed"
+    },
+    "todayAuditBranch": "audit/2026-12-29-daily-audit"
+  },
+  "visibility": "public",
+  "mainSha": "20063746374f37e8774c21522f3dcba3907ff86d",
+  "canonical": {
+    "path": "index.html",
+    "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
+    "embeddedQuestionCount": 1413,
+    "uniqueIds": 1413,
+    "structuralValidation": "Prior full parse remains the last direct structural parse; canonical blob unchanged from 2026-12-28. Four options, answer indices, explanations, Q.length dashboard and offline-first loader were verified in that parse.",
+    "buildMarker": "2026-12-11-september-meghalaya-current-affairs"
+  },
+  "sourceInventory": {
+    "treeRefreshed": "2026-12-29",
+    "archiveFiles": 23,
+    "pyqPaperFiles": 19,
+    "pyqTranscriptionFiles": 3,
+    "questionBearingFiles": 45,
+    "fullContentsReconciledToday": false,
+    "lastCompleteRetrievalRecorded": "2026-12-18",
+    "archiveRecordsLastRecorded": 821,
+    "pyqRecordsLastRecorded": 2572,
+    "archiveIdAndFieldParity": false,
+    "pyqSemanticClassification": false
+  },
+  "duplicateAudit": {
+    "exactActiveClustersLastVerified": 17,
+    "recordsInExactClusters": 35,
+    "normalizedStemClustersPendingReview": 35,
+    "historicalPyqClustersPendingClassification": 151,
+    "historicalExtraRecords": 153,
+    "fullCrossSourceSemanticScanToday": false,
+    "candidateCollisionChecks": false
+  },
+  "production": {
+    "target": 150,
+    "startingActiveQuestions": 1413,
+    "drafted": 0,
+    "validated": 0,
+    "rejected": 0,
+    "merged": 0,
+    "netNewActiveUnique": 0,
+    "endingActiveQuestions": 1413,
+    "subjectsCovered": [],
+    "examTracksCovered": [],
+    "reason": "Full archive/PYQ content reconciliation and historical semantic classification remain incomplete. No candidates drafted or published."
+  },
+  "ramp": {
+    "previousCompletedProductionRun": {
+      "date": "2026-11-24",
+      "target": 130,
+      "validated": 118,
+      "merged": 118,
+      "achievementRate": 0.9076923076923077,
+      "allGatesPassed": true
+    },
+    "previousDailyAudit": {
+      "date": "2026-12-28",
+      "target": 150,
+      "validated": 0,
+      "merged": 0,
+      "allGatesPassed": false
+    },
+    "currentRun": {
+      "date": "2026-12-29",
+      "target": 150,
+      "validated": 0,
+      "merged": 0,
+      "allGatesPassed": false
+    },
+    "nextTarget": 150,
+    "reason": "Hold: source reconciliation and semantic deduplication gates remain unresolved."
+  },
+  "deployment": {
+    "verified": false,
+    "expectedBuildMarker": "2026-12-11-september-meghalaya-current-affairs",
+    "livePagesLookup": "Web client returned an access error; live content not confirmed."
+  },
+  "officialSources": {
+    "checkedDate": "2026-12-29",
+    "findings": [
+      {
+        "date": "2026-12-26",
+        "notice": "MPSC Advertisement No. 02/2026-2027 — Stenographer Grade III",
+        "status": "Applications closed 26 December 2026 at 17:00",
+        "url": "https://www.mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf"
+      },
+      {
+        "date": "2026-12-09",
+        "notice": "MPSC/ADVT/2026-2027/85 — Assistant Research Officer deadline extension",
+        "status": "Extended deadline 12 January 2027",
+        "url": "https://www.mpsc.meghalaya.gov.in/advt/Advt09Dec2026.pdf"
+      },
+      {
+        "date": "2026-12-11",
+        "notice": "MPSC/ADVT/2026-2027/87 — Junior Athletic Coach and Junior Archery Coach extension",
+        "status": "Extended deadline 26 December 2026; passed",
+        "url": "https://www.mpsc.meghalaya.gov.in/advertisements.html"
+      },
+      {
+        "date": "2026-12-09",
+        "notice": "MPSC/D-48/3/2024-2025/353 — Typist corrigendum",
+        "status": "Listed on official screening/written-examination index",
+        "url": "https://www.mpsc.meghalaya.gov.in/notifications-st.html"
+      }
+    ],
+    "note": "Official MPSC listings rechecked 29 December. Monitoring only; no questions drafted from these notices."
+  },
+  "blockers": [
+    "23 archive batch files and 19 PYQ files plus 3 PYQ transcription files were inventoried but not all contents re-downloaded/reconciled today.",
+    "17 exact clusters and 35 normalized-stem clusters require source/semantic review.",
+    "151 historical PYQ collision clusters involving 153 extra records remain unclassified.",
+    "No candidate batch was drafted or scanned."
+  ]
+}
