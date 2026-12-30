@@ -7,13 +7,13 @@
   "date": "2018-08-04",
   "series": "IV",
   "totalQuestions": 100,
-  "transcribedQuestions": 22,
+  "transcribedQuestions": 31,
   "complete": false,
   "durationMinutes": 120,
   "marksPerQuestion": 2,
   "fullMarks": 200,
   "negativeMarking": false,
-  "transcriptionNote": "Verified against the original uploaded 23-page booklet. This first segment preserves printed Q34–55; Q1–33 and Q56–100 remain pending. Source has two booklets; this file covers Paper I, Series IV only.",
+  "transcriptionNote": "Visually checked against original uploaded booklet. Verified Q34–64 in printed order; Q65–100 and Q1–33 remain pending. Q39 and Q60 are explicitly unscored due defective option sets.",
   "sections": [
     {
       "title": "Paper I — General Studies, Series IV",
@@ -329,6 +329,132 @@
       "answerIndex": 0,
       "answerStatus": "answer",
       "explanation": "The Moon's weak gravity gives it a low escape velocity, allowing gas molecules to escape into space over time.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 56,
+      "text": "When two sound waves of slightly different frequency interfere",
+      "options": [
+        "Noise is produced",
+        "Beats are produced",
+        "Resonance",
+        "Non linear effects"
+      ],
+      "answerIndex": 1,
+      "answerStatus": "independently_solved",
+      "explanation": "Two nearby frequencies superpose to produce periodic increases and decreases in loudness, called beats.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 57,
+      "text": "Which among the following conditions are necessary for the issue of writ of Quo warranto?\n(i) The office must be public and must be created by a statute or by the constitution itself.\n(ii) The office must be a substantive one and not merely the function or employment of a servant at will and during the pleasure of another.\n(iii) There has been a contravention of the constitution or a statute or statutory instrument, in appointing such person to that office.\nSelect the correct answer using the code given below-",
+      "options": [
+        "(i) and (ii) only",
+        "(i) and (iii) only",
+        "(ii) and (iii) only",
+        "(i), (ii) and (iii)"
+      ],
+      "answerIndex": 3,
+      "answerStatus": "independently_solved",
+      "explanation": "Quo warranto tests a person's legal authority to hold a substantive public office. The stated conditions collectively describe the grounds for the writ.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 58,
+      "text": "Which of the following measures should be taken when an economy is going through inflationary pressures?\n(i) The direct taxes should be increased.\n(ii) The interest rate should be reduced.\n(iii) The public spending should be increased.\nSelect the correct answer using the code given below-",
+      "options": [
+        "(ii) only",
+        "(ii) and (iii)",
+        "(i) and (ii)",
+        "Only (i)"
+      ],
+      "answerIndex": 3,
+      "answerStatus": "independently_solved",
+      "explanation": "To restrain demand-pull inflation, higher direct taxes reduce disposable income. Lower interest rates and higher public spending would normally add to demand, so only statement (i) is correct.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 59,
+      "text": "Who among the following Governor-Generals formed the Triple Alliance against Tipu Sultan?",
+      "options": [
+        "Warren Hastings",
+        "Lord Cornwallis",
+        "Lord Wellesley",
+        "Lord William Bentinck"
+      ],
+      "answerIndex": 1,
+      "answerStatus": "independently_solved",
+      "explanation": "Lord Cornwallis organised the alliance with the Marathas and the Nizam against Tipu Sultan during the Third Anglo-Mysore War.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 60,
+      "text": "Which one among the following is a fundamental duty of citizens under the Constitution of India?",
+      "options": [
+        "To uphold and protect the sovereignty, unity and integrity of India",
+        "To promote harmony and the spirit of common brotherhood amongst all the people of India transcending religious, linguistic and regional diversities, to renounce practices derogatory to the dignity of women",
+        "To defend the country and render national service when called upon to do so",
+        "To protect and improve the natural environment including forests, lakes, rivers, and wildlife and to have compassion for living creatures"
+      ],
+      "answerIndex": null,
+      "answerStatus": "unresolved",
+      "explanation": "All four options state fundamental duties under Article 51A. Since the question asks for one and each option is independently correct, it has no unique answer and is left unscored.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 61,
+      "text": "The best Colours for a Sun umbrella will be",
+      "options": [
+        "Black on top and red on inside",
+        "Black on top and white on inside",
+        "Red on top and black on inside",
+        "White on top and black on inside"
+      ],
+      "answerIndex": 3,
+      "answerStatus": "independently_solved",
+      "explanation": "A white outer surface reflects much of the incoming sunlight, while a black inner surface absorbs reflected light and reduces glare.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 62,
+      "text": "Grave's disease is caused due to",
+      "options": [
+        "Hyperactivity of thyroid",
+        "Hypoactivity of thymus",
+        "Hypoactivity of thyroid",
+        "Hyperactivity of thymus"
+      ],
+      "answerIndex": 0,
+      "answerStatus": "independently_solved",
+      "explanation": "Graves' disease is an autoimmune disorder that stimulates the thyroid gland, causing hyperthyroidism.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 63,
+      "text": "Open market operation refers to :",
+      "options": [
+        "Purchase and sale of government securities by the RBI",
+        "Deposit mobilisation",
+        "Borrowing by scheduled banks from the treasury",
+        "None of the above"
+      ],
+      "answerIndex": 0,
+      "answerStatus": "independently_solved",
+      "explanation": "Open market operations are the RBI's purchases and sales of government securities to manage liquidity and monetary conditions.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 64,
+      "text": "Who are the price-takers under Perfect Competition?",
+      "options": [
+        "Industry",
+        "Government",
+        "Firms",
+        "Buyers"
+      ],
+      "answerIndex": 2,
+      "answerStatus": "independently_solved",
+      "explanation": "An individual firm in a perfectly competitive market is a price taker because it is too small to influence the market price.",
       "section": "Paper I — General Studies"
     }
   ]
