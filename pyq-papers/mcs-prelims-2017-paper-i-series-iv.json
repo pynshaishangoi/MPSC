@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "paperId": "meghalaya-pyq-004",
+  "sourceFile": "04082018MCS2017PRELIMS.pdf",
+  "exam": "Meghalaya Civil Services Preliminary Examination 2017 — Paper I",
+  "year": "2017",
+  "date": "2018-08-04",
+  "series": "IV",
+  "totalQuestions": 100,
+  "transcribedQuestions": 22,
+  "complete": false,
+  "durationMinutes": 120,
+  "marksPerQuestion": 2,
+  "fullMarks": 200,
+  "negativeMarking": false,
+  "transcriptionNote": "Verified against the original uploaded 23-page booklet. This first segment preserves printed Q34–55; Q1–33 and Q56–100 remain pending. Source has two booklets; this file covers Paper I, Series IV only.",
+  "sections": [
+    {
+      "title": "Paper I — General Studies, Series IV",
+      "startQuestion": 1,
+      "endQuestion": 100,
+      "questionCount": 100
+    }
+  ],
+  "questions": [
+    {
+      "number": 34,
+      "text": "Arsenic problem in India is primarily due to",
+      "options": [
+        "Overexploitation of coal in Bihar and Bengal",
+        "Overexploitation of ground water in the affected areas",
+        "Overexploitation of surface water in the affected areas",
+        "Overexploitation of arsenopyrite in the hinterland"
+      ],
+      "answerIndex": 1,
+      "answerStatus": "answer",
+      "explanation": "Excessive groundwater extraction can alter aquifer conditions and mobilise naturally occurring arsenic into groundwater used for drinking.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 35,
+      "text": "Which Mughal Emperor prohibited the use of tobacco?",
+      "options": [
+        "Jahangir",
+        "Aurangzeb",
+        "Muhammad Shah",
+        "Babur"
+      ],
+      "answerIndex": 0,
+      "answerStatus": "answer",
+      "explanation": "Jahangir issued prohibitions against tobacco use during his reign.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 36,
+      "text": "Buddha's preaching was concerned most with",
+      "options": [
+        "Devotion",
+        "Ritualism",
+        "Purity of thought & conduct",
+        "Belief in the same god"
+      ],
+      "answerIndex": 2,
+      "answerStatus": "answer",
+      "explanation": "The Buddha emphasised ethical conduct, mental discipline and purification of thought rather than ritual or belief in a creator deity.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 37,
+      "text": "Democratic Socialism aims at",
+      "options": [
+        "Bringing about Socialism through non violent and peaceful means",
+        "Bringing about Socialism through violent means",
+        "Bringing about Socialism through democratic means",
+        "None of the above"
+      ],
+      "answerIndex": 0,
+      "answerStatus": "caveat",
+      "explanation": "The wording overlaps options A and C: peaceful, non-violent democratic means are both characteristic of democratic socialism. The item does not offer mutually exclusive choices, so it is left unscored.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 38,
+      "text": "In our country the 'Van Mahotsav' Day is usually observed on",
+      "options": [
+        "1st July",
+        "2nd October",
+        "1st December",
+        "10th August"
+      ],
+      "answerIndex": 0,
+      "answerStatus": "answer",
+      "explanation": "Van Mahotsav is commonly observed during the first week of July; 1 July is the listed date.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 39,
+      "text": "Consider the following statements regarding diamond\n(i) It is an allotrope of silicon\n(ii) It is a bad conductor of heat and electricity\n(iii) It is the hardest substance\n(iv) It burns to produce carbon dioxide\nWhich of the statements given above are correct?",
+      "options": [
+        "(i), (ii), (iii) and (iv)",
+        "(ii), (iii) and (iv) only",
+        "(i) and (ii) only",
+        "(i), (iii) and (iv) only"
+      ],
+      "answerIndex": null,
+      "answerStatus": "unresolved",
+      "explanation": "Statement (i) is false because diamond is an allotrope of carbon. Statement (ii) combines two properties: diamond is an electrical insulator but an excellent thermal conductor. Statements (iii) and (iv) are generally true. None of the supplied combinations cleanly represents the true statements, so the item cannot be scored.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 40,
+      "text": "Which one of the following set of states does not receive most of its rainfall from SW monsoon during the months of June to September?",
+      "options": [
+        "Arunachal Pradesh and Gujarat",
+        "Assam and Karnataka",
+        "Himachal Pradesh and Rajasthan",
+        "Tamilnadu and Jammu & Kashmir"
+      ],
+      "answerIndex": 3,
+      "answerStatus": "answer",
+      "explanation": "Tamil Nadu receives a substantial share of its rainfall from the northeast monsoon, while Jammu and Kashmir's precipitation regime is strongly influenced by western disturbances rather than the southwest monsoon.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 41,
+      "text": "On planet Earth there is no centrifugal force at the",
+      "options": [
+        "Equator",
+        "Tropic of Cancer",
+        "Tropic of Capricorn",
+        "Poles"
+      ],
+      "answerIndex": 3,
+      "answerStatus": "answer",
+      "explanation": "The centrifugal effect of Earth's rotation is zero at the rotational axis, which intersects the surface at the poles.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 42,
+      "text": "The entry 'Public Health and Sanitation' is included in the Constitution of India in",
+      "options": [
+        "Union List",
+        "State List",
+        "Concurrent List",
+        "None of the above"
+      ],
+      "answerIndex": 1,
+      "answerStatus": "answer",
+      "explanation": "Public health and sanitation is a State List subject under the Seventh Schedule.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 43,
+      "text": "On which of the following grounds can a Judge of the Supreme Court or a High Court be impeached?\n(i) Proved misbehaviour\n(ii) Incapacity\nSelect the correct answer using the code given below:",
+      "options": [
+        "(i) only",
+        "(ii) only",
+        "Both (i) and (ii)",
+        "Neither (i) nor (ii)"
+      ],
+      "answerIndex": 2,
+      "answerStatus": "answer",
+      "explanation": "A judge may be removed on the ground of proved misbehaviour or incapacity, following the constitutionally prescribed parliamentary process.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 44,
+      "text": "Which of the following statements with regard to the Federal System is/are correct?\n(i) In a federation, two sets of governments co-exist and there is distribution of power.\n(ii) There is a written constitution.\nSelect the correct answer using the code given below",
+      "options": [
+        "(i) only",
+        "(ii) only",
+        "Both (i) and (ii)",
+        "Neither (i) nor (ii)"
+      ],
+      "answerIndex": 2,
+      "answerStatus": "answer",
+      "explanation": "A federation has constitutionally divided powers between levels of government and ordinarily a written constitution defining that distribution.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 45,
+      "text": "Birds like Flamingos can stand on one leg. Which among the following statements relating to this is/are correct?\n(i) By standing on one leg Flamingos can conserve body heat and energy because they can reduce great deal of surface area for the loss of heat.\n(ii) By standing on one leg, one Flamingo makes a courtship display.\nSelect the correct answer using the code given below:",
+      "options": [
+        "(i) only",
+        "(ii) only",
+        "Both (i) and (ii)",
+        "Neither (i) nor (ii)"
+      ],
+      "answerIndex": 0,
+      "answerStatus": "answer",
+      "explanation": "Standing on one leg reduces exposed limb area and can reduce heat loss. The stated courtship explanation is not the accepted primary explanation for this posture.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 46,
+      "text": "The phenomenon of trade winds takes place due to",
+      "options": [
+        "Conduction of heat",
+        "Convection of heat",
+        "Radiation",
+        "None of the above"
+      ],
+      "answerIndex": 1,
+      "answerStatus": "answer",
+      "explanation": "Unequal heating of Earth's surface drives atmospheric convection; the resulting global circulation, modified by Earth's rotation, produces trade winds.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 47,
+      "text": "Which among the following is/are the impact of industrial revolution in England?\n(i) It introduced a new system of production using machines.\n(ii) It led to the overpopulation of villages.\n(iii) It led to the emergence of working class movements.\nSelect the correct answer using the code given below:",
+      "options": [
+        "(i), (ii) and (iii)",
+        "(i) and (iii) only",
+        "(i) only",
+        "(ii) and (iii) only"
+      ],
+      "answerIndex": 1,
+      "answerStatus": "answer",
+      "explanation": "Mechanised factory production and organised working-class movements were major consequences. Industrialisation encouraged migration from villages to towns, not village overpopulation.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 48,
+      "text": "Which of the following are the chief characteristics of commercial grain farming of the middle latitude grasslands?\n(i) The size of farms are generally large\n(ii) Cultivation is highly mechanized.\n(iii) It is a type of extensive farming.\nSelect the correct answer using the code given below",
+      "options": [
+        "(i) and (ii) only",
+        "(ii) only",
+        "(i), (ii) and (iii)",
+        "(i) and (iii) only"
+      ],
+      "answerIndex": 2,
+      "answerStatus": "answer",
+      "explanation": "Commercial grain farming on temperate grasslands is typically extensive, uses large farms and relies heavily on mechanisation.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 49,
+      "text": "Neel Darpan is a play based on the story of indigo rebellion of Bengal of 1860-61. Who authored it?",
+      "options": [
+        "Dinabandhu Mitra",
+        "Bankim Chandra Chattopadhyaya",
+        "Sisur Kumar Ghosh and Motilal Ghosh jointly",
+        "Madhusudan Dutta"
+      ],
+      "answerIndex": 0,
+      "answerStatus": "answer",
+      "explanation": "Neel Darpan, depicting the exploitation of indigo cultivators, was written by Dinabandhu Mitra.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 50,
+      "text": "Aman was trapped in a room of a building which was up in flames. Fire-fighters had to break window panes which were filled in smoke to take him out. Once the injured person is out, he should be observed/treated immediately for",
+      "options": [
+        "Superficial burn wound",
+        "Electric burn wound",
+        "Respiratory burn",
+        "Internal organ injury"
+      ],
+      "answerIndex": 2,
+      "answerStatus": "answer",
+      "explanation": "Smoke inhalation can injure the respiratory tract and cause airway swelling or carbon-monoxide exposure; airway and breathing assessment is urgent.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 51,
+      "text": "Identify the correct sequence of the following events of Indian history:\n(i) Foundation of the Indian Muslim League\n(ii) Surat Split\n(iii) Partition of Bengal\n(iv) Transfer of capital from Calcutta to Delhi\n(v) Morley-Minto reform\nSelect the correct answer using the code given below",
+      "options": [
+        "(i) - (ii) - (iii) - (iv) - (v)",
+        "(ii) - (iii) - (iv) - (i) - (v)",
+        "(iii) - (i) - (ii) - (v) - (iv)",
+        "(iv) - (iii) - (ii) - (i) - (v)"
+      ],
+      "answerIndex": 2,
+      "answerStatus": "answer",
+      "explanation": "The sequence is Partition of Bengal (1905), Muslim League foundation (1906), Surat Split (1907), Morley–Minto reforms (1909), and transfer of the capital to Delhi (1911).",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 52,
+      "text": "In a democracy, individual differences are encouraged because",
+      "options": [
+        "Individuals will place the good of the nation ahead of their own preferences",
+        "Individuals will tend to act and think alike in the long run",
+        "Individual differences make diverse beneficial contributions to the common cause",
+        "None of the above"
+      ],
+      "answerIndex": 2,
+      "answerStatus": "answer",
+      "explanation": "Democracy benefits from pluralism: people with different experiences and perspectives can contribute varied ideas to shared decisions.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 53,
+      "text": "When the productive capacity of the economic system of a State is inadequate to create sufficient number of jobs, it is called",
+      "options": [
+        "Seasonal unemployment",
+        "Structural unemployment",
+        "Disguised unemployment",
+        "Cyclical unemployment"
+      ],
+      "answerIndex": 1,
+      "answerStatus": "answer",
+      "explanation": "Structural unemployment arises when the structure or productive capacity of an economy cannot provide jobs matching the available workforce.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 54,
+      "text": "Special Drawings Rights (SDRs) relate to",
+      "options": [
+        "The World Bank",
+        "The Reserve Bank of India",
+        "The World Trade Organization",
+        "The International Monetary Fund"
+      ],
+      "answerIndex": 3,
+      "answerStatus": "answer",
+      "explanation": "Special Drawing Rights are international reserve assets created and allocated by the International Monetary Fund.",
+      "section": "Paper I — General Studies"
+    },
+    {
+      "number": 55,
+      "text": "Lack of atmosphere around the moon is due to",
+      "options": [
+        "Low escape velocity of air molecule and low gravitational attraction",
+        "High escape velocity of air molecule and high gravitational attraction",
+        "Low escape velocity of air molecule and high gravitational attraction",
+        "High escape velocity of air molecule and low gravitational attraction"
+      ],
+      "answerIndex": 0,
+      "answerStatus": "answer",
+      "explanation": "The Moon's weak gravity gives it a low escape velocity, allowing gas molecules to escape into space over time.",
+      "section": "Paper I — General Studies"
+    }
+  ]
+}
