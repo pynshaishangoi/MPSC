@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-31",
+  "repository": "pynshaishangoi/MPSC",
+  "visibility": "public",
+  "mainSha": "73a6c221b51f4acaf8a804b734c4bb45b149b9fa",
+  "canonical": {
+    "path": "index.html",
+    "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
+    "activeQuestions": 1413,
+    "uniqueIds": 1413,
+    "buildMarker": "2026-12-11-september-meghalaya-current-affairs",
+    "lastFullParseDate": "2026-12-28"
+  },
+  "sourceInventory": {
+    "archiveFiles": 23,
+    "pyqPaperFiles": 19,
+    "pyqTranscriptionFiles": 3,
+    "questionBearingFiles": 45,
+    "inventoryRefreshedToday": false,
+    "lastInventoryDate": "2026-12-30",
+    "fullContentReconciliation": false,
+    "lastCompleteContentRetrieval": "2026-12-18"
+  },
+  "ramp": {
+    "target": 150,
+    "reason": "Held; unresolved source reconciliation and semantic deduplication gates.",
+    "previousProduction": {
+      "date": "2026-11-24",
+      "target": 130,
+      "validated": 118,
+      "merged": 118,
+      "achievementRate": 0.9076923076923077
+    },
+    "today": {
+      "drafted": 0,
+      "validated": 0,
+      "rejected": 0,
+      "merged": 0,
+      "activeUniqueAdditions": 0,
+      "startingActive": 1413,
+      "endingActive": 1413
+    },
+    "nextTarget": 150,
+    "cumulativeUniqueAdditions": 532,
+    "remainingTo10000": 8587
+  },
+  "duplicates": {
+    "exactClustersLastVerified": 17,
+    "recordsInExactClusters": 35,
+    "normalizedStemClustersPendingReview": 35,
+    "historicalPyqClustersPendingClassification": 151,
+    "historicalExtraRecords": 153,
+    "fullCrossSourceScanToday": false,
+    "newCollisionsEstablishedToday": false
+  },
+  "coverage": {
+    "subjects": [],
+    "examTracks": []
+  },
+  "previousAuditPr147": {
+    "state": "merged",
+    "mergeCommitSha": "73a6c221b51f4acaf8a804b734c4bb45b149b9fa",
+    "headWorkflowRun": 52672274187,
+    "headWorkflowConclusion": "success"
+  },
+  "officialFindings": [
+    {
+      "date": "2026-12-09",
+      "title": "Assistant Research Officer deadline extended to 12 January 2027",
+      "url": "https://mpsc.meghalaya.gov.in/advt/Advt09Dec2026.pdf"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Tourist Officer screening examination confirmed for 29 January 2027, 10:00–12:30",
+      "url": "https://mpsc.meghalaya.gov.in/programme/Notice07Dec2026a.pdf"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Typist corrigendum listed on official screening-notifications index",
+      "url": "https://www.mpsc.meghalaya.gov.in/notifications-st.html"
+    }
+  ],
+  "deployment": {
+    "verified": false,
+    "expectedBuildMarker": "2026-12-11-september-meghalaya-current-affairs"
+  },
+  "blockers": [
+    "Complete content reconciliation of all archive/PYQ/transcription files.",
+    "Classify historical duplicate clusters and semantic near-matches.",
+    "Refresh full dedup index before drafting any candidates."
+  ]
+}
