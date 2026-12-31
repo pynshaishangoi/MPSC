@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-30",
+  "repository": "pynshaishangoi/MPSC",
+  "visibility": "public",
+  "mainSha": "68d949d102776e6b253c41b631ab0ea4f968f216",
+  "canonical": {
+    "path": "index.html",
+    "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
+    "activeQuestions": 1413,
+    "uniqueIds": 1413,
+    "buildMarker": "2026-12-11-september-meghalaya-current-affairs",
+    "note": "Count and structure rely on the unchanged canonical blob and last direct full parse dated 2026-12-28; no new question content changed."
+  },
+  "repositoryInventory": {
+    "questionBatchFiles": 23,
+    "pyqPaperFiles": 19,
+    "pyqTranscriptionFiles": 3,
+    "questionBearingFiles": 45,
+    "treeRefreshed": true,
+    "fullContentReconciliation": false,
+    "lastCompleteContentRetrieval": "2026-12-18"
+  },
+  "ramp": {
+    "target": 150,
+    "reason": "Held: unresolved full-source reconciliation and semantic deduplication gates.",
+    "previousProduction": {
+      "date": "2026-11-24",
+      "target": 130,
+      "validated": 118,
+      "merged": 118,
+      "achievementRate": 0.9076923076923077
+    },
+    "today": {
+      "drafted": 0,
+      "validated": 0,
+      "rejected": 0,
+      "merged": 0,
+      "activeUniqueAdditions": 0,
+      "startingActive": 1413,
+      "endingActive": 1413
+    },
+    "nextTarget": 150,
+    "cumulativeUniqueAdditions": 532,
+    "remainingTo10000": 8587
+  },
+  "duplicates": {
+    "exactClustersLastVerified": 17,
+    "recordsInExactClusters": 35,
+    "normalizedStemClustersPendingReview": 35,
+    "historicalPyqClustersPendingClassification": 151,
+    "historicalExtraRecords": 153,
+    "refreshedFullCrossSourceScan": false,
+    "newCollisionsEstablishedToday": false
+  },
+  "coverage": {
+    "subjects": [],
+    "examTracks": []
+  },
+  "pullRequests": {
+    "pr145": {
+      "state": "merged",
+      "mergeCommitSha": "68d949d102776e6b253c41b631ab0ea4f968f216",
+      "headWorkflowRun": 52441397570,
+      "headWorkflowConclusion": "success",
+      "changedFiles": 2,
+      "questionBankChanged": false
+    },
+    "todayAuditPr": "to be created"
+  },
+  "workflows": {
+    "mainPushRun": 52672178869,
+    "status": "queued",
+    "conclusion": null
+  },
+  "officialFindings": [
+    {
+      "date": "2026-12-09",
+      "title": "Assistant Research Officer application deadline extended to 12 January 2027",
+      "url": "https://mpsc.meghalaya.gov.in/advt/Advt09Dec2026.pdf"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Junior Athletic Coach and Junior Archery Coach deadline extended to 26 December 2026 (now passed)",
+      "url": "https://mpsc.meghalaya.gov.in/advertisements.html"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Stenographer Grade III advertisement; application deadline 26 December 2026 at 17:00 (now passed)",
+      "url": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Official MPSC advertisement and screening-notification indexes checked; no later-dated notice surfaced in indexed listings reviewed",
+      "url": "https://mpsc.meghalaya.gov.in/notifications-st.html"
+    }
+  ],
+  "deployment": {
+    "verified": false,
+    "expectedBuildMarker": "2026-12-11-september-meghalaya-current-affairs",
+    "reason": "Live Pages URL was inaccessible in today's web lookup."
+  },
+  "blockers": [
+    "Complete content reconciliation of 23 archive batches, 19 PYQ paper files and 3 transcriptions.",
+    "Semantic classification of existing exact, normalized-stem and historical PYQ collision clusters.",
+    "No new question candidates drafted because full-bank dedup index was not refreshed."
+  ]
+}
