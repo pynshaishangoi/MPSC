@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "campaign": "MPSC Smart Study Hub — original practice question ramp-up",
-  "updatedDate": "2026-12-31",
+  "updatedDate": "2027-01-01",
   "repository": "pynshaishangoi/MPSC",
   "repositoryVisibility": "public",
-  "mainShaAtAudit": "73a6c221b51f4acaf8a804b734c4bb45b149b9fa",
+  "mainShaAtAudit": "5eb35eb174017efa74206e19a015352675ddc0ca",
   "rampPolicy": "Start at 50; normally add 10 to next day's target; add 20 only after >=90% of target and all quality, deduplication, source, repository and merge gates pass; hold target after any failed gate; cap 250.",
   "rampStartTarget": 50,
   "currentDailyTarget": 150,
@@ -809,7 +809,7 @@
       "questionStemsOrAnswersChanged": false
     }
   },
-  "latestMainShaAtAudit": "73a6c221b51f4acaf8a804b734c4bb45b149b9fa",
+  "latestMainShaAtAudit": "5eb35eb174017efa74206e19a015352675ddc0ca",
   "previousRunTwoBack": {
     "date": "2026-11-19",
     "target": 50,
@@ -830,7 +830,7 @@
     "githubActionsConclusion": "success",
     "deploymentVerified": false
   },
-  "currentMainShaAtRunEnd": "73a6c221b51f4acaf8a804b734c4bb45b149b9fa",
+  "currentMainShaAtRunEnd": "5eb35eb174017efa74206e19a015352675ddc0ca",
   "repositoryVisibilityVerifiedDate": "2026-12-03",
   "repositoryDefaultBranch": "main",
   "pendingRun": null,
@@ -864,7 +864,7 @@
       "nextTarget": 150
     }
   ],
-  "currentMainShaAtAudit": "73a6c221b51f4acaf8a804b734c4bb45b149b9fa",
+  "currentMainShaAtAudit": "5eb35eb174017efa74206e19a015352675ddc0ca",
   "latestCompletedRun": {
     "date": "2026-11-24",
     "status": "completed",
@@ -1548,7 +1548,7 @@
     "postMergeMainSha": "ff4813b0109348751255f6e16d1b69311c4cd106",
     "optionOnlyFingerprintMatchesReviewed": 4
   },
-  "latestMainShaAtCurrentAudit": "73a6c221b51f4acaf8a804b734c4bb45b149b9fa",
+  "latestMainShaAtCurrentAudit": "5eb35eb174017efa74206e19a015352675ddc0ca",
   "completedRun22": {
     "date": "2026-11-22",
     "status": "merged",
@@ -3198,118 +3198,121 @@
     }
   },
   "latestDailyAudit": {
-    "date": "2026-12-31",
-    "repository": {
-      "visibility": "public",
-      "mainSha": "73a6c221b51f4acaf8a804b734c4bb45b149b9fa",
-      "previousAuditPr147": {
-        "state": "merged",
-        "mergeCommitSha": "73a6c221b51f4acaf8a804b734c4bb45b149b9fa",
-        "headWorkflowRun": 52672274187,
-        "headWorkflowConclusion": "success",
-        "questionBankChanged": false
-      }
-    },
+    "date": "2027-01-01",
+    "repository": "pynshaishangoi/MPSC",
+    "visibility": "public",
+    "mainSha": "5eb35eb174017efa74206e19a015352675ddc0ca",
     "canonical": {
       "path": "index.html",
       "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
       "activeQuestions": 1413,
       "uniqueIds": 1413,
       "buildMarker": "2026-12-11-september-meghalaya-current-affairs",
-      "lastFullParseDate": "2026-12-28",
-      "note": "Canonical blob unchanged; no current full parse beyond 28 Dec."
+      "fullParseDate": "2027-01-01",
+      "embeddedArrayParsed": true,
+      "offlineFirstSourcePreserved": true
     },
-    "sourceInventory": {
-      "archiveFiles": 23,
-      "pyqPaperFiles": 19,
+    "inventory": {
+      "recursiveTreeFiles": 142,
+      "questionBatchFiles": 23,
+      "pyqPaperJsonFiles": 19,
+      "pyqIndexFiles": 1,
       "pyqTranscriptionFiles": 3,
+      "dedupFingerprintFiles": 5,
       "questionBearingFiles": 45,
-      "inventoryFreshToday": false,
-      "lastInventoryDate": "2026-12-30",
-      "fullContentReconciliation": false,
-      "lastCompleteContentRetrieval": "2026-12-18"
+      "allSourceContentsReconciled": false,
+      "lastCompleteContentRetrievalRecorded": "2026-12-18"
+    },
+    "duplicateAudit": {
+      "exactClustersLastVerified": 17,
+      "recordsInExactClusters": 35,
+      "normalizedStemClustersPendingReview": 35,
+      "historicalPyqClustersPendingClassification": 151,
+      "historicalExtraRecords": 153,
+      "fullCrossSourceExactOptionInsensitiveSemanticScanCompleted": false,
+      "newCollisionsEstablishedToday": false
+    },
+    "production": {
+      "target": 150,
+      "reason": "Held: complete archive/PYQ/transcription content reconciliation and semantic classification remain incomplete.",
+      "startingActive": 1413,
+      "drafted": 0,
+      "validated": 0,
+      "rejected": 0,
+      "merged": 0,
+      "activeUniqueAdditions": 0,
+      "endingActive": 1413,
+      "subjects": [],
+      "examTracks": []
     },
     "ramp": {
-      "target": 150,
-      "reason": "Held because full source reconciliation and semantic deduplication remain incomplete.",
-      "previousProduction": {
+      "previousCompletedProduction": {
         "date": "2026-11-24",
         "target": 130,
         "validated": 118,
         "merged": 118,
         "achievementRate": 0.9076923076923077
       },
-      "today": {
-        "drafted": 0,
+      "previousDailyRun": {
+        "date": "2026-12-31",
+        "target": 150,
         "validated": 0,
-        "rejected": 0,
         "merged": 0,
-        "activeUniqueAdditions": 0,
-        "startingActive": 1413,
-        "endingActive": 1413
+        "gatePassed": false
+      },
+      "today": {
+        "date": "2027-01-01",
+        "target": 150,
+        "validated": 0,
+        "merged": 0,
+        "gatePassed": false
       },
       "nextTarget": 150,
       "cumulativeUniqueAdditions": 532,
       "remainingTo10000": 8587
     },
-    "duplicates": {
-      "exactClustersLastVerified": 17,
-      "recordsInExactClusters": 35,
-      "normalizedStemClustersPendingReview": 35,
-      "historicalPyqClustersPendingClassification": 151,
-      "historicalExtraRecords": 153,
-      "fullCrossSourceScanToday": false,
-      "newCollisionsEstablishedToday": false
-    },
-    "coverage": {
-      "subjects": [],
-      "examTracks": []
-    },
     "officialFindings": {
-      "checkedDate": "2026-12-31",
-      "items": [
+      "checkedDate": "2027-01-01",
+      "findings": [
         {
-          "date": "2026-12-09",
-          "title": "Assistant Research Officer application deadline extended to 12 January 2027",
-          "url": "https://mpsc.meghalaya.gov.in/advt/Advt09Dec2026.pdf"
+          "noticeDate": "2026-12-14",
+          "title": "LDA under Heads of Department personal interview programme: Tura 12–15 January 2027; Shillong 18–22, 27–29 January and 2–5 February 2027",
+          "url": "https://mpsc.meghalaya.gov.in/programme/Notice15Dec2026a.pdf"
         },
         {
-          "date": "2026-12-07",
-          "title": "Tourist Officer screening/written examination confirmed for 29 January 2027, 10:00–12:30",
+          "noticeDate": "2026-12-07",
+          "title": "Tourist Officer screening/written examination confirmed for 29 January 2027, 10:00 AM–12:30 PM",
           "url": "https://mpsc.meghalaya.gov.in/programme/Notice07Dec2026a.pdf"
         },
         {
-          "date": "2026-12-09",
-          "title": "Typist corrigendum listed on official screening notifications index",
-          "url": "https://www.mpsc.meghalaya.gov.in/notifications-st.html"
+          "noticeDate": "2026-12-09",
+          "title": "Assistant Research Officer application deadline extended to 12 January 2027",
+          "url": "https://mpsc.meghalaya.gov.in/advt/Advt09Dec2026.pdf"
         }
-      ]
+      ],
+      "note": "Official MPSC public-source search performed 1 January 2027. No later-dated notice surfaced in the indexed results reviewed; this is not a claim that no newer notice exists."
     },
-    "pullRequests": {
-      "pr147": {
-        "state": "merged",
-        "mergeCommitSha": "73a6c221b51f4acaf8a804b734c4bb45b149b9fa",
-        "headWorkflowRun": 52672274187,
-        "headWorkflowConclusion": "success",
-        "changedFiles": 2,
-        "questionBankChanged": false
-      },
-      "todayAuditPr": "to be created"
-    },
-    "workflows": {
-      "pr147Run": 52672274187,
-      "pr147Conclusion": "success",
-      "mainPushRun": "not yet retrieved"
+    "pr148": {
+      "state": "merged",
+      "mergeCommitSha": "5eb35eb174017efa74206e19a015352675ddc0ca",
+      "headSha": "71c9fe3421fe1bcba49b1e72cd3f8ef258a4ce0d",
+      "workflowRun": 52894855956,
+      "workflowConclusion": "success",
+      "changedFiles": [
+        "audit/campaign-tracker.json",
+        "audit/dedup-audit-2026-12-31.json"
+      ],
+      "questionBankChanged": false
     },
     "deployment": {
       "verified": false,
       "expectedBuildMarker": "2026-12-11-september-meghalaya-current-affairs",
-      "reason": "Live Pages response not independently verified."
+      "livePagesLookup": "Public Pages URL returned an internal access error; live build not verified."
     },
     "blockers": [
-      "Complete current content reconciliation of 23 archive batches, 19 PYQ paper files and 3 transcriptions.",
-      "Classify 17 exact, 35 normalized-stem and 151 historical PYQ collision clusters.",
-      "Refresh full exact, option-insensitive and semantic dedup index before drafting."
+      "Reconcile all 23 question-batch JSON files, 19 PYQ paper JSON files and 3 PYQ transcriptions against the canonical embedded bank.",
+      "Classify the 17 exact clusters, 35 normalized-stem clusters and 151 historical PYQ clusters.",
+      "Refresh exact, option-insensitive, calculation-pattern, near and semantic deduplication across all sources before drafting."
     ]
   },
   "ramp": {
@@ -3332,19 +3335,21 @@
     "reason": "Hold at 150 because no new questions were validated and cross-source parity/semantic gates remain unresolved."
   },
   "lastRampDecision": {
-    "date": "2026-12-28",
+    "date": "2027-01-01",
     "target": 150,
+    "nextTarget": 150,
     "validated": 0,
     "merged": 0,
-    "allGatesPassed": false,
-    "nextTarget": 150,
-    "reason": "Hold target; zero new production and unresolved source/semantic reconciliation."
+    "gatePassed": false,
+    "reason": "Hold: full source reconciliation and semantic deduplication remain incomplete."
   },
   "previousDailyRun": {
-    "date": "2026-12-28",
+    "date": "2027-01-01",
     "target": 150,
     "validated": 0,
     "merged": 0,
-    "allGatesPassed": false
+    "activeUniqueAdditions": 0,
+    "gatePassed": false,
+    "nextTarget": 150
   }
 }
