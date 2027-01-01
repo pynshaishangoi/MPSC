@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-01",
+  "repository": "pynshaishangoi/MPSC",
+  "visibility": "public",
+  "mainSha": "5eb35eb174017efa74206e19a015352675ddc0ca",
+  "canonical": {
+    "path": "index.html",
+    "blobSha": "2a93510fe49c91cf724eab9444aa43c4b5dc947d",
+    "activeQuestions": 1413,
+    "uniqueIds": 1413,
+    "buildMarker": "2026-12-11-september-meghalaya-current-affairs",
+    "fullParseDate": "2027-01-01",
+    "embeddedArrayParsed": true,
+    "offlineFirstSourcePreserved": true
+  },
+  "inventory": {
+    "recursiveTreeFiles": 142,
+    "questionBatchFiles": 23,
+    "pyqPaperJsonFiles": 19,
+    "pyqIndexFiles": 1,
+    "pyqTranscriptionFiles": 3,
+    "dedupFingerprintFiles": 5,
+    "questionBearingFiles": 45,
+    "allSourceContentsReconciled": false,
+    "lastCompleteContentRetrievalRecorded": "2026-12-18"
+  },
+  "duplicateAudit": {
+    "exactClustersLastVerified": 17,
+    "recordsInExactClusters": 35,
+    "normalizedStemClustersPendingReview": 35,
+    "historicalPyqClustersPendingClassification": 151,
+    "historicalExtraRecords": 153,
+    "fullCrossSourceExactOptionInsensitiveSemanticScanCompleted": false,
+    "newCollisionsEstablishedToday": false
+  },
+  "production": {
+    "target": 150,
+    "reason": "Held: complete archive/PYQ/transcription content reconciliation and semantic classification remain incomplete.",
+    "startingActive": 1413,
+    "drafted": 0,
+    "validated": 0,
+    "rejected": 0,
+    "merged": 0,
+    "activeUniqueAdditions": 0,
+    "endingActive": 1413,
+    "subjects": [],
+    "examTracks": []
+  },
+  "ramp": {
+    "previousCompletedProduction": {
+      "date": "2026-11-24",
+      "target": 130,
+      "validated": 118,
+      "merged": 118,
+      "achievementRate": 0.9076923076923077
+    },
+    "previousDailyRun": {
+      "date": "2026-12-31",
+      "target": 150,
+      "validated": 0,
+      "merged": 0,
+      "gatePassed": false
+    },
+    "today": {
+      "date": "2027-01-01",
+      "target": 150,
+      "validated": 0,
+      "merged": 0,
+      "gatePassed": false
+    },
+    "nextTarget": 150,
+    "cumulativeUniqueAdditions": 532,
+    "remainingTo10000": 8587
+  },
+  "officialFindings": {
+    "checkedDate": "2027-01-01",
+    "findings": [
+      {
+        "noticeDate": "2026-12-14",
+        "title": "LDA under Heads of Department personal interview programme: Tura 12–15 January 2027; Shillong 18–22, 27–29 January and 2–5 February 2027",
+        "url": "https://mpsc.meghalaya.gov.in/programme/Notice15Dec2026a.pdf"
+      },
+      {
+        "noticeDate": "2026-12-07",
+        "title": "Tourist Officer screening/written examination confirmed for 29 January 2027, 10:00 AM–12:30 PM",
+        "url": "https://mpsc.meghalaya.gov.in/programme/Notice07Dec2026a.pdf"
+      },
+      {
+        "noticeDate": "2026-12-09",
+        "title": "Assistant Research Officer application deadline extended to 12 January 2027",
+        "url": "https://mpsc.meghalaya.gov.in/advt/Advt09Dec2026.pdf"
+      }
+    ],
+    "note": "Official MPSC public-source search performed 1 January 2027. No later-dated notice surfaced in the indexed results reviewed; this is not a claim that no newer notice exists."
+  },
+  "pr148": {
+    "state": "merged",
+    "mergeCommitSha": "5eb35eb174017efa74206e19a015352675ddc0ca",
+    "headSha": "71c9fe3421fe1bcba49b1e72cd3f8ef258a4ce0d",
+    "workflowRun": 52894855956,
+    "workflowConclusion": "success",
+    "changedFiles": [
+      "audit/campaign-tracker.json",
+      "audit/dedup-audit-2026-12-31.json"
+    ],
+    "questionBankChanged": false
+  },
+  "deployment": {
+    "verified": false,
+    "expectedBuildMarker": "2026-12-11-september-meghalaya-current-affairs",
+    "livePagesLookup": "Public Pages URL returned an internal access error; live build not verified."
+  },
+  "blockers": [
+    "Reconcile all 23 question-batch JSON files, 19 PYQ paper JSON files and 3 PYQ transcriptions against the canonical embedded bank.",
+    "Classify the 17 exact clusters, 35 normalized-stem clusters and 151 historical PYQ clusters.",
+    "Refresh exact, option-insensitive, calculation-pattern, near and semantic deduplication across all sources before drafting."
+  ]
+}
